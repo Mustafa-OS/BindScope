@@ -1,0 +1,11 @@
+[
+  {
+    "accession": "A4UYK8",
+    "name": "Interleukin-1 beta",
+    "gene": "IL1B",
+    "organism": "Mustela putorius furo",
+    "length": 270,
+    "mass_da": 30982,
+    "reviewed": true
+  }
+]

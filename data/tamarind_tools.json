@@ -1,0 +1,494 @@
+{
+  "boltz": {
+    "type": "boltz",
+    "displayName": "Boltz-2",
+    "description": "AlphaFold3 reproduction, predict protein/nucleic acid/small molecule complexes",
+    "tags": [
+      "structure-prediction",
+      "protein-protein-docking",
+      "protein-ligand-docking",
+      "binding-affinity"
+    ],
+    "finetune": false,
+    "taskSetting": "inputFormat",
+    "requiredSettings": [
+      {
+        "name": "inputFormat",
+        "type": "task",
+        "required": false,
+        "default": "sequence",
+        "options": [
+          "sequence",
+          "list",
+          "molecules",
+          "yaml"
+        ]
+      },
+      {
+        "name": "yamlFile",
+        "type": "file",
+        "extension": [
+          "yaml",
+          "yml"
+        ],
+        "tasks": [
+          "yaml"
+        ]
+      },
+      {
+        "name": "sequence",
+        "type": "sequence",
+        "alphabet": "ACDEFGHIKLMNPQRSTVWYX:",
+        "maxLength": 2900,
+        "maxLengthNote": "Boltz currently can't predict complexes above ~2,900 residues. Trim chains to the domains involved in the interaction.",
+        "tasks": [
+          "sequence"
+        ]
+      },
+      {
+        "name": "molecules",
+        "type": "molecules",
+        "list": true,
+        "subfields": [
+          {
+            "name": "type",
+            "options": [
+              "protein",
+              "ligand",
+              "dna",
+              "rna"
+            ]
+          },
+          {
+            "name": "sequence"
+          },
+          {
+            "name": "chain"
+          }
+        ],
+        "example": [
+          {
+            "type": "protein",
+            "sequence": "TRPNHTIYINNLNEKIKKDELKKSLHAIFSRFGQIL",
+            "chain": "A"
+          }
+        ],
+        "tasks": [
+          "molecules"
+        ]
+      }
+    ]
+  },
+  "boltzgen": {
+    "type": "boltzgen",
+    "displayName": "BoltzGen",
+    "description": "De novo binder design for nanobodies, antibodies, proteins, peptides, and cyclotides",
+    "tags": [
+      "binder-design",
+      "protein-design",
+      "antibody-design"
+    ],
+    "finetune": false,
+    "taskSetting": "binderType",
+    "requiredSettings": [
+      {
+        "name": "binderType",
+        "type": "task",
+        "required": false,
+        "default": "de-novo-nanobody",
+        "options": [
+          "de-novo-nanobody",
+          "de-novo-antibody",
+          "protein",
+          "small-molecule-binder",
+          "peptide",
+          "cyclotide",
+          "protein-redesign",
+          "yaml"
+        ]
+      },
+      {
+        "name": "targetFile",
+        "type": "pdb",
+        "extension": [
+          "pdb",
+          "cif"
+        ],
+        "tasks": [
+          "de-novo-nanobody",
+          "de-novo-antibody",
+          "protein",
+          "peptide",
+          "cyclotide",
+          "protein-redesign"
+        ]
+      },
+      {
+        "name": "designRegions",
+        "type": "selectMultichainResidues",
+        "tasks": [
+          "protein-redesign"
+        ]
+      },
+      {
+        "name": "cyclotideSequence",
+        "type": "string",
+        "tasks": [
+          "cyclotide"
+        ]
+      },
+      {
+        "name": "disulfideBonds",
+        "type": "object",
+        "list": true,
+        "subfields": [
+          {
+            "name": "position1",
+            "type": "number",
+            "required": true
+          },
+          {
+            "name": "position2",
+            "type": "number",
+            "required": true
+          }
+        ],
+        "example": [
+          {
+            "position1": 4,
+            "position2": 26
+          },
+          {
+            "position1": 13,
+            "position2": 30
+          },
+          {
+            "position1": 20,
+            "position2": 32
+          }
+        ],
+        "tasks": [
+          "cyclotide"
+        ]
+      },
+      {
+        "name": "targetLigandFormat",
+        "type": "dropdown",
+        "required": false,
+        "default": "smiles",
+        "options": [
+          "smiles",
+          "ccd",
+          "file"
+        ],
+        "tasks": [
+          "small-molecule-binder"
+        ]
+      },
+      {
+        "name": "targetSmiles",
+        "type": "smiles",
+        "tasks": [
+          "small-molecule-binder"
+        ],
+        "conditionals": [
+          {
+            "otherSettingName": "targetLigandFormat",
+            "otherSettingValue": "smiles",
+            "checkType": "equals"
+          }
+        ]
+      },
+      {
+        "name": "targetCcd",
+        "type": "string",
+        "tasks": [
+          "small-molecule-binder"
+        ],
+        "conditionals": [
+          {
+            "otherSettingName": "targetLigandFormat",
+            "otherSettingValue": "ccd",
+            "checkType": "equals"
+          }
+        ]
+      },
+      {
+        "name": "targetLigandFile",
+        "type": "pdb",
+        "extension": [
+          "pdb",
+          "cif"
+        ],
+        "tasks": [
+          "small-molecule-binder"
+        ],
+        "conditionals": [
+          {
+            "otherSettingName": "targetLigandFormat",
+            "otherSettingValue": "file",
+            "checkType": "equals"
+          }
+        ]
+      },
+      {
+        "name": "scaffold",
+        "type": "dropdown",
+        "required": false,
+        "default": "default",
+        "options": [
+          "default",
+          "custom"
+        ],
+        "tasks": [
+          "de-novo-nanobody",
+          "de-novo-antibody",
+          "protein"
+        ]
+      },
+      {
+        "name": "frameworkInputType",
+        "type": "dropdown",
+        "required": false,
+        "default": "structure",
+        "options": [
+          "structure",
+          "sequence"
+        ],
+        "tasks": [
+          "de-novo-nanobody",
+          "de-novo-antibody",
+          "protein"
+        ],
+        "conditionals": [
+          {
+            "otherSettingName": "scaffold",
+            "otherSettingValue": "custom",
+            "checkType": "equals"
+          }
+        ]
+      },
+      {
+        "name": "frameworkSequence",
+        "type": "text",
+        "tasks": [
+          "de-novo-nanobody",
+          "protein"
+        ],
+        "conditionals": [
+          {
+            "otherSettingName": "scaffold",
+            "otherSettingValue": "custom",
+            "checkType": "equals"
+          },
+          {
+            "otherSettingName": "frameworkInputType",
+            "otherSettingValue": "sequence",
+            "checkType": "equals"
+          }
+        ]
+      },
+      {
+        "name": "frameworkFile",
+        "type": "pdb",
+        "extension": [
+          "pdb",
+          "cif"
+        ],
+        "tasks": [
+          "de-novo-nanobody",
+          "de-novo-antibody",
+          "protein"
+        ],
+        "conditionals": [
+          {
+            "otherSettingName": "scaffold",
+            "otherSettingValue": "custom",
+            "checkType": "equals"
+          },
+          {
+            "otherSettingName": "frameworkInputType",
+            "otherSettingValue": "structure",
+            "checkType": "equals"
+          }
+        ]
+      },
+      {
+        "name": "cdrRegions",
+        "type": "selectResidues",
+        "sep": ",",
+        "tasks": [
+          "de-novo-nanobody"
+        ],
+        "conditionals": [
+          {
+            "otherSettingName": "scaffold",
+            "otherSettingValue": "custom",
+            "checkType": "equals"
+          },
+          {
+            "otherSettingName": "frameworkInputType",
+            "otherSettingValue": "structure",
+            "checkType": "equals"
+          }
+        ]
+      },
+      {
+        "name": "smbFrameworkInputType",
+        "type": "dropdown",
+        "required": false,
+        "default": "structure",
+        "options": [
+          "structure",
+          "sequence"
+        ],
+        "tasks": [
+          "small-molecule-binder"
+        ],
+        "conditionals": [
+          {
+            "otherSettingName": "smbScaffold",
+            "otherSettingValue": "custom",
+            "checkType": "equals"
+          }
+        ]
+      },
+      {
+        "name": "smbFrameworkSequence",
+        "type": "text",
+        "tasks": [
+          "small-molecule-binder"
+        ],
+        "conditionals": [
+          {
+            "otherSettingName": "smbScaffold",
+            "otherSettingValue": "custom",
+            "checkType": "equals"
+          },
+          {
+            "otherSettingName": "smbFrameworkInputType",
+            "otherSettingValue": "sequence",
+            "checkType": "equals"
+          }
+        ]
+      },
+      {
+        "name": "smbFrameworkFile",
+        "type": "pdb",
+        "extension": [
+          "pdb",
+          "cif"
+        ],
+        "tasks": [
+          "small-molecule-binder"
+        ],
+        "conditionals": [
+          {
+            "otherSettingName": "smbScaffold",
+            "otherSettingValue": "custom",
+            "checkType": "equals"
+          },
+          {
+            "otherSettingName": "smbFrameworkInputType",
+            "otherSettingValue": "structure",
+            "checkType": "equals"
+          }
+        ]
+      },
+      {
+        "name": "yamlFile",
+        "type": "file",
+        "extension": [
+          "yaml",
+          "yml"
+        ],
+        "tasks": [
+          "yaml"
+        ]
+      },
+      {
+        "name": "numStructureFiles",
+        "type": "dropdown",
+        "required": false,
+        "default": "1",
+        "options": [
+          "1",
+          "multiple"
+        ],
+        "tasks": [
+          "yaml"
+        ]
+      },
+      {
+        "name": "structureFile",
+        "type": "pdb",
+        "extension": [
+          "pdb",
+          "cif"
+        ],
+        "tasks": [
+          "yaml"
+        ],
+        "conditionals": [
+          {
+            "otherSettingName": "numStructureFiles",
+            "otherSettingValue": "1",
+            "checkType": "equals"
+          }
+        ]
+      },
+      {
+        "name": "structureFiles",
+        "type": "pdb",
+        "list": true,
+        "extension": [
+          "pdb",
+          "cif"
+        ],
+        "tasks": [
+          "yaml"
+        ],
+        "conditionals": [
+          {
+            "otherSettingName": "numStructureFiles",
+            "otherSettingValue": "multiple",
+            "checkType": "equals"
+          }
+        ]
+      },
+      {
+        "name": "smbScaffold",
+        "type": "dropdown",
+        "required": false,
+        "default": "none",
+        "options": [
+          "none",
+          "default",
+          "custom"
+        ],
+        "tasks": [
+          "small-molecule-binder"
+        ]
+      }
+    ]
+  },
+  "alphafold": {
+    "type": "alphafold",
+    "displayName": "AlphaFold",
+    "description": "Accurate and quick protein structure prediction for multimers and monomers",
+    "tags": [
+      "structure-prediction",
+      "protein-protein-docking"
+    ],
+    "finetune": false,
+    "requiredSettings": [
+      {
+        "name": "sequence",
+        "type": "sequence",
+        "alphabet": "ACDEFGHIKLMNPQRSTVWYX: ",
+        "allowTrailingStop": true,
+        "maxLength": 5000
+      }
+    ]
+  }
+}

@@ -1,0 +1,143 @@
+/* Preparation follows Design: a generous visual stage, open evidence below,
+   fine rules and one persistent primary action. */
+.preparation-page .lab-body {
+  --footer-fade-height: var(--header-fade-height);
+  gap: 20px;
+  scrollbar-width: none;
+  padding-bottom: calc(var(--footer-fade-height) + 16px);
+  scroll-padding-bottom: calc(var(--footer-fade-height) + 16px);
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 var(--header-fade-height), #000 calc(100% - var(--footer-fade-height)), transparent);
+  mask-image: linear-gradient(to bottom, transparent, #000 var(--header-fade-height), #000 calc(100% - var(--footer-fade-height)), transparent);
+}
+.page-scroll:has(.preparation-page), .preparation-page, .preparation-page * { scrollbar-width: none; -ms-overflow-style: none; }
+.page-scroll:has(.preparation-page)::-webkit-scrollbar, .preparation-page::-webkit-scrollbar, .preparation-page *::-webkit-scrollbar { display: none; width: 0; height: 0; }
+.preparation-page .lab-footer { position: relative; border-top: 0; background: transparent; }
+.preparation-progress { display: flex; flex-shrink: 0; align-items: stretch; gap: 8px; min-height: 40px; }
+.preparation-progress > div { display: flex; min-width: 0; }
+.preparation-progress button { position: relative; display: flex; align-items: center; gap: 10px; min-height: 40px; padding: 9px 16px; border-radius: 999px; color: var(--muted); font-size: 14px; text-align: left; transition: color .18s, background .18s; }
+.preparation-progress button > span { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+.preparation-progress button[aria-current] { color: var(--accent-deep); background: var(--accent-soft); font-weight: 600; }
+.preparation-progress button[aria-current] > span { color: var(--accent-deep); }
+.preparation-progress button:hover:not(:disabled):not([aria-current]) { color: var(--ink); background: var(--surface-2); }
+.preparation-heading { padding: 0 0 2px; }
+.preparation-heading .lab-eyebrow { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 8px !important; font-size: 12px; letter-spacing: .04em; }
+.preparation-page .preparation-heading h1 { font-size: 28px; font-weight: 650; letter-spacing: -.9px; }
+.preparation-heading .lab-subtitle { margin-top: 7px !important; max-width: 720px; font-size: 14px; line-height: 1.6; }
+.preparation-dna-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; }
+.preparation-sequence-card { min-width: 0; }
+.preparation-sequence-source { font-size: 12px; line-height: 1.5; padding: 2px 9px; letter-spacing: 0; }
+.preparation-card-heading { display: flex; align-items: center; flex-wrap: wrap; gap: 9px; padding: 0 0 16px; }
+.preparation-card-heading > svg { color: var(--muted); }
+.preparation-page .preparation-card-heading h2 { font-size: 15px; font-weight: 600; letter-spacing: -.2px; }
+.preparation-card-heading .chip { margin-left: auto; max-width: 100%; white-space: normal; font-size: 12px; }
+.preparation-sequence-toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
+.preparation-sequence-toolbar .lab-tabs { align-self: stretch; align-items: stretch; gap: 6px; min-height: 38px; border: 0; }
+.preparation-sequence-toolbar .lab-tabs button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 8px 16px; border-radius: 999px; font-size: 14px; white-space: nowrap; }
+.preparation-sequence-toolbar .lab-tabs button.active { background: var(--surface-3); color: var(--ink); }
+.preparation-sequence-toolbar .lab-tabs button:hover:not(.active) { background: var(--surface-2); color: var(--ink); }
+.preparation-sequence-toolbar .lab-tabs button.active::after { content: none; }
+.preparation-direction { color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
+.preparation-sequence-panel, .preparation-view-content, .preparation-context-content { min-width: 0; }
+.preparation-sequence-panel:focus-visible, .preparation-context-panel:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+.preparation-sequence-panel:focus:not(:focus-visible), .preparation-context-panel:focus:not(:focus-visible) { outline: none; }
+.preparation-sequence-line { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 18px; }
+.preparation-base-number { color: var(--muted); text-align: right; user-select: none; }
+.preparation-sequence-line > span:last-child { overflow-wrap: anywhere; letter-spacing: 1.1px; }
+.preparation-protein-readout { display: flex; flex-direction: column; min-height: 480px; gap: 26px; padding: 28px 0; }
+.preparation-readout-label { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; color: var(--muted); font-size: 12px; letter-spacing: .04em; }
+.preparation-protein-readout code { display: flex; flex-direction: column; gap: 20px; padding: 24px 24px 24px 10px; background: var(--surface-2); border-radius: var(--r-control); font: 16px/1.9 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.preparation-protein-readout > p { color: var(--muted); font-size: 14px; }
+.preparation-sequence-empty { display: flex; min-height: 440px; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 14px; color: var(--muted); font-size: 14px; }
+.preparation-export-actions { display: flex; align-items: center; gap: 8px; margin-left: auto; }
+.preparation-export-actions .text-action { display: flex; align-items: center; gap: 7px; font-size: 12px; }
+.preparation-export-actions .button-secondary { min-height: 36px; font-size: 13px; padding-inline: 14px; }
+.preparation-export-actions .icon-button { width: 36px; height: 36px; color: var(--muted); }
+.preparation-notice { padding: 12px 0; color: var(--muted); font-size: 14px; }
+.preparation-structure-view { min-width: 0; }
+.preparation-structure-toolbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; padding: 16px 0 4px; }
+.preparation-structure-toolbar > div { min-width: 0; }
+.preparation-structure-toolbar strong { color: var(--ink); font-size: 15px; font-weight: 600; }
+.preparation-structure-toolbar p, .preparation-structure-toolbar small { margin: 4px 0 0; color: var(--muted); font-size: 12px; }
+.preparation-structure-toolbar button { display: inline-flex; align-items: center; gap: 7px; min-height: 36px; padding: 8px 12px; border-radius: 999px; color: var(--muted); font-size: 12px; }
+.preparation-structure-toolbar button:hover:not(:disabled) { color: var(--ink); background: var(--surface-2); }
+.preparation-structure-canvas { position: relative; height: 480px; min-width: 0; margin-top: 12px; overflow: hidden; }
+.preparation-structure-canvas .structure-viewer { width: 100%; height: 100%; }
+.preparation-structure-note { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding: 16px 0 0; color: var(--muted); font-size: 13px; line-height: 1.6; }
+/* Evidence sits below the visualiser, leaving its full width available. */
+.preparation-context { display: flex; flex-direction: column; min-width: 0; }
+.preparation-context-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+.preparation-context-tabs button { position: relative; min-height: 40px; padding: 9px 16px; border-radius: 999px; color: var(--muted); font-size: 14px; }
+.preparation-context-tabs button[aria-selected='true'] { color: var(--ink); background: var(--surface-3); font-weight: 600; }
+.preparation-context-tabs button:hover:not([aria-selected='true']) { color: var(--ink); background: var(--surface-2); }
+.preparation-context-panel { padding: 26px 0 4px; }
+.preparation-sequence-overview { display: grid; grid-template-columns: minmax(220px, 1fr) minmax(0, 1.8fr); gap: 40px; align-items: center; }
+.preparation-protein { display: flex; align-items: center; gap: 14px; min-width: 0; }
+.preparation-protein > div { min-width: 0; }
+.preparation-page .preparation-protein h2 { font-size: 26px; font-weight: 650; letter-spacing: -.7px; overflow-wrap: anywhere; }
+.preparation-protein .lab-eyebrow { font-size: 12px; }
+.preparation-protein p { margin-top: 4px; color: var(--muted); font-size: 14px; overflow-wrap: anywhere; }
+.preparation-specs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin: 0; }
+.preparation-specs > div { display: flex; flex-direction: column; gap: 8px; padding-left: 24px; border-left: 1px solid var(--line-soft); }
+.preparation-specs dt { color: var(--muted); font-size: 12px; }
+.preparation-specs dd { margin: 0; font-size: 30px; font-weight: 550; letter-spacing: -.8px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.preparation-specs small { color: var(--muted); font-size: 14px; font-weight: 400; letter-spacing: 0; }
+.preparation-provenance { display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px; margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--line-soft); }
+.preparation-context-section { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.preparation-page .preparation-context-section h3 { color: var(--ink-2); font-size: 14px; font-weight: 600; letter-spacing: 0; }
+.preparation-context-section p { color: var(--muted); font-size: 14px; line-height: 1.7; }
+.preparation-handoff { gap: 22px; }
+.preparation-handoff-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin: 0; }
+.preparation-handoff-facts > div { min-width: 0; }
+.preparation-handoff-facts dt { margin-bottom: 9px; color: var(--muted); font-size: 12px; }
+.preparation-handoff-facts dd { margin: 0; color: var(--ink-2); font-size: 14px; line-height: 1.6; }
+.preparation-simple-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
+.preparation-simple-list li { display: flex; align-items: flex-start; gap: 14px; }
+.preparation-simple-list li > span { flex-shrink: 0; color: var(--accent-deep); font: 12px/1.9 ui-monospace, SFMono-Regular, Menlo, monospace; }
+.preparation-simple-list strong { display: block; margin-bottom: 6px; font-size: 14px; font-weight: 600; }
+.preparation-source { display: inline-flex; align-items: center; gap: 8px; align-self: flex-start; color: var(--muted); font-size: 12px; text-decoration: underline; text-decoration-color: #c9cbd1; text-underline-offset: 4px; }
+.preparation-source:hover { color: var(--accent-deep); }
+
+@media (max-width: 1100px) {
+  .preparation-sequence-overview { gap: 28px; }
+  .preparation-specs { gap: 16px; }
+  .preparation-specs > div { padding-left: 18px; }
+}
+@media (max-width: 850px) {
+  .preparation-sequence-overview { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .preparation-specs > div { padding-left: 0; border-left: 0; }
+  .preparation-simple-list { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .preparation-handoff-facts { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .preparation-provenance { gap: 28px; }
+}
+@media (max-width: 600px) {
+  .preparation-page .lab-body { gap: 24px; }
+  .preparation-progress { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+  .preparation-progress button { flex-direction: column; align-items: flex-start; justify-content: center; gap: 4px; width: 100%; min-height: 56px; padding: 8px 10px; border-radius: 18px; font-size: 12px; }
+  .preparation-progress button > span { font-size: 12px; }
+  .preparation-heading { gap: 12px; }
+  .preparation-page .preparation-heading h1 { font-size: 27px; }
+  .preparation-export-actions { width: 100%; margin-left: 0; }
+  .preparation-sequence-toolbar { gap: 12px; }
+  .preparation-sequence-toolbar .lab-tabs { flex-wrap: nowrap; gap: 4px; min-height: 36px; }
+  .preparation-sequence-toolbar .lab-tabs button { padding-inline: 10px; font-size: 13px; }
+  .preparation-structure-canvas { height: 360px; }
+  .preparation-context-tabs button { padding-inline: 13px; }
+  .preparation-specs { gap: 12px; }
+  .preparation-specs dd { font-size: 26px; }
+  .preparation-specs small { font-size: 12px; }
+  .preparation-provenance { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .preparation-protein-readout { min-height: 360px; }
+  .preparation-protein-readout code { font-size: 14px; padding: 20px 12px 20px 0; }
+  .preparation-sequence-line { grid-template-columns: 28px minmax(0, 1fr); gap: 12px; }
+  .preparation-sequence-line > span:last-child { letter-spacing: .7px; }
+  .preparation-page .lab-footer { gap: 10px; }
+  .preparation-page .lab-footer button { font-size: 12px; }
+  .preparation-page .lab-footer .button-primary { padding-inline: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .preparation-progress button, .preparation-sequence-toolbar .lab-tabs button { transition: none; }
+}
+@media (max-width: 400px) {
+  .preparation-sequence-toolbar .lab-tabs { width: 100%; justify-content: space-between; gap: 3px; }
+  .preparation-sequence-toolbar .lab-tabs button { padding-inline: 6px; gap: 5px; font-size: 12px; }
+}

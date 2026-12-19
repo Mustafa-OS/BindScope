@@ -1,0 +1,15 @@
+[
+  {
+    "cid": "517055",
+    "iupac_name": "sodium benzoate",
+    "formula": "C7H5NaO2",
+    "mass_da": "144.10",
+    "smiles": "C1=CC=C(C=C1)C(=O)[O-].[Na+]",
+    "inchikey": "WXMKPNITSTVMEF-UHFFFAOYSA-M",
+    "xlogp": null,
+    "hbond_donors": 0,
+    "hbond_acceptors": 2,
+    "tpsa": 40.1,
+    "source": "PubChem CID 517055"
+  }
+]

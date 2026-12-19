@@ -1,0 +1,20 @@
+.workspace { --notch-width: 192px; --notch-height: 32px; --notch-corner-width: 22px; }
+.workspace::before {
+  mask:
+    linear-gradient(#000 0 0),
+    url('../../public/design/search-notch-left.svg') calc(50% - (var(--notch-width) - var(--notch-corner-width)) / 2) top / var(--notch-corner-width) var(--notch-height) no-repeat,
+    linear-gradient(#000 0 0) center top / calc(var(--notch-width) - 2 * var(--notch-corner-width) + 1px) var(--notch-height) no-repeat,
+    url('../../public/design/search-notch-right.svg') calc(50% + (var(--notch-width) - var(--notch-corner-width)) / 2) top / var(--notch-corner-width) var(--notch-height) no-repeat;
+  mask-composite: exclude, add, add, add;
+}
+.assistant-notch { position: absolute; top: -4px; left: 50%; z-index: 20; transform: translateX(-50%); display: flex; align-items: center; justify-content: center; gap: 9px; width: calc(var(--notch-width) - 32px); min-height: 40px; padding: 0 6px 4px; border-radius: 0 0 14px 14px; color: #50505d; font-size: 12px; font-weight: 500; white-space: nowrap; transition: color .2s; }
+.assistant-notch svg { color: #79718f; transition: transform .2s; }
+.assistant-notch:hover { color: #171722; }
+.assistant-notch:hover svg { transform: rotate(-10deg); }
+@media (max-width: 600px) {
+  .workspace { --notch-width: 176px; --notch-height: 28px; --notch-corner-width: 20px; }
+  .assistant-notch { min-height: 36px; gap: 7px; font-size: 11px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .assistant-notch, .assistant-notch svg { transition: none; }
+}

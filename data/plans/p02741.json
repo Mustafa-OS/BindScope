@@ -1,0 +1,128 @@
+{
+  "protocol": {
+    "design_id": "D02",
+    "goal": "Validate nanobody D02 binding to human C-reactive protein (CRP) in serum using sandwich ELISA and assess interference from SAP, PTX3, and rheumatoid factor",
+    "skill_level": "postgraduate",
+    "containment": "BSL-1",
+    "validation_assay": "sandwich ELISA",
+    "total_working_days": 14,
+    "stages": [
+      {
+        "n": 1,
+        "name": "Order synthetic gene",
+        "duration_hours": 2,
+        "wait_days": 14,
+        "equipment": [
+          "computer"
+        ],
+        "consumables": [
+          "gene synthesis service"
+        ],
+        "checkpoint": "Order confirmation email received for CRP nanobody gene sequence"
+      },
+      {
+        "n": 2,
+        "name": "Transform competent cells",
+        "duration_hours": 4,
+        "wait_days": 0,
+        "equipment": [
+          "incubator",
+          "microcentrifuge"
+        ],
+        "consumables": [
+          "competent cells",
+          "plasmid DNA",
+          "LB agar plates"
+        ],
+        "checkpoint": "Blue-white colony selection plates show growth of white colonies"
+      },
+      {
+        "n": 3,
+        "name": "Express the protein",
+        "duration_hours": 8,
+        "wait_days": 2,
+        "equipment": [
+          "shaking incubator",
+          "benchtop centrifuge",
+          "spectrophotometer"
+        ],
+        "consumables": [
+          "LB broth",
+          "antibiotics",
+          "lysis buffer"
+        ],
+        "checkpoint": "Spectrophotometer reading at 600nm indicates significant bacterial growth"
+      },
+      {
+        "n": 4,
+        "name": "Purify the protein",
+        "duration_hours": 6,
+        "wait_days": 0,
+        "equipment": [
+          "benchtop centrifuge",
+          "FPLC system",
+          "SDS-PAGE rig"
+        ],
+        "consumables": [
+          "affinity resin",
+          "elution buffer",
+          "SDS-PAGE gels"
+        ],
+        "checkpoint": "SDS-PAGE gel shows a single distinct band at the expected molecular weight"
+      },
+      {
+        "n": 5,
+        "name": "Assay binding to the target",
+        "duration_hours": 4,
+        "wait_days": 0,
+        "equipment": [
+          "plate reader",
+          "plate washer"
+        ],
+        "consumables": [
+          "ELISA plates",
+          "substrate",
+          "washing buffer"
+        ],
+        "checkpoint": "Plate reader detects a significant absorbance increase in the test wells compared to negative controls"
+      },
+      {
+        "n": 6,
+        "name": "Assay binding to each interferent",
+        "duration_hours": 4,
+        "wait_days": 0,
+        "equipment": [
+          "plate reader",
+          "plate washer"
+        ],
+        "consumables": [
+          "ELISA plates",
+          "substrate",
+          "washing buffer",
+          "serum amyloid P component (SAP)",
+          "Pentraxin 3 (PTX3)",
+          "Rheumatoid factor (IgM autoantibody)"
+        ],
+        "checkpoint": "Absorbance values remain low in wells containing interferents, indicating no cross-reactivity"
+      },
+      {
+        "n": 7,
+        "name": "Analyse the data",
+        "duration_hours": 2,
+        "wait_days": 0,
+        "equipment": [
+          "computer"
+        ],
+        "consumables": [],
+        "checkpoint": "Statistical analysis confirms binding specificity exceeds the selectivity margin threshold"
+      }
+    ],
+    "controls": [
+      "blank with no binder",
+      "known positive control"
+    ],
+    "safety_notes": "No human-derived material is used in this protocol as the target is recombinant protein and samples are synthetic."
+  },
+  "source": "fine-tuned adapter on Qwen/Qwen3.5-4B",
+  "at": "2026-11-15T01:56:36+00:00"
+}

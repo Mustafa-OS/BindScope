@@ -1,0 +1,23 @@
+{
+  "accession": "P0DJI8",
+  "name": "Serum amyloid A-1 protein",
+  "all_names": [
+    "Amyloid fibril protein AA",
+    "Amyloid protein A",
+    "SAA",
+    "Serum amyloid A-1 protein",
+    "Serum amyloid protein A(2-102)",
+    "Serum amyloid protein A(2-103)",
+    "Serum amyloid protein A(2-104)",
+    "Serum amyloid protein A(3-104)",
+    "Serum amyloid protein A(4-101)"
+  ],
+  "gene": "SAA1",
+  "genes": [
+    "SAA1"
+  ],
+  "length": 122,
+  "mass_da": 13546,
+  "sequence": "MKLLTGLVFCSLVLGVSSRSFFSFLGEAFDGARDMWRAYSDMREANYIGSDKYFHARGNYDAAKRGPGGAWAAEVITDARENIQRFFGHGAEDSLADQAANEWGRSGKDPNHFRPAGLPEKY",
+  "organism": "Homo sapiens"
+}

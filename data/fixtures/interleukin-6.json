@@ -1,0 +1,147 @@
+{
+  "slug": "interleukin-6",
+  "uniprot": "P05231",
+  "aliases": [
+    "Interleukin-6"
+  ],
+  "source": "tamarind",
+  "provenance": {
+    "design_job": "il6",
+    "design_tool": "BoltzGen, nanobody, numDesigns 100, budget 10",
+    "scoring_tool": "Boltz-2 two-chain complex, useMSA False",
+    "measured": "2026-11-15",
+    "note": "Real Tamarind output. Not simulated."
+  },
+  "interferents": [
+    "Interleukin-8",
+    "Tumor necrosis factor",
+    "Albumin"
+  ],
+  "designs": [
+    {
+      "design_id": "D010",
+      "sequence": "EVQLVESGGGLVQPGNSLRLSCAASGFNFSSSTMSWVRQAPGKGLEWVSSISNKSNNYGKLYADSVKGRFTISRDNAKTTLYLQMNSLRPEDTAVYYCTVGGGYPGLGYWGQGTLVTVSS",
+      "design_iptm": 0.40581,
+      "pass_filters": false,
+      "liability_score": "152",
+      "target_scores": {
+        "iptm": 0.21432219445705414,
+        "confidence": 0.8163889050483704
+      },
+      "interferent_scores": [
+        {
+          "name": "Interleukin-8",
+          "iptm": 0.2263893187046051
+        },
+        {
+          "name": "Tumor necrosis factor",
+          "iptm": 0.17234699428081512
+        },
+        {
+          "name": "Albumin",
+          "iptm": 0.25164932012557983
+        }
+      ]
+    },
+    {
+      "design_id": "D005",
+      "sequence": "EVQLVESGGGLVQPGGSLRLSCAASGGSVIGMAWYRQAPGKGRELVAGIIGSAKSYADSVKGRFTISRDNAKNTLYLQMNSLRPEDTAVYYCAGASLNGGPAWGQGTLVTVSS",
+      "design_iptm": 0.40194,
+      "pass_filters": false,
+      "liability_score": "136",
+      "target_scores": {
+        "iptm": 0.7151206135749817,
+        "confidence": 0.7805426716804504
+      },
+      "interferent_scores": [
+        {
+          "name": "Interleukin-8",
+          "iptm": 0.7031608819961548
+        },
+        {
+          "name": "Tumor necrosis factor",
+          "iptm": 0.8069543242454529
+        },
+        {
+          "name": "Albumin",
+          "iptm": 0.4023175835609436
+        }
+      ]
+    },
+    {
+      "design_id": "D003",
+      "sequence": "EVQLVESGGGLVQPGGSLRLSCAASGGTINAMAWYRQAPGKGRELVAGISGSTKSYADSVKGRFTISRDNAKNTLYLQMNSLRPEDTAVYYCAGVTSGGGVAWGQGTLVTVSS",
+      "design_iptm": 0.3789,
+      "pass_filters": false,
+      "liability_score": "136",
+      "target_scores": {
+        "iptm": 0.33358410000801086,
+        "confidence": 0.785950243473053
+      },
+      "interferent_scores": [
+        {
+          "name": "Interleukin-8",
+          "iptm": 0.5193443298339844
+        },
+        {
+          "name": "Tumor necrosis factor",
+          "iptm": 0.36231857538223267
+        },
+        {
+          "name": "Albumin",
+          "iptm": 0.22990478575229645
+        }
+      ]
+    },
+    {
+      "design_id": "D007",
+      "sequence": "EVQLVESGGGVVQPGNSLRLSCAASGFGSYGMSWVRQAPGKGLEWVSSIGSSGLSSETLYADSVKGRFTISRDNAKTTLYLQMNSLRPEDTALYYCTIGYDFGSYWGQGTLVTVSS",
+      "design_iptm": 0.371,
+      "pass_filters": false,
+      "liability_score": "120",
+      "target_scores": {
+        "iptm": 0.5692002773284912,
+        "confidence": 0.6227737069129944
+      },
+      "interferent_scores": [
+        {
+          "name": "Interleukin-8",
+          "iptm": 0.39692386984825134
+        },
+        {
+          "name": "Tumor necrosis factor",
+          "iptm": 0.34087488055229187
+        },
+        {
+          "name": "Albumin",
+          "iptm": 0.6755711436271667
+        }
+      ]
+    },
+    {
+      "design_id": "D009",
+      "sequence": "EVQLVESGGGLVQPGGSLRLSCAASGGDFSSYGMAWYRQAPGKGRELVAGISADGGTSYADSVKGRFTISRDNAKNTLYLQMNSLRPEDTAVYYCAAGSGFGEKGLGYWGQGTLVTVSS",
+      "design_iptm": 0.36665,
+      "pass_filters": false,
+      "liability_score": "141",
+      "target_scores": {
+        "iptm": 0.21860218048095703,
+        "confidence": 0.6208727359771729
+      },
+      "interferent_scores": [
+        {
+          "name": "Interleukin-8",
+          "iptm": 0.1961755007505417
+        },
+        {
+          "name": "Tumor necrosis factor",
+          "iptm": 0.28451186418533325
+        },
+        {
+          "name": "Albumin",
+          "iptm": 0.5044019818305969
+        }
+      ]
+    }
+  ]
+}

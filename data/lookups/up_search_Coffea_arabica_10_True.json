@@ -1,0 +1,92 @@
+[
+  {
+    "accession": "R4YZC3",
+    "name": "Linalool synthase TPS3, chloroplastic",
+    "gene": "TPS3",
+    "organism": "Coffea arabica",
+    "length": 596,
+    "mass_da": 68839,
+    "reviewed": true
+  },
+  {
+    "accession": "A0A6P6W6H5",
+    "name": "Limonene synthase, chloroplastic",
+    "gene": "TPS1",
+    "organism": "Coffea arabica",
+    "length": 606,
+    "mass_da": 69977,
+    "reviewed": true
+  },
+  {
+    "accession": "R4YXW8",
+    "name": "Linalool synthase TPS2, chloroplastic",
+    "gene": "TPS2",
+    "organism": "Coffea arabica",
+    "length": 572,
+    "mass_da": 66141,
+    "reviewed": true
+  },
+  {
+    "accession": "Q8H0D3",
+    "name": "3,7-dimethylxanthine N-methyltransferase 2",
+    "gene": "DXMT2",
+    "organism": "Coffea arabica",
+    "length": 384,
+    "mass_da": 43276,
+    "reviewed": true
+  },
+  {
+    "accession": "Q9AVK0",
+    "name": "7-methylxanthosine synthase 1",
+    "gene": "XMT1",
+    "organism": "Coffea arabica",
+    "length": 372,
+    "mass_da": 41842,
+    "reviewed": true
+  },
+  {
+    "accession": "Q84PP7",
+    "name": "Monomethylxanthine methyltransferase 2",
+    "gene": "MXMT2",
+    "organism": "Coffea arabica",
+    "length": 384,
+    "mass_da": 43472,
+    "reviewed": true
+  },
+  {
+    "accession": "Q9AVJ9",
+    "name": "Monomethylxanthine methyltransferase 1",
+    "gene": "MXMT1",
+    "organism": "Coffea arabica",
+    "length": 378,
+    "mass_da": 42747,
+    "reviewed": true
+  },
+  {
+    "accession": "Q8H0D2",
+    "name": "3,7-dimethylxanthine N-methyltransferase 1",
+    "gene": "DXMT1",
+    "organism": "Coffea arabica",
+    "length": 384,
+    "mass_da": 43248,
+    "reviewed": true
+  },
+  {
+    "accession": "A0A315",
+    "name": "Photosystem II protein D1",
+    "gene": "psbA",
+    "organism": "Coffea arabica",
+    "length": 353,
+    "mass_da": 38893,
+    "reviewed": true
+  },
+  {
+    "accession": "P48694",
+    "name": "Ribulose bisphosphate carboxylase large chain",
+    "gene": "rbcL",
+    "organism": "Coffea arabica",
+    "length": 481,
+    "mass_da": 53354,
+    "reviewed": true
+  }
+]

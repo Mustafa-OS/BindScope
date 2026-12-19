@@ -1,0 +1,347 @@
+{
+  "slug": "procalcitonin",
+  "uniprot": "P01258",
+  "aliases": [
+    "PCT",
+    "CALCA"
+  ],
+  "source": "placeholder",
+  "warning": "SIMULATED NUMBERS. Not Boltz output. Replace with real Tamarind results before showing this to anyone as a prediction.",
+  "interferents": [
+    "calcitonin",
+    "katacalcin",
+    "C-reactive protein"
+  ],
+  "designs": [
+    {
+      "design_id": "D01",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASCKKQQQSWVRQAPGKGLEWVSKWCWCDYCFRFTISRDNSKNTLYLQMNSLRAEDTAVYYCRSNGKDGNLYPWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.787,
+        "confidence": 0.737
+      },
+      "interferent_scores": [
+        {
+          "name": "calcitonin",
+          "iptm": 0.32
+        },
+        {
+          "name": "katacalcin",
+          "iptm": 0.268
+        },
+        {
+          "name": "C-reactive protein",
+          "iptm": 0.276
+        }
+      ]
+    },
+    {
+      "design_id": "D02",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASYVGATWVRQAPGKGLEWVSRQVDGSNSRFTISRDNSKNTLYLQMNSLRAEDTAVYYCLRRQWAWDWRRGANWTSWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.854,
+        "confidence": 0.804
+      },
+      "interferent_scores": [
+        {
+          "name": "calcitonin",
+          "iptm": 0.33
+        },
+        {
+          "name": "katacalcin",
+          "iptm": 0.307
+        },
+        {
+          "name": "C-reactive protein",
+          "iptm": 0.317
+        }
+      ]
+    },
+    {
+      "design_id": "D03",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASKHKFCDWVRQAPGKGLEWVSCKTLEQDKNRFTISRDNSKNTLYLQMNSLRAEDTAVYYCQDMKETWITCRWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.588,
+        "confidence": 0.538
+      },
+      "interferent_scores": [
+        {
+          "name": "calcitonin",
+          "iptm": 0.632
+        },
+        {
+          "name": "katacalcin",
+          "iptm": 0.632
+        },
+        {
+          "name": "C-reactive protein",
+          "iptm": 0.614
+        }
+      ]
+    },
+    {
+      "design_id": "D04",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASYCAYWWVRQAPGKGLEWVSHKNNQQIAFRFTISRDNSKNTLYLQMNSLRAEDTAVYYCVRQTKCGDTAFGMKFAWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.71,
+        "confidence": 0.66
+      },
+      "interferent_scores": [
+        {
+          "name": "calcitonin",
+          "iptm": 0.307
+        },
+        {
+          "name": "katacalcin",
+          "iptm": 0.377
+        },
+        {
+          "name": "C-reactive protein",
+          "iptm": 0.317
+        }
+      ]
+    },
+    {
+      "design_id": "D05",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASYALSTWVRQAPGKGLEWVSHQSMFPCIQVRFTISRDNSKNTLYLQMNSLRAEDTAVYYCYHCMIDMVLCWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.809,
+        "confidence": 0.759
+      },
+      "interferent_scores": [
+        {
+          "name": "calcitonin",
+          "iptm": 0.288
+        },
+        {
+          "name": "katacalcin",
+          "iptm": 0.598
+        },
+        {
+          "name": "C-reactive protein",
+          "iptm": 0.487
+        }
+      ]
+    },
+    {
+      "design_id": "D06",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASRMKLFWVRQAPGKGLEWVSQRTHIQGIRFTISRDNSKNTLYLQMNSLRAEDTAVYYCKFDYCGDEVIWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.405,
+        "confidence": 0.355
+      },
+      "interferent_scores": [
+        {
+          "name": "calcitonin",
+          "iptm": 0.251
+        },
+        {
+          "name": "katacalcin",
+          "iptm": 0.181
+        },
+        {
+          "name": "C-reactive protein",
+          "iptm": 0.226
+        }
+      ]
+    },
+    {
+      "design_id": "D07",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASYIWCNWVRQAPGKGLEWVSMADYVGYVRFTISRDNSKNTLYLQMNSLRAEDTAVYYCLYWAVKHPAVIVPPVCWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.501,
+        "confidence": 0.451
+      },
+      "interferent_scores": [
+        {
+          "name": "calcitonin",
+          "iptm": 0.127
+        },
+        {
+          "name": "katacalcin",
+          "iptm": 0.133
+        },
+        {
+          "name": "C-reactive protein",
+          "iptm": 0.155
+        }
+      ]
+    },
+    {
+      "design_id": "D08",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASEIAVRAKEWVRQAPGKGLEWVSDFAEERKTRPQRFTISRDNSKNTLYLQMNSLRAEDTAVYYCAHYWWSMHIMWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.889,
+        "confidence": 0.839
+      },
+      "interferent_scores": [
+        {
+          "name": "calcitonin",
+          "iptm": 0.481
+        },
+        {
+          "name": "katacalcin",
+          "iptm": 0.233
+        },
+        {
+          "name": "C-reactive protein",
+          "iptm": 0.441
+        }
+      ]
+    },
+    {
+      "design_id": "D09",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASSYGQMKWLIWVRQAPGKGLEWVSVNSMEFQLRFTISRDNSKNTLYLQMNSLRAEDTAVYYCARFWRYWTRGADQCFCWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.18,
+        "confidence": 0.13
+      },
+      "interferent_scores": [
+        {
+          "name": "calcitonin",
+          "iptm": 0.056
+        },
+        {
+          "name": "katacalcin",
+          "iptm": 0.053
+        },
+        {
+          "name": "C-reactive protein",
+          "iptm": 0.111
+        }
+      ]
+    },
+    {
+      "design_id": "D10",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASWIHFCWAYPWVRQAPGKGLEWVSCTLCRVMFNIHERFTISRDNSKNTLYLQMNSLRAEDTAVYYCPGNDMDRSVTLGVFDWCAWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.607,
+        "confidence": 0.557
+      },
+      "interferent_scores": [
+        {
+          "name": "calcitonin",
+          "iptm": 0.407
+        },
+        {
+          "name": "katacalcin",
+          "iptm": 0.289
+        },
+        {
+          "name": "C-reactive protein",
+          "iptm": 0.314
+        }
+      ]
+    },
+    {
+      "design_id": "D11",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASTQLHPQSWVRQAPGKGLEWVSWCEWQNIEHCIRRFTISRDNSKNTLYLQMNSLRAEDTAVYYCIEFAPTEMEGHIEYICWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.663,
+        "confidence": 0.613
+      },
+      "interferent_scores": [
+        {
+          "name": "calcitonin",
+          "iptm": 0.452
+        },
+        {
+          "name": "katacalcin",
+          "iptm": 0.483
+        },
+        {
+          "name": "C-reactive protein",
+          "iptm": 0.292
+        }
+      ]
+    },
+    {
+      "design_id": "D12",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASLKCGQCWVRQAPGKGLEWVSAHCGDYKNSRFTISRDNSKNTLYLQMNSLRAEDTAVYYCHKHQRECIRYIMWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.8,
+        "confidence": 0.75
+      },
+      "interferent_scores": [
+        {
+          "name": "calcitonin",
+          "iptm": 0.176
+        },
+        {
+          "name": "katacalcin",
+          "iptm": 0.434
+        },
+        {
+          "name": "C-reactive protein",
+          "iptm": 0.449
+        }
+      ]
+    },
+    {
+      "design_id": "D13",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASQKETLEEWVRQAPGKGLEWVSEMNRDPFERFTISRDNSKNTLYLQMNSLRAEDTAVYYCCKEYQDKYFPRWASFYIKWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.458,
+        "confidence": 0.408
+      },
+      "interferent_scores": [
+        {
+          "name": "calcitonin",
+          "iptm": 0.123
+        },
+        {
+          "name": "katacalcin",
+          "iptm": 0.084
+        },
+        {
+          "name": "C-reactive protein",
+          "iptm": 0.33
+        }
+      ]
+    },
+    {
+      "design_id": "D14",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASQDDFDAWVRQAPGKGLEWVSENLRYMVTRFTISRDNSKNTLYLQMNSLRAEDTAVYYCFCKLHQRDLPAEADCPPTWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.661,
+        "confidence": 0.611
+      },
+      "interferent_scores": [
+        {
+          "name": "calcitonin",
+          "iptm": 0.409
+        },
+        {
+          "name": "katacalcin",
+          "iptm": 0.345
+        },
+        {
+          "name": "C-reactive protein",
+          "iptm": 0.293
+        }
+      ]
+    },
+    {
+      "design_id": "D15",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASERNNTFWVRQAPGKGLEWVSCNCYFDKQMRFTISRDNSKNTLYLQMNSLRAEDTAVYYCLCGTQFWHGNLMDCKPKWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.657,
+        "confidence": 0.607
+      },
+      "interferent_scores": [
+        {
+          "name": "calcitonin",
+          "iptm": 0.283
+        },
+        {
+          "name": "katacalcin",
+          "iptm": 0.21
+        },
+        {
+          "name": "C-reactive protein",
+          "iptm": 0.235
+        }
+      ]
+    }
+  ]
+}

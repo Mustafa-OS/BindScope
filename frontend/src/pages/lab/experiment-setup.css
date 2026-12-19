@@ -1,0 +1,103 @@
+.experiment-layout { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 40px; align-items: start; padding-top: 16px; min-width: 0; }
+.experiment-layout, .experiment-layout * { scrollbar-width: none; }
+.experiment-layout::-webkit-scrollbar, .experiment-layout *::-webkit-scrollbar { display: none; width: 0; height: 0; }
+.experiment-form { display: flex; flex-direction: column; gap: 30px; min-width: 0; container-type: inline-size; }
+.experiment-section { display: flex; flex-direction: column; gap: 24px; min-width: 0; }
+.lab-page .experiment-section h2 { font-size: 18px; font-weight: 600; letter-spacing: -.35px; }
+.experiment-field-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.experiment-field { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.experiment-field > label { color: var(--ink-2); font-size: 14px; font-weight: 500; }
+.experiment-field input, .experiment-field textarea { width: 100%; min-width: 0; min-height: 46px; padding: 11px 14px; border: 1px solid var(--line); border-radius: 10px; color: var(--ink); background: #fff; font-size: 15px; line-height: 1.6; transition: border-color .18s; }
+.experiment-field input:hover, .experiment-field textarea:hover { border-color: #b4b6bd; }
+.experiment-field textarea { min-height: 104px; resize: vertical; }
+.experiment-measurement { padding-top: 28px; border-top: 1px solid var(--line-soft); }
+.experiment-measurement-controls { display: grid; grid-template-columns: minmax(0, 1fr) minmax(170px, 200px); gap: 24px; align-items: start; }
+.experiment-readouts { min-width: 0; margin: 0; padding: 0; border: 0; }
+.experiment-readouts legend { margin-bottom: 12px; padding: 0; color: var(--ink-2); font-size: 14px; font-weight: 500; }
+.experiment-readout-options { display: flex; flex-wrap: wrap; gap: 8px; }
+.experiment-readout-option { position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 44px; padding: 11px 16px; border-radius: 999px; color: var(--muted); cursor: pointer; transition: background .18s, color .18s; }
+.experiment-readout-option > input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.experiment-readout-option > span { font-size: 14px; font-weight: 500; }
+.experiment-readout-option > small { color: var(--muted); font-size: 12px; }
+.experiment-readout-option:hover { background: var(--surface-2); color: var(--ink); }
+.experiment-readout-option.is-selected { background: var(--surface-3); color: var(--ink); }
+.experiment-readout-option.is-selected > span { font-weight: 600; }
+.experiment-readout-option:has(input:focus-visible) { outline: 2px solid var(--focus); outline-offset: 3px; }
+.experiment-reader { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.experiment-reader > span { color: var(--ink-2); font-size: 14px; font-weight: 500; }
+.experiment-reader-trigger { display: flex; align-items: center; justify-content: space-between; gap: 14px; width: 100%; min-height: 44px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--ink-2); font-size: 14px; text-align: left; transition: background .18s, border-color .18s; }
+.experiment-reader-trigger > span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.experiment-reader-trigger > svg { flex-shrink: 0; color: var(--muted); transition: rotate .2s; }
+.experiment-reader-trigger:hover, .experiment-reader-trigger[aria-expanded='true'] { background: var(--surface-2); border-color: #b4b6bd; }
+.experiment-reader-trigger[aria-expanded='true'] > svg { rotate: 180deg; }
+.experiment-reader-trigger:focus-visible { border-radius: 999px; }
+.experiment-reader-menu { position: fixed; z-index: 120; display: flex; flex-direction: column; gap: 2px; max-height: min(240px, calc(100dvh - 32px)); padding: 6px; overflow: auto; border: 1px solid var(--line); border-radius: 16px; background: #fff; box-shadow: 0 8px 28px rgb(23 24 30 / 10%); scrollbar-width: none; }
+.experiment-reader-menu::-webkit-scrollbar { display: none; }
+.experiment-reader-menu > button { display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; min-height: 42px; padding: 10px; border-radius: 10px; color: var(--ink-2); font-size: 14px; text-align: left; }
+.experiment-reader-menu > button[data-active='true'] { background: var(--surface-3); }
+.experiment-reader-menu > button[aria-selected='true'] { font-weight: 500; }
+.experiment-reader-menu > button > svg { flex-shrink: 0; }
+.experiment-reference { padding-top: 24px; border-top: 1px solid var(--line-soft); }
+.experiment-reference .lab-field > span { color: var(--muted); font-size: 12px; font-weight: 400; }
+.experiment-reference .lab-reference { gap: 12px; margin-top: 4px; }
+.experiment-reference .lab-reference > svg { color: var(--muted); width: 16px; }
+.experiment-reference .lab-underlined { min-height: 36px; padding: 8px 12px; border-radius: 999px; text-decoration: none; font-size: 13px; }
+.experiment-reference .lab-underlined:hover { color: var(--ink); background: var(--surface-2); }
+.experiment-inspector { min-width: 0; padding: 8px 0 8px 28px; border-left: 1px solid var(--line-soft); }
+.experiment-protein { display: flex; align-items: center; gap: 14px; min-width: 0; }
+.experiment-protein > div { min-width: 0; }
+.experiment-protein > div > span { color: var(--muted); font-size: 12px; }
+.lab-page .experiment-protein h2 { margin: 5px 0 0; font-size: 26px; font-weight: 600; letter-spacing: -.7px; overflow-wrap: anywhere; }
+.lab-page .experiment-protein p { margin-top: 6px; color: var(--muted); font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
+.experiment-sequence-metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin: 28px 0; }
+.experiment-sequence-metrics > div { display: flex; flex-direction: column; gap: 8px; }
+.experiment-sequence-metrics dt { color: var(--muted); font-size: 12px; }
+.experiment-sequence-metrics dd { display: flex; align-items: baseline; gap: 7px; margin: 0; color: var(--ink); font-size: 28px; font-weight: 500; font-variant-numeric: tabular-nums; letter-spacing: -.7px; }
+.experiment-sequence-metrics small { color: var(--muted); font-size: 12px; font-weight: 400; letter-spacing: 0; }
+.experiment-record { display: flex; flex-direction: column; margin: 0; }
+.experiment-record > div { display: flex; align-items: baseline; justify-content: space-between; gap: 18px; padding: 14px 0; border-bottom: 1px solid var(--line-soft); font-size: 14px; }
+.experiment-record dt { color: var(--muted); flex-shrink: 0; }
+.experiment-record dd { margin: 0; min-width: 0; color: var(--ink-2); text-align: right; overflow-wrap: anywhere; }
+.experiment-record dd > span { display: inline-flex; align-items: baseline; flex-wrap: wrap; justify-content: flex-end; gap: 7px; }
+.experiment-record dd small { color: var(--muted); font-size: 12px; }
+.experiment-plan-overview { margin-top: 18px; }
+.experiment-plan-overview summary { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 10px 0; color: var(--ink-2); font-size: 14px; list-style: none; cursor: pointer; }
+.experiment-plan-overview summary::-webkit-details-marker { display: none; }
+.experiment-plan-overview summary > svg { color: var(--muted); }
+.experiment-plan-overview summary small { margin-left: auto; font-size: 12px; }
+.experiment-plan-overview .sequence-disclosure-content ol { display: flex; flex-direction: column; gap: 20px; padding: 12px 0 18px; }
+.experiment-plan-overview li { display: flex; align-items: baseline; gap: 16px; }
+.experiment-plan-overview li > span { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+.experiment-plan-overview li > strong { color: var(--ink-2); font-size: 14px; font-weight: 500; }
+.experiment-plan-source { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; margin-top: 16px; color: var(--muted); }
+.experiment-plan-source > span { padding: 4px 10px; border-radius: 999px; box-shadow: inset 0 0 0 1px var(--line); font-size: 12px; }
+.experiment-plan-source small { font-size: 12px; line-height: 1.6; overflow-wrap: anywhere; }
+@media (max-width: 1100px) {
+  .experiment-layout { grid-template-columns: minmax(0, 1fr) 300px; gap: 28px; }
+  .experiment-inspector { padding-left: 24px; }
+  .experiment-readout-option { padding-inline: 12px; }
+}
+@media (max-width: 850px) {
+  .experiment-layout { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .experiment-inspector { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 32px; padding: 28px 0 0; border-left: 0; border-top: 1px solid var(--line-soft); }
+  .experiment-protein, .experiment-sequence-metrics { grid-column: 1; }
+  .experiment-record { grid-column: 2; grid-row: 1 / 4; }
+  .experiment-plan-overview, .experiment-plan-source { grid-column: 1 / -1; }
+}
+@media (max-width: 500px) {
+  .experiment-layout { padding-top: 4px; }
+  .experiment-field-row { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .experiment-field input, .experiment-field textarea { font-size: 16px; }
+  .experiment-readout-options { gap: 6px; }
+  .experiment-readout-option { justify-content: space-between; flex: 1 1 100%; padding-inline: 16px; }
+  .experiment-inspector { display: flex; flex-direction: column; }
+  .experiment-reference .lab-reference { align-items: flex-start; }
+  .experiment-reference .lab-file-chip { max-width: 100%; }
+}
+@container (max-width: 520px) {
+  .experiment-measurement-controls { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .experiment-reader { max-width: 280px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .experiment-field input, .experiment-field textarea, .experiment-readout-option, .experiment-reader-trigger, .experiment-reader-trigger > svg { transition: none; }
+}

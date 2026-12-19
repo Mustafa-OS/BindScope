@@ -1,0 +1,16 @@
+{
+  "accession": "P02741",
+  "name": "C-reactive protein",
+  "all_names": [
+    "C-reactive protein",
+    "C-reactive protein(1-205)"
+  ],
+  "gene": "CRP",
+  "genes": [
+    "CRP"
+  ],
+  "length": 224,
+  "mass_da": 25039,
+  "sequence": "MEKLLCFLVLTSLSHAFGQTDMSRKAFVFPKESDTSYVSLKAPLTKPLKAFTVCLHFYTELSSTRGYSIFSYATKRQDNEILIFWSKDIGYSFTVGGSEILFEVPEVTVAPVHICTSWESASGIVEFWVDGKPRVRKSLKKGYTVGAEASIILGQEQDSFGGNFEGSQSLVGDIGNVNMWDFVLSPDEINTIYLGGPFSPNVLNWRALKYEVQGEVFTKPQLWP",
+  "organism": "Homo sapiens"
+}

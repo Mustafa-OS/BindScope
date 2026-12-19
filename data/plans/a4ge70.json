@@ -1,0 +1,125 @@
+{
+  "protocol": {
+    "design_id": "D07",
+    "goal": "Validate D07 nanobody for coffee detection via sandwich ELISA",
+    "skill_level": "postgraduate",
+    "containment": "BSL-1",
+    "validation_assay": "sandwich ELISA",
+    "total_working_days": 14,
+    "stages": [
+      {
+        "n": 1,
+        "name": "Order synthetic gene",
+        "duration_hours": 2,
+        "wait_days": 14,
+        "equipment": [
+          "computer"
+        ],
+        "consumables": [
+          "synthetic gene oligos"
+        ],
+        "checkpoint": "Order confirmation email received for D07 gene sequence"
+      },
+      {
+        "n": 2,
+        "name": "Transform competent cells",
+        "duration_hours": 4,
+        "wait_days": 2,
+        "equipment": [
+          "incubator",
+          "microcentrifuge"
+        ],
+        "consumables": [
+          "competent cells",
+          "plasmid DNA",
+          "LB agar plates"
+        ],
+        "checkpoint": "Blue/white colony selection plates show growth on antibiotic plates"
+      },
+      {
+        "n": 3,
+        "name": "Express the protein",
+        "duration_hours": 8,
+        "wait_days": 3,
+        "equipment": [
+          "shaking incubator",
+          "benchtop centrifuge",
+          "spectrophotometer"
+        ],
+        "consumables": [
+          "LB broth",
+          "IPTG",
+          "sterile water"
+        ],
+        "checkpoint": "Spectrophotometer reading at 600nm indicates significant bacterial growth"
+      },
+      {
+        "n": 4,
+        "name": "Purify the protein",
+        "duration_hours": 6,
+        "wait_days": 1,
+        "equipment": [
+          "benchtop centrifuge",
+          "FPLC system",
+          "SDS-PAGE rig"
+        ],
+        "consumables": [
+          "Ni-NTA resin",
+          "elution buffer",
+          "SDS-PAGE gels"
+        ],
+        "checkpoint": "SDS-PAGE gel shows a single distinct band at expected molecular weight"
+      },
+      {
+        "n": 5,
+        "name": "Assay binding to the target",
+        "duration_hours": 4,
+        "wait_days": 0,
+        "equipment": [
+          "plate reader",
+          "plate washer"
+        ],
+        "consumables": [
+          "96-well plates",
+          "coated target antigen",
+          "detection antibodies"
+        ],
+        "checkpoint": "Plate reader data shows high absorbance for target-coated wells"
+      },
+      {
+        "n": 6,
+        "name": "Assay binding to each interferent",
+        "duration_hours": 4,
+        "wait_days": 0,
+        "equipment": [
+          "plate reader",
+          "plate washer"
+        ],
+        "consumables": [
+          "96-well plates",
+          "coated target antigen",
+          "detection antibodies"
+        ],
+        "checkpoint": "Plate reader data shows low absorbance for interferent-coated wells"
+      },
+      {
+        "n": 7,
+        "name": "Analyse the data",
+        "duration_hours": 4,
+        "wait_days": 0,
+        "equipment": [
+          "computer"
+        ],
+        "consumables": [],
+        "checkpoint": "Statistical analysis confirms significant difference between target and interferent binding"
+      }
+    ],
+    "controls": [
+      "blank well with no binder",
+      "known positive control with high affinity binder"
+    ],
+    "safety_notes": "No human-derived material used in this protocol."
+  },
+  "source": "fine-tuned adapter on Qwen/Qwen3.5-4B",
+  "at": "2026-11-15T03:03:47+00:00"
+}

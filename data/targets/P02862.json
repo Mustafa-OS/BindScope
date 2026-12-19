@@ -1,0 +1,13 @@
+{
+  "accession": "P02862",
+  "name": "Glutenin, high molecular weight subunit PC237",
+  "all_names": [
+    "Glutenin, high molecular weight subunit PC237"
+  ],
+  "gene": null,
+  "genes": [],
+  "length": 39,
+  "mass_da": 4061,
+  "sequence": "LVSVEHQAARLKVAKAQQLAAQLPAMCRLEGGDALSASQ",
+  "organism": "Triticum aestivum"
+}

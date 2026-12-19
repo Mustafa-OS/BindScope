@@ -1,0 +1,29 @@
+[
+  {
+    "accession": "P10388",
+    "name": "Glutenin, high molecular weight subunit DX5",
+    "gene": "GLU-1D-1D",
+    "organism": "Triticum aestivum",
+    "length": 848,
+    "mass_da": 90293,
+    "reviewed": true
+  },
+  {
+    "accession": "P10386",
+    "name": "Glutenin, low molecular weight subunit 1D1",
+    "gene": null,
+    "organism": "Triticum aestivum",
+    "length": 307,
+    "mass_da": 34928,
+    "reviewed": true
+  },
+  {
+    "accession": "P10387",
+    "name": "Glutenin, high molecular weight subunit DY10",
+    "gene": "GLU-D1-2B",
+    "organism": "Triticum aestivum",
+    "length": 648,
+    "mass_da": 69629,
+    "reviewed": true
+  }
+]

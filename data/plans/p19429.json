@@ -1,0 +1,125 @@
+{
+  "protocol": {
+    "design_id": "D07",
+    "goal": "Produce and validate a nanobody binder for human cardiac troponin I with high selectivity over troponin isoforms.",
+    "skill_level": "postgraduate",
+    "containment": "BSL-1",
+    "validation_assay": "sandwich ELISA",
+    "total_working_days": 18,
+    "stages": [
+      {
+        "n": 1,
+        "name": "Order synthetic gene",
+        "duration_hours": 2.0,
+        "wait_days": 10.0,
+        "equipment": [
+          "computer"
+        ],
+        "consumables": [
+          "DNA plasmid"
+        ],
+        "checkpoint": "Sequence-verified plasmid is received."
+      },
+      {
+        "n": 2,
+        "name": "Transform competent cells",
+        "duration_hours": 4.0,
+        "wait_days": 1.0,
+        "equipment": [
+          "incubator"
+        ],
+        "consumables": [
+          "competent E. coli",
+          "LB agar plates"
+        ],
+        "checkpoint": "Colonies grow on selective agar plates."
+      },
+      {
+        "n": 3,
+        "name": "Express the protein",
+        "duration_hours": 6.0,
+        "wait_days": 1.0,
+        "equipment": [
+          "shaking incubator"
+        ],
+        "consumables": [
+          "LB broth",
+          "IPTG"
+        ],
+        "checkpoint": "Protein expression is observed via SDS-PAGE."
+      },
+      {
+        "n": 4,
+        "name": "Purify the protein",
+        "duration_hours": 8.0,
+        "wait_days": 0.0,
+        "equipment": [
+          "FPLC system",
+          "microcentrifuge"
+        ],
+        "consumables": [
+          "Ni-NTA resin",
+          "Imidazole",
+          "PBS buffer"
+        ],
+        "checkpoint": "Single band of the nanobody is visible on SDS-PAGE."
+      },
+      {
+        "n": 5,
+        "name": "Assay binding to the target",
+        "duration_hours": 6.0,
+        "wait_days": 0.0,
+        "equipment": [
+          "plate reader",
+          "plate washer"
+        ],
+        "consumables": [
+          "cTnI protein",
+          "ELISA plate",
+          "HRP-conjugate"
+        ],
+        "checkpoint": "Absorbance signal is significantly higher than blank."
+      },
+      {
+        "n": 6,
+        "name": "Assay binding to each interferent",
+        "duration_hours": 12.0,
+        "wait_days": 0.0,
+        "equipment": [
+          "plate reader",
+          "plate washer"
+        ],
+        "consumables": [
+          "Slow skeletal troponin I",
+          "Cardiac troponin C",
+          "Cardiac troponin T",
+          "ELISA plate"
+        ],
+        "checkpoint": "Binding signals for interferents are minimal compared to target."
+      },
+      {
+        "n": 7,
+        "name": "Analyse the data",
+        "duration_hours": 4.0,
+        "wait_days": 0.0,
+        "equipment": [
+          "computer"
+        ],
+        "consumables": [
+          "data sheets"
+        ],
+        "checkpoint": "Binding affinity and selectivity ratios are calculated."
+      }
+    ],
+    "controls": [
+      "Blank well with no nanobody",
+      "Known positive control anti-cTnI antibody"
+    ],
+    "safety_notes": [
+      "Handle human serum with universal precautions",
+      "use BSL-2 protocols if serum is from unknown sources."
+    ]
+  },
+  "source": "earlier run",
+  "at": "2026-11-14T22:42:44+00:00"
+}

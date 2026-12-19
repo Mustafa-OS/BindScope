@@ -1,0 +1,15 @@
+[
+  {
+    "cid": "5570",
+    "iupac_name": "1-methylpyridin-1-ium-3-carboxylate",
+    "formula": "C7H7NO2",
+    "mass_da": "137.14",
+    "smiles": "C[N+]1=CC=CC(=C1)C(=O)[O-]",
+    "inchikey": "WWNNZCOKKKDOPX-UHFFFAOYSA-N",
+    "xlogp": 1.2,
+    "hbond_donors": 0,
+    "hbond_acceptors": 2,
+    "tpsa": 44,
+    "source": "PubChem CID 5570"
+  }
+]

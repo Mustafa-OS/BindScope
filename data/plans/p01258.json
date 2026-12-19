@@ -1,0 +1,140 @@
+{
+  "protocol": {
+    "design_id": "D02",
+    "goal": "Express and test nanobody D02 for binding human procalcitonin in human serum by sandwich ELISA.",
+    "skill_level": "postgraduate",
+    "containment": "BSL-2",
+    "validation_assay": "sandwich ELISA",
+    "total_working_days": 7,
+    "stages": [
+      {
+        "n": 1,
+        "name": "Order synthetic gene",
+        "duration_hours": 1.0,
+        "wait_days": 3.0,
+        "equipment": [
+          "computer"
+        ],
+        "consumables": [
+          "synthetic gene construct"
+        ],
+        "checkpoint": "Gene synthesis order is confirmed with sequence and delivery date."
+      },
+      {
+        "n": 2,
+        "name": "Transform competent cells",
+        "duration_hours": 2.0,
+        "wait_days": 1.0,
+        "equipment": [
+          "water bath",
+          "incubator"
+        ],
+        "consumables": [
+          "competent E. coli cells",
+          "plasmid DNA",
+          "LB agar plates",
+          "antibiotic"
+        ],
+        "checkpoint": "Colonies appear on the selective plates after overnight incubation."
+      },
+      {
+        "n": 3,
+        "name": "Express the protein",
+        "duration_hours": 8.0,
+        "wait_days": 1.0,
+        "equipment": [
+          "shaking incubator",
+          "spectrophotometer",
+          "sonicator",
+          "benchtop centrifuge"
+        ],
+        "consumables": [
+          "culture medium",
+          "antibiotic",
+          "IPTG",
+          "lysis buffer"
+        ],
+        "checkpoint": "Culture grows to the target OD, and the expressed nanobody is present in the lysate."
+      },
+      {
+        "n": 4,
+        "name": "Purify the protein",
+        "duration_hours": 6.0,
+        "wait_days": 0.0,
+        "equipment": [
+          "FPLC system",
+          "SDS-PAGE rig"
+        ],
+        "consumables": [
+          "affinity chromatography column",
+          "equilibration buffer",
+          "elution buffer",
+          "SDS-PAGE gel",
+          "sample buffer"
+        ],
+        "checkpoint": "Eluted fractions show a single band at the expected nanobody size."
+      },
+      {
+        "n": 5,
+        "name": "Assay binding to the target",
+        "duration_hours": 5.0,
+        "wait_days": 0.0,
+        "equipment": [
+          "plate reader",
+          "plate washer"
+        ],
+        "consumables": [
+          "ELISA plate",
+          "capture antibody",
+          "PCT-spiked human serum",
+          "detection antibody",
+          "TMB substrate",
+          "stop solution"
+        ],
+        "checkpoint": "Known positive control shows strong signal while the blank background is low."
+      },
+      {
+        "n": 6,
+        "name": "Assay binding to each interferent",
+        "duration_hours": 5.0,
+        "wait_days": 0.0,
+        "equipment": [
+          "plate reader",
+          "plate washer"
+        ],
+        "consumables": [
+          "ELISA plate",
+          "free calcitonin",
+          "free katacalcin",
+          "free N-procalcitonin",
+          "TMB substrate",
+          "stop solution"
+        ],
+        "checkpoint": "Free calcitonin, free katacalcin, and free N-procalcitonin each give signal at or below the blank."
+      },
+      {
+        "n": 7,
+        "name": "Analyse the data",
+        "duration_hours": 1.0,
+        "wait_days": 0.0,
+        "equipment": [
+          "computer"
+        ],
+        "consumables": [
+          "ELISA data files"
+        ],
+        "checkpoint": "Selectivity margin is calculated from target and interferent signals."
+      }
+    ],
+    "controls": [
+      "blank with no binder",
+      "known positive control"
+    ],
+    "safety_notes": [
+      "Human serum is human-derived material",
+      "handle under BSL-2 and decontaminate all waste."
+    ]
+  },
+  "source": "earlier run",
+  "at": "2026-11-14T22:42:44+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "accession": "P61626",
+  "name": "Lysozyme C",
+  "all_names": [
+    "1,4-beta-N-acetylmuramidase C",
+    "Lysozyme C"
+  ],
+  "gene": "LYZ",
+  "genes": [
+    "LYZ"
+  ],
+  "length": 148,
+  "mass_da": 16537,
+  "sequence": "MKALIVLGLVLLSVTVQGKVFERCELARTLKRLGMDGYRGISLANWMCLAKWESGYNTRATNYNAGDRSTDYGIFQINSRYWCNDGKTPGAVNACHLSCSALLQDNIADAVACAKRVVRDPQGIRAWVAWRNRCQNRDVRQYVQGCGV",
+  "organism": "Homo sapiens"
+}

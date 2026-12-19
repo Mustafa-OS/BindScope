@@ -1,0 +1,20 @@
+{
+  "accession": "P01258",
+  "name": "Calcitonin",
+  "all_names": [
+    "CCP",
+    "CT",
+    "Calcitonin",
+    "Calcitonin carboxyl-terminal peptide",
+    "Katacalcin",
+    "PDN-21"
+  ],
+  "gene": "CALCA",
+  "genes": [
+    "CALCA"
+  ],
+  "length": 141,
+  "mass_da": 15467,
+  "sequence": "MGFQKFSPFLALSILVLLQAGSLHAAPFRSALESSPADPATLSEDEARLLLAALVQDYVQMKASELEQEQEREGSSLDSPRSKRCGNLSTCMLGTYTQDFNKFHTFPQTAIGVGAPGKKRDMSSDLERDHRPHVSMPQNAN",
+  "organism": "Homo sapiens"
+}

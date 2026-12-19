@@ -1,0 +1,21 @@
+{
+  "accession": "P07288",
+  "name": "Prostate-specific antigen",
+  "all_names": [
+    "Gamma-seminoprotein",
+    "Kallikrein-3",
+    "P-30 antigen",
+    "PSA",
+    "Prostate-specific antigen",
+    "Semenogelase",
+    "Seminin"
+  ],
+  "gene": "KLK3",
+  "genes": [
+    "KLK3"
+  ],
+  "length": 261,
+  "mass_da": 28741,
+  "sequence": "MWVPVVFLTLSVTWIGAAPLILSRIVGGWECEKHSQPWQVLVASRGRAVCGGVLVHPQWVLTAAHCIRNKSVILLGRHSLFHPEDTGQVFQVSHSFPHPLYDMSLLKNRFLRPGDDSSHDLMLLRLSEPAELTDAVKVMDLPTQEPALGTTCYASGWGSIEPEEFLTPKKLQCVDLHVISNDVCAQVHPQKVTKFMLCAGRWTGGKSTCSGDSGGPLVCNGVLQGITSWGSEPCALPERPSLYTKVVHYRKWIKDTIVANP",
+  "organism": "Homo sapiens"
+}

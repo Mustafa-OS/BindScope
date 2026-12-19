@@ -1,0 +1,16 @@
+{
+  "accession": "P19237",
+  "name": "Troponin I, slow skeletal muscle",
+  "all_names": [
+    "Troponin I, slow skeletal muscle",
+    "Troponin I, slow-twitch isoform"
+  ],
+  "gene": "TNNI1",
+  "genes": [
+    "TNNI1"
+  ],
+  "length": 187,
+  "mass_da": 21692,
+  "sequence": "MPEVERKPKITASRKLLLKSLMLAKAKECWEQEHEEREAEKVRYLAERIPTLQTRGLSLSALQDLCRELHAKVEVVDEERYDIEAKCLHNTREIKDLKLKVMDLRGKFKRPPLRRVRVSADAMLRALLGSKHKVSMDLRANLKSVKKEDTEKERPVEVGDWRKNVEAMSGMEGRKKMFDAAKSPTSQ",
+  "organism": "Homo sapiens"
+}

@@ -1,0 +1,83 @@
+.trial-protein { display: flex; flex-direction: column; align-self: start; min-width: 0; padding: 20px; border: 1px solid #e8e7ed; border-radius: 20px; background: #fff; box-shadow: 0 10px 40px #37304d04; }
+.trial-protein-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+.trial-protein .trial-protein-heading h3 { font-size: 24px; font-weight: 600; letter-spacing: -.7px; }
+.trial-protein-heading .lab-eyebrow { margin-bottom: 2px; font-size: 11px; }
+.trial-protein-source { display: inline-flex; align-items: center; gap: 5px; max-width: 130px; color: #787585; font-size: 10px; line-height: 1.4; }
+.trial-protein-source > i { width: 5px; height: 5px; flex-shrink: 0; border-radius: 50%; background: #afa2c5; }
+.trial-protein-stage { position: relative; height: 280px; isolation: isolate; overflow: hidden; border-radius: 12px; background: radial-gradient(ellipse at 36% 38%, #ece6f6aa, transparent 58%), radial-gradient(ellipse at 74% 68%, #e6f2f0ba, transparent 62%), #fafafb; }
+.trial-protein-stage::before { position: absolute; z-index: -1; inset: 0; background-image: linear-gradient(#8d849e09 1px, transparent 1px), linear-gradient(90deg, #8d849e09 1px, transparent 1px); background-size: 28px 28px; mask-image: radial-gradient(ellipse, transparent 30%, #000); pointer-events: none; content: ''; }
+.trial-protein-registration { position: absolute; z-index: 1; inset: 14px; pointer-events: none; }
+.trial-protein-registration i { position: absolute; width: 9px; height: 9px; border-color: #c1b9cf; border-style: solid; border-width: 0; opacity: .7; }
+.trial-protein-registration i:nth-child(1) { top: 0; left: 0; border-top-width: 1px; border-left-width: 1px; }
+.trial-protein-registration i:nth-child(2) { top: 0; right: 0; border-top-width: 1px; border-right-width: 1px; }
+.trial-protein-registration i:nth-child(3) { bottom: 0; left: 0; border-bottom-width: 1px; border-left-width: 1px; }
+.trial-protein-registration i:nth-child(4) { bottom: 0; right: 0; border-bottom-width: 1px; border-right-width: 1px; }
+.trial-protein-stage-label { position: absolute; z-index: 2; top: 23px; left: 24px; color: #786b85; font-size: 9px; letter-spacing: .08em; text-transform: uppercase; pointer-events: none; }
+.trial-protein-model { position: absolute; inset: 20px 2px 30px; }
+.trial-protein .structure-note, .trial-protein-dialog .structure-note { position: absolute; inset: 0; display: grid; place-items: center; padding: 40px 28px; color: var(--muted); text-align: center; font-size: 12px; line-height: 1.6; }
+.trial-protein-missing { position: absolute; inset: 36px 30px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 10px; text-align: center; }
+.trial-protein-missing-icon { display: grid; place-items: center; width: 62px; height: 62px; margin-bottom: 3px; border: 1px solid #dcd5e6; border-radius: 17px; background: #ffffff7a; color: #a091b5; box-shadow: 0 4px 20px #67547805; }
+.trial-protein-missing > strong { color: #6d637d; font-size: 13px; font-weight: 500; }
+.trial-protein-missing > p { max-width: 225px; color: #776c84; font-size: 11px; line-height: 1.6; }
+.trial-protein-stage-footer { position: absolute; z-index: 2; right: 22px; bottom: 20px; left: 24px; display: flex; align-items: center; justify-content: space-between; gap: 10px; pointer-events: none; }
+.trial-protein-stage-footer > span { color: #776c84; font-size: 9px; }
+.trial-protein-stage-footer > div { display: flex; gap: 3px; pointer-events: auto; }
+.trial-protein-stage-footer button { display: grid; place-items: center; width: 29px; height: 29px; border-radius: 8px; background: #ffffffa6; color: #7b6e8e; }
+.trial-protein-stage-footer button:hover { background: #fff; color: #5e487e; }
+.trial-protein-model-caption { display: flex; justify-content: space-between; gap: 8px; margin-top: 9px; color: #786b85; font-size: 10px; line-height: 1.5; }
+.trial-protein-chain-key { display: inline-flex; align-items: center; gap: 4px; flex-shrink: 0; }
+.trial-protein-chain-key > i { width: 5px; height: 5px; border-radius: 50%; background: #79bbc4; }
+.trial-protein-chain-key > i + i { margin-right: 2px; background: #8764db; }
+.trial-protein .trial-protein-reference-note { margin-top: 6px; color: #786b85; font-size: 10px; line-height: 1.5; }
+.trial-protein-evidence { display: grid; grid-template-columns: 1.15fr 1fr; gap: 14px; margin: 18px 0 0; padding: 16px 0; border-block: 1px solid #efedf2; }
+.trial-protein-evidence > div { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.trial-protein-evidence > div + div { padding-left: 16px; border-left: 1px solid #efedf2; }
+.trial-protein-evidence dt { color: #786b85; font-size: 10px; }
+.trial-protein-evidence dd { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px; margin: 0; color: #494052; font-size: 22px; font-weight: 500; line-height: 1.2; letter-spacing: -.5px; font-variant-numeric: tabular-nums; }
+.trial-protein-evidence dd small { color: #786b85; font-size: 9px; font-weight: 400; letter-spacing: 0; }
+.trial-protein-target { display: flex; flex-direction: column; gap: 3px; margin-top: 16px; }
+.trial-protein-target > span { color: #786b85; font-size: 10px; }
+.trial-protein-target > strong { color: #665c71; font-size: 12px; font-weight: 500; line-height: 1.5; }
+.trial-protein-target > small { color: #786b85; font-size: 10px; }
+.trial-protein-sequence { margin-top: 18px; }
+.trial-protein-sequence > header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.trial-protein-sequence h4 { margin: 0; color: #6f6479; font-size: 11px; font-weight: 500; }
+.trial-protein-sequence header > div > span { display: block; margin-top: 3px; color: #786b85; font-size: 9px; }
+.trial-protein-copy { display: inline-flex; align-items: center; gap: 5px; min-height: 30px; color: #78658b; font-size: 10px; }
+.trial-protein-copy:hover { color: #645078; }
+.trial-protein .sequence-map { display: flex; align-items: flex-end; gap: 1px; height: 31px; margin-top: 10px; padding: 4px 0; }
+.trial-protein .sequence-residue { display: block; flex: 1 1 0; min-width: 0; min-height: 2px; padding: 0; border: 0; border-radius: 1px; }
+.trial-protein .sequence-residue.is-active, .trial-protein .sequence-residue:focus-visible { outline: 1.5px solid #9781bb; outline-offset: 1px; }
+.trial-protein .sequence-map-readout { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; min-height: 16px; margin-top: 3px; color: #786b85; font-size: 9px; }
+.trial-protein .sequence-map-readout > span:last-child { text-align: right; }
+.trial-protein-disclosure { display: inline-flex; align-items: center; gap: 5px; margin-top: 5px; padding: 4px 0; color: #78658b; font-size: 10px; }
+.trial-protein-disclosure:hover { color: #645078; }
+.trial-protein-disclosure svg { transition: rotate .18s; }
+.trial-protein-disclosure svg.is-open { rotate: 180deg; }
+.trial-protein-sequence-code { display: block; max-height: 140px; margin-top: 8px; padding: 10px; overflow-y: auto; border-radius: 6px; background: #f7f5fa; color: #726383; font-size: 10px; line-height: 1.8; overflow-wrap: anywhere; }
+.trial-protein .trial-protein-copy-status { margin-top: 5px; color: #78658b; font-size: 10px; }
+.trial-protein .trial-protein-sequence-empty { margin-top: 9px; color: #786b85; font-size: 10px; line-height: 1.6; }
+.trial-protein-detail-strip { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; margin-top: 14px; padding-top: 12px; border-top: 1px solid #efedf2; color: #786b85; font-size: 10px; }
+.trial-protein-detail-strip strong { margin-left: 3px; color: #786888; font-weight: 500; }
+.trial-protein .trial-protein-note { margin-top: 15px; color: #786b85; font-size: 9px; line-height: 1.6; }
+.trial-protein-dialog { width: min(760px, calc(100vw - 40px)); max-height: 92dvh; padding: 22px; overflow-y: auto; border: 1px solid #eee9f3; border-radius: 22px; background: #fff; color: var(--ink); box-shadow: 0 30px 100px #42335324; }
+.trial-protein-dialog::backdrop { background: #f5f2fa99; backdrop-filter: blur(10px); }
+.trial-protein-dialog > header { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.trial-protein-dialog > header p { margin: 0 0 4px; color: #786b85; font-size: 11px; }
+.trial-protein-dialog > header h2 { margin: 0; font-size: 20px; font-weight: 600; }
+.trial-protein-dialog > header h2 > span { margin-left: 8px; color: #786b85; font-size: 13px; font-weight: 400; }
+.trial-protein-dialog > header > button { display: grid; place-items: center; flex-shrink: 0; width: 36px; height: 36px; border-radius: 50%; color: #8b7a9c; background: #f7f4fa; }
+.trial-protein-dialog-model { height: min(58dvh, 550px); margin-top: 18px; border-radius: 16px; background: radial-gradient(ellipse at 34% 44%, #ece6f699, transparent 60%), radial-gradient(ellipse at 74% 64%, #e6f2f099, transparent 64%), #fcfbfd; }
+.trial-protein-dialog > footer { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 14px; }
+.trial-protein-dialog > footer p { margin: 0; color: #786b85; font-size: 11px; line-height: 1.5; }
+.trial-protein-dialog > footer button { display: inline-flex; align-items: center; gap: 6px; flex-shrink: 0; min-height: 32px; color: #816c96; font-size: 11px; }
+@media (max-width: 680px) {
+  .trial-protein { padding: 16px; }
+  .trial-protein-stage { height: 260px; }
+  .trial-protein-stage-footer > span { max-width: 130px; }
+  .trial-protein-dialog { padding: 16px; }
+  .trial-protein-dialog > header h2 > span { display: block; margin: 4px 0 0; font-size: 11px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .trial-protein-disclosure svg { transition: none; }
+}

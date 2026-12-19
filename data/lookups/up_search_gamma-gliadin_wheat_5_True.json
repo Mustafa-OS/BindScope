@@ -1,0 +1,47 @@
+[
+  {
+    "accession": "P21292",
+    "name": "Gamma-gliadin",
+    "gene": null,
+    "organism": "Triticum aestivum",
+    "length": 302,
+    "mass_da": 34300,
+    "reviewed": true
+  },
+  {
+    "accession": "P06659",
+    "name": "Gamma-gliadin B",
+    "gene": null,
+    "organism": "Triticum aestivum",
+    "length": 291,
+    "mass_da": 32967,
+    "reviewed": true
+  },
+  {
+    "accession": "P08453",
+    "name": "Gamma-gliadin",
+    "gene": null,
+    "organism": "Triticum aestivum",
+    "length": 327,
+    "mass_da": 37122,
+    "reviewed": true
+  },
+  {
+    "accession": "P08079",
+    "name": "Gamma-gliadin",
+    "gene": null,
+    "organism": "Triticum aestivum",
+    "length": 251,
+    "mass_da": 29054,
+    "reviewed": true
+  },
+  {
+    "accession": "P04730",
+    "name": "Gamma-gliadin",
+    "gene": null,
+    "organism": "Triticum aestivum",
+    "length": 244,
+    "mass_da": 27337,
+    "reviewed": true
+  }
+]

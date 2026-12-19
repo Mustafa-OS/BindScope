@@ -1,0 +1,147 @@
+{
+  "slug": "bet-v-1",
+  "uniprot": "P15494",
+  "aliases": [
+    "Bet v 1"
+  ],
+  "source": "tamarind",
+  "provenance": {
+    "design_job": "betv1",
+    "design_tool": "BoltzGen, nanobody, numDesigns 100, budget 10",
+    "scoring_tool": "Boltz-2 two-chain complex, useMSA False",
+    "measured": "2026-11-15",
+    "note": "Real Tamarind output. Not simulated."
+  },
+  "interferents": [
+    "Conglutin-7",
+    "Ovalbumin",
+    "Albumin"
+  ],
+  "designs": [
+    {
+      "design_id": "D001",
+      "sequence": "EVQLVESGGGLVQPGGSLRLSCAASGFTFSNYGMGWFRQAPGKGRELVAAIAGSVTYYPDSVEGRFTISRDNAKRMVYLQMNSLRAEDTAVYYCAVGGLTAGGLKLIIDSGASLDGEGAYPAWGQGTQVTVSS",
+      "design_iptm": 0.63894,
+      "pass_filters": true,
+      "liability_score": "166",
+      "target_scores": {
+        "iptm": 0.7334209084510803,
+        "confidence": 0.8195052742958069
+      },
+      "interferent_scores": [
+        {
+          "name": "Conglutin-7",
+          "iptm": 0.13545365631580353
+        },
+        {
+          "name": "Ovalbumin",
+          "iptm": 0.15022893249988556
+        },
+        {
+          "name": "Albumin",
+          "iptm": 0.26497697830200195
+        }
+      ]
+    },
+    {
+      "design_id": "D002",
+      "sequence": "EVQLVESGGGLVQPGGSLRLSCAASGFTFSGYGMGWFRQAPGKGRELVAAIGSSGTYYPDSVEGRFTISRDNAKRMVYLQMNSLRAEDTAVYYCAASPGDFAALGRLAKLAGAPVKESAFPYWGQGTQVTVSS",
+      "design_iptm": 0.42398,
+      "pass_filters": true,
+      "liability_score": "120",
+      "target_scores": {
+        "iptm": 0.3824756443500519,
+        "confidence": 0.8472636938095093
+      },
+      "interferent_scores": [
+        {
+          "name": "Conglutin-7",
+          "iptm": 0.43594780564308167
+        },
+        {
+          "name": "Ovalbumin",
+          "iptm": 0.18373677134513855
+        },
+        {
+          "name": "Albumin",
+          "iptm": 0.2054741084575653
+        }
+      ]
+    },
+    {
+      "design_id": "D003",
+      "sequence": "EVQLVESGGGVVQPGNSLRLSCAASGSFSSYGMSWVRQAPGKGLEWVSSISYNGSTLYADSVKGRFTISRDNAKTTLYLQMNSLRPEDTALYYCTIGYIGIYEGKKLYNFDVWGQGTLVTVSS",
+      "design_iptm": 0.4096,
+      "pass_filters": true,
+      "liability_score": "135",
+      "target_scores": {
+        "iptm": 0.2512660622596741,
+        "confidence": 0.860929548740387
+      },
+      "interferent_scores": [
+        {
+          "name": "Conglutin-7",
+          "iptm": 0.14681503176689148
+        },
+        {
+          "name": "Ovalbumin",
+          "iptm": 0.19129270315170288
+        },
+        {
+          "name": "Albumin",
+          "iptm": 0.7592898607254028
+        }
+      ]
+    },
+    {
+      "design_id": "D005",
+      "sequence": "EVQLVESGGGLVQPGGSLRLSCAASGFTFSRYGMGWFRQAPGKGRELVAAIAGSVTYYPDSVEGRFTISRDNAKRMVYLQMNSLRAEDTAVYYCAQGGWPDSSLLKLPGAQKGLNDTSAYPAWGQGTQVTVSS",
+      "design_iptm": 0.31857,
+      "pass_filters": true,
+      "liability_score": "170",
+      "target_scores": {
+        "iptm": 0.2970719039440155,
+        "confidence": 0.8477925062179565
+      },
+      "interferent_scores": [
+        {
+          "name": "Conglutin-7",
+          "iptm": 0.11935871839523315
+        },
+        {
+          "name": "Ovalbumin",
+          "iptm": 0.14161834120750427
+        },
+        {
+          "name": "Albumin",
+          "iptm": 0.24094830453395844
+        }
+      ]
+    },
+    {
+      "design_id": "D006",
+      "sequence": "EVQLVESGGGLVQPGGSLRLSCAASSGFSSLGMAWFRQAPGQEREFVAGISSSGSETLYADSVRGRFTNSRDNSKNTLYLQMNSLRAEDTAVYYCAANGAGTAAFLRLVGGWKYWGQGTLVTVSS",
+      "design_iptm": 0.30623,
+      "pass_filters": true,
+      "liability_score": "152",
+      "target_scores": {
+        "iptm": 0.528062105178833,
+        "confidence": 0.8651179671287537
+      },
+      "interferent_scores": [
+        {
+          "name": "Conglutin-7",
+          "iptm": 0.23025551438331604
+        },
+        {
+          "name": "Ovalbumin",
+          "iptm": 0.14493341743946075
+        },
+        {
+          "name": "Albumin",
+          "iptm": 0.32379427552223206
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "accession": "P04721",
+  "name": "Alpha/beta-gliadin A-I",
+  "all_names": [
+    "Alpha/beta-gliadin A-I",
+    "Prolamin"
+  ],
+  "gene": null,
+  "genes": [],
+  "organism": "Triticum aestivum",
+  "length": 262,
+  "mass_da": 30403,
+  "sequence": "MKTFLILALLAIVATTATTAVRVPVPQLQPQNPSQQQPQEQVPLVQQQQFLGQQQPFPPQQPYPQPQPFPSQQPYLQLQPFLQPQLPYSQPQPFRPQQPYPQPQPQYSQPQQPISQQQQQQQQQQQQQQQQQQQIIQQILQQQLIPCMDVVLQQHNIVHGKSQVLQQSTYQLLQELCCQHLWQIPEQSQCQAIHNVVHAIILHQQQKQQQQPSSQVSFQQPLQQYPLGQGSFRPSQQNPQAQGSVQPQQLPQFEEIRNLARK",
+  "pdb_ids": [],
+  "source": "UniProt P04721"
+}

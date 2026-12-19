@@ -1,0 +1,23 @@
+[     0s] ctrl-tnfa-n100: In Queue
+[    31s] ctrl-tnfa-n100: Running
+[  1856s] ctrl-tnfa-n100: Complete
+  ctrl-tnfa-n100 complete. Created 2026-11-14 17:57:45 Started 2026-11-14 17:58:06
+    downloaded /Users/mustafa/Documents/Projects/biosensor/data/runs/ctrl-tnfa-n100.zip
+    807 files
+      config/analysis.yaml
+      config/design.yaml
+      config/filtering.yaml
+      config/folding.yaml
+      config/inverse_folding.yaml
+      design_spec.cif
+      design_spec.pdb
+      design_spec.yaml
+      final_ranked_designs/all_designs_metrics.csv
+      final_ranked_designs/all_designs_metrics.parquet
+      final_ranked_designs/all_designs_metrics_complete.csv
+      final_ranked_designs/all_designs_metrics_complete.parquet
+      final_ranked_designs/final_10_designs/before_refolding/rank001_design_spec_71.cif
+      final_ranked_designs/final_10_designs/before_refolding/rank001_design_spec_71.pdb
+      final_ranked_designs/final_10_designs/before_refolding/rank002_design_spec_79.cif
+
+All done after 1861s of watching.

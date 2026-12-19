@@ -1,0 +1,47 @@
+[
+  {
+    "accession": "D7REY4",
+    "name": "Caffeine dehydrogenase subunit beta",
+    "gene": "cdhB",
+    "organism": "Pseudomonas sp. (strain CBB1)",
+    "length": 295,
+    "mass_da": 32401,
+    "reviewed": true
+  },
+  {
+    "accession": "D7REY5",
+    "name": "Caffeine dehydrogenase subunit gamma",
+    "gene": "cdhC",
+    "organism": "Pseudomonas sp. (strain CBB1)",
+    "length": 167,
+    "mass_da": 18034,
+    "reviewed": true
+  },
+  {
+    "accession": "D7REY3",
+    "name": "Caffeine dehydrogenase subunit alpha",
+    "gene": "cdhA",
+    "organism": "Pseudomonas sp. (strain CBB1)",
+    "length": 791,
+    "mass_da": 85820,
+    "reviewed": true
+  },
+  {
+    "accession": "P06525",
+    "name": "Alcohol dehydrogenase class-P",
+    "gene": "ADH1",
+    "organism": "Arabidopsis thaliana",
+    "length": 379,
+    "mass_da": 41178,
+    "reviewed": true
+  },
+  {
+    "accession": "Q63707",
+    "name": "Dihydroorotate dehydrogenase (quinone), mitochondrial",
+    "gene": "Dhodh",
+    "organism": "Rattus norvegicus",
+    "length": 395,
+    "mass_da": 42663,
+    "reviewed": true
+  }
+]

@@ -1,0 +1,162 @@
+CURRENT DATA FORMAT  -  labplan-v2-train  -  1500 rows
+
+CSV with exactly two columns:
+    enhanced_prompt , enhanced_completion
+Each cell is a JSON string.
+
+====================================================================
+COLUMN 1: enhanced_prompt
+====================================================================
+{
+  "job_spec": {
+    "target": {
+      "name": "Hemagglutinin",
+      "uniprot": "P03437",
+      "type": "glycoprotein"
+    },
+    "sample_context": "viral culture supernatant",
+    "modality": "nanobody",
+    "validation_assay": "hemagglutination inhibition",
+    "interferents": [
+      {
+        "name": "neuraminidase"
+      },
+      {
+        "name": "matrix protein M1"
+      }
+    ]
+  },
+  "candidate": {
+    "design_id": "E45",
+    "modality": "nanobody",
+    "length": 120,
+    "target_iptm": 0.85,
+    "selectivity_margin": 0.4,
+    "flags": [
+      "influenza_A",
+      "strain_specific"
+    ]
+  }
+}
+
+====================================================================
+COLUMN 2: enhanced_completion
+====================================================================
+{
+  "design_id": "E45",
+  "goal": "Validate nanobody binding to Hemagglutinin",
+  "skill_level": "postgraduate",
+  "containment": "BSL-2",
+  "validation_assay": "hemagglutination inhibition",
+  "total_working_days": 10,
+  "stages": [
+    {
+      "n": 1,
+      "name": "Order synthetic gene",
+      "duration_hours": 0.5,
+      "wait_days": 5,
+      "equipment": [
+        "computer"
+      ],
+      "consumables": [
+        "synthetic DNA"
+      ],
+      "checkpoint": "Sequence is verified by the vendor."
+    },
+    {
+      "n": 2,
+      "name": "Transform competent cells",
+      "duration_hours": 2,
+      "wait_days": 1,
+      "equipment": [
+        "incubator",
+        "water bath"
+      ],
+      "consumables": [
+        "competent E. coli",
+        "LB agar"
+      ],
+      "checkpoint": "Colonies grow on selective agar plates."
+    },
+    {
+      "n": 3,
+      "name": "Express the protein",
+      "duration_hours": 4,
+      "wait_days": 1,
+      "equipment": [
+        "shaking incubator",
+        "spectrophotometer"
+      ],
+      "consumables": [
+        "LB medium",
+        "IPTG"
+      ],
+      "checkpoint": "Culture density reaches target optical density."
+    },
+    {
+      "n": 4,
+      "name": "Purify the protein",
+      "duration_hours": 6,
+      "wait_days": 0,
+      "equipment": [
+        "benchtop centrifuge",
+        "FPLC system",
+        "SDS-PAGE rig"
+      ],
+      "consumables": [
+        "lysis buffer",
+        "Ni-NTA resin",
+        "gels"
+      ],
+      "checkpoint": "Single band visible on SDS-PAGE gel."
+    },
+    {
+      "n": 5,
+      "name": "Assay binding to the target",
+      "duration_hours": 4,
+      "wait_days": 0,
+      "equipment": [
+        "plate reader",
+        "plate washer"
+      ],
+      "consumables": [
+        "Hemagglutinin protein",
+        "substrate"
+      ],
+      "checkpoint": "Signal exceeds background threshold."
+    },
+    {
+      "n": 6,
+      "name": "Assay binding to each interferent",
+      "duration_hours": 4,
+      "wait_days": 0,
+      "equipment": [
+        "plate reader",
+        "plate washer"
+      ],
+      "consumables": [
+        "neuraminidase",
+        "matrix protein M1"
+      ],
+      "checkpoint": "Signal remains below background threshold for neuraminidase and matrix protein M1."
+    },
+    {
+      "n": 7,
+      "name": "Analyse the data",
+      "duration_hours": 2,
+      "wait_days": 0,
+      "equipment": [
+        "computer"
+      ],
+      "consumables": [
+        "data software"
+      ],
+      "checkpoint": "Selectivity margin calculated and recorded."
+    }
+  ],
+  "controls": [
+    "blank with no binder",
+    "known positive control"
+  ],
+  "safety_notes": "Handle viral culture supernatant in BSL-2 cabinet."
+}

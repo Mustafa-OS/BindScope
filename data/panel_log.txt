@@ -1,0 +1,90 @@
+[     0s] crp-smoke-vs-int1: Running
+[     1s] crp-smoke-vs-int2: Running
+[     1s] crp-smoke-vs-int3: Running
+[     1s] crp-smoke-vs-target: Running
+[    63s] crp-smoke-vs-int1: Complete
+  crp-smoke-vs-int1 complete. Created 2026-11-14 16:51:35 Started 2026-11-14 16:51:52
+    downloaded /Users/mustafa/Documents/Projects/biosensor/data/runs/crp-smoke-vs-int1.zip
+    14 files
+      best.pdb
+      metrics.csv
+      output.log
+      pae_heatmap_0.png
+      per_residue_confidence.csv
+      predictions/result/confidence_result_model_0.json
+      predictions/result/pae_result_model_0.npz
+      predictions/result/pde_result_model_0.npz
+      predictions/result/plddt_result_model_0.npz
+      predictions/result/result.yaml
+      predictions/result/result_model_0.pdb
+      predictions/result/result_model_0_ipsae.txt
+      predictions/result/result_model_0_ipsae_byres.txt
+      settings.json
+    --- metrics.csv ---
+      confidence_score,ptm,iptm,ligand_iptm,protein_iptm,complex_plddt,complex_pde,complex_ipde,filename,pdb_filepath,sequence,model,ipSAE_AB,pDockQ_AB,pDockQ2_AB,ipSAE_BA,pDockQ_BA,pDockQ2_BA,ipSAE_AB_max,
+      0.7523061633110046,0.7547627091407776,0.2898765206336975,0.0,0.2898765206336975,0.8679136037826538,0.7341209053993225,11.623520851135254,confidence_result_model_0.json,predictions/result/result_model_
+[    66s] crp-smoke-vs-int2: Complete
+  crp-smoke-vs-int2 complete. Created 2026-11-14 16:51:38 Started 2026-11-14 16:51:55
+    downloaded /Users/mustafa/Documents/Projects/biosensor/data/runs/crp-smoke-vs-int2.zip
+    14 files
+      best.pdb
+      metrics.csv
+      output.log
+      pae_heatmap_0.png
+      per_residue_confidence.csv
+      predictions/result/confidence_result_model_0.json
+      predictions/result/pae_result_model_0.npz
+      predictions/result/pde_result_model_0.npz
+      predictions/result/plddt_result_model_0.npz
+      predictions/result/result.yaml
+      predictions/result/result_model_0.pdb
+      predictions/result/result_model_0_ipsae.txt
+      predictions/result/result_model_0_ipsae_byres.txt
+      settings.json
+    --- metrics.csv ---
+      confidence_score,ptm,iptm,ligand_iptm,protein_iptm,complex_plddt,complex_pde,complex_ipde,filename,pdb_filepath,sequence,model,ipSAE_AB,pDockQ_AB,pDockQ2_AB,ipSAE_BA,pDockQ_BA,pDockQ2_BA,ipSAE_AB_max,
+      0.7010435461997986,0.4779108762741089,0.2999962568283081,0.0,0.2999962568283081,0.80130535364151,1.1200859546661377,14.080324172973633,confidence_result_model_0.json,predictions/result/result_model_0.
+[    68s] crp-smoke-vs-int3: Complete
+  crp-smoke-vs-int3 complete. Created 2026-11-14 16:51:41 Started 2026-11-14 16:52:00
+    downloaded /Users/mustafa/Documents/Projects/biosensor/data/runs/crp-smoke-vs-int3.zip
+    14 files
+      best.pdb
+      metrics.csv
+      output.log
+      pae_heatmap_0.png
+      per_residue_confidence.csv
+      predictions/result/confidence_result_model_0.json
+      predictions/result/pae_result_model_0.npz
+      predictions/result/pde_result_model_0.npz
+      predictions/result/plddt_result_model_0.npz
+      predictions/result/result.yaml
+      predictions/result/result_model_0.pdb
+      predictions/result/result_model_0_ipsae.txt
+      predictions/result/result_model_0_ipsae_byres.txt
+      settings.json
+    --- metrics.csv ---
+      confidence_score,ptm,iptm,ligand_iptm,protein_iptm,complex_plddt,complex_pde,complex_ipde,filename,pdb_filepath,sequence,model,ipSAE_AB,pDockQ_AB,pDockQ2_AB,ipSAE_BA,pDockQ_BA,pDockQ2_BA,ipSAE_AB_max,
+      0.5934664607048035,0.5763418078422546,0.21544279158115387,0.0,0.21544279158115387,0.6879723072052002,1.5379629135131836,10.429061889648438,confidence_result_model_0.json,predictions/result/result_mode
+[    70s] crp-smoke-vs-target: Complete
+  crp-smoke-vs-target complete. Created 2026-11-14 16:51:31 Started 2026-11-14 16:51:53
+    downloaded /Users/mustafa/Documents/Projects/biosensor/data/runs/crp-smoke-vs-target.zip
+    14 files
+      best.pdb
+      metrics.csv
+      output.log
+      pae_heatmap_0.png
+      per_residue_confidence.csv
+      predictions/result/confidence_result_model_0.json
+      predictions/result/pae_result_model_0.npz
+      predictions/result/pde_result_model_0.npz
+      predictions/result/plddt_result_model_0.npz
+      predictions/result/result.yaml
+      predictions/result/result_model_0.pdb
+      predictions/result/result_model_0_ipsae.txt
+      predictions/result/result_model_0_ipsae_byres.txt
+      settings.json
+    --- metrics.csv ---
+      confidence_score,ptm,iptm,ligand_iptm,protein_iptm,complex_plddt,complex_pde,complex_ipde,filename,pdb_filepath,sequence,model,ipSAE_AB,pDockQ_AB,pDockQ2_AB,ipSAE_BA,pDockQ_BA,pDockQ2_BA,ipSAE_AB_max,
+      0.5214249491691589,0.5327810645103455,0.16485212743282318,0.0,0.16485212743282318,0.6105681657791138,1.3739793300628662,9.087044715881348,confidence_result_model_0.json,predictions/result/result_model
+
+All done after 72s of watching.

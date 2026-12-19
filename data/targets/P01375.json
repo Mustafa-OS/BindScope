@@ -1,0 +1,29 @@
+{
+  "accession": "P01375",
+  "name": "Tumor necrosis factor",
+  "all_names": [
+    "C-domain 1",
+    "C-domain 2",
+    "Cachectin",
+    "ICD1",
+    "ICD2",
+    "Intracellular domain 1",
+    "Intracellular domain 2",
+    "N-terminal fragment",
+    "NTF",
+    "TNF-a",
+    "TNF-alpha",
+    "Tumor necrosis factor",
+    "Tumor necrosis factor ligand superfamily member 2",
+    "Tumor necrosis factor, membrane form",
+    "Tumor necrosis factor, soluble form"
+  ],
+  "gene": "TNF",
+  "genes": [
+    "TNF"
+  ],
+  "length": 233,
+  "mass_da": 25644,
+  "sequence": "MSTESMIRDVELAEEALPKKTGGPQGSRRCLFLSLFSFLIVAGATTLFCLLHFGVIGPQREEFPRDLSLISPLAQAVRSSSRTPSDKPVAHVVANPQAEGQLQWLNRRANALLANGVELRDNQLVVPSEGLYLIYSQVLFKGQGCPSTHVLLTHTISRIAVSYQTKVNLLSAIKSPCQRETPEGAEAKPWYEPIYLGGVFQLEKGDRLSAEINRPDYLDFAESGQVYFGIIAL",
+  "organism": "Homo sapiens"
+}

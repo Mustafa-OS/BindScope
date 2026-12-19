@@ -1,0 +1,22 @@
+{
+  "accession": "P19594",
+  "name": "2S seed storage albumin protein",
+  "all_names": [
+    "2S albumin",
+    "2S albumin large chain",
+    "2S albumin small chain",
+    "2S seed storage albumin protein",
+    "8 kDa MRP",
+    "8 kDa methionine-rich protein",
+    "Aspartic acid-rich peptide",
+    "GM2S-1",
+    "Lunasin",
+    "Napin-type 2S albumin 3"
+  ],
+  "gene": null,
+  "genes": [],
+  "length": 158,
+  "mass_da": 18460,
+  "sequence": "MTKFTILLISLLFCIAHTCSASKWQHQQDSCRKQLQGVNLTPCEKHIMEKIQGRGDDDDDDDDDNHILRTMRGRINYIRRNEGKDEDEEEEGHMQKCCTEMSELRSPKCQCKALQKIMENQSEELEEKQKKKMEKELINLATMCRFGPMIQCDLSSDD",
+  "organism": "Glycine max"
+}

@@ -1,0 +1,11 @@
+[
+  {
+    "accession": "P08759",
+    "name": "Albumin A",
+    "gene": "alb-a",
+    "organism": "Xenopus laevis",
+    "length": 606,
+    "mass_da": 70500,
+    "reviewed": true
+  }
+]

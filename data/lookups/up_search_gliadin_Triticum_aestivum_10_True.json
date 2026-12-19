@@ -1,0 +1,92 @@
+[
+  {
+    "accession": "P18573",
+    "name": "Alpha/beta-gliadin MM1",
+    "gene": null,
+    "organism": "Triticum aestivum",
+    "length": 307,
+    "mass_da": 35397,
+    "reviewed": true
+  },
+  {
+    "accession": "P10388",
+    "name": "Glutenin, high molecular weight subunit DX5",
+    "gene": "GLU-1D-1D",
+    "organism": "Triticum aestivum",
+    "length": 848,
+    "mass_da": 90293,
+    "reviewed": true
+  },
+  {
+    "accession": "P04730",
+    "name": "Gamma-gliadin",
+    "gene": null,
+    "organism": "Triticum aestivum",
+    "length": 244,
+    "mass_da": 27337,
+    "reviewed": true
+  },
+  {
+    "accession": "P08453",
+    "name": "Gamma-gliadin",
+    "gene": null,
+    "organism": "Triticum aestivum",
+    "length": 327,
+    "mass_da": 37122,
+    "reviewed": true
+  },
+  {
+    "accession": "P08079",
+    "name": "Gamma-gliadin",
+    "gene": null,
+    "organism": "Triticum aestivum",
+    "length": 251,
+    "mass_da": 29054,
+    "reviewed": true
+  },
+  {
+    "accession": "P21292",
+    "name": "Gamma-gliadin",
+    "gene": null,
+    "organism": "Triticum aestivum",
+    "length": 302,
+    "mass_da": 34300,
+    "reviewed": true
+  },
+  {
+    "accession": "P06659",
+    "name": "Gamma-gliadin B",
+    "gene": null,
+    "organism": "Triticum aestivum",
+    "length": 291,
+    "mass_da": 32967,
+    "reviewed": true
+  },
+  {
+    "accession": "P04729",
+    "name": "Gamma-gliadin B-I",
+    "gene": null,
+    "organism": "Triticum aestivum",
+    "length": 304,
+    "mass_da": 34252,
+    "reviewed": true
+  },
+  {
+    "accession": "P02863",
+    "name": "Alpha/beta-gliadin",
+    "gene": null,
+    "organism": "Triticum aestivum",
+    "length": 286,
+    "mass_da": 32963,
+    "reviewed": true
+  },
+  {
+    "accession": "P04727",
+    "name": "Alpha/beta-gliadin PW8142",
+    "gene": null,
+    "organism": "Triticum aestivum",
+    "length": 313,
+    "mass_da": 36118,
+    "reviewed": true
+  }
+]

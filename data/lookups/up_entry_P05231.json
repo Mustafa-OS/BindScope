@@ -1,0 +1,43 @@
+{
+  "accession": "P05231",
+  "name": "Interleukin-6",
+  "all_names": [
+    "B-cell stimulatory factor 2",
+    "BSF-2",
+    "CDF",
+    "CTL differentiation factor",
+    "Hybridoma growth factor",
+    "IFN-beta-2",
+    "IL-6",
+    "Interferon beta-2",
+    "Interleukin-6"
+  ],
+  "gene": "IL6",
+  "genes": [
+    "IL6"
+  ],
+  "organism": "Homo sapiens",
+  "length": 212,
+  "mass_da": 23718,
+  "sequence": "MNSFSTSAFGPVAFSLGLLLVLPAAFPAPVPPGEDSKDVAAPHRQPLTSSERIDKQIRYILDGISALRKETCNKSNMCESSKEALAENNLNLPKMAEKDGCFQSGFNEETCLVKIITGLLEFEVYLEYLQNRFESSEEQARAVQMSTKVLIQFLQKKAKNLDAITTPDPTTNASLLTKLQAQNQWLQDMTTHLILRSFKEFLQSSLRALRQM",
+  "pdb_ids": [
+    "1ALU",
+    "1IL6",
+    "1P9M",
+    "2IL6",
+    "4CNI",
+    "4J4L",
+    "4NI7",
+    "4NI9",
+    "4O9H",
+    "4ZS7",
+    "5FUC",
+    "7NXZ",
+    "8D82",
+    "8QY5",
+    "8QY6",
+    "8YWQ",
+    "8YWR"
+  ],
+  "source": "UniProt P05231"
+}

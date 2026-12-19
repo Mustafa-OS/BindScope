@@ -1,0 +1,21 @@
+{
+  "accession": "P48788",
+  "name": "Troponin I, fast skeletal muscle",
+  "all_names": [
+    "Troponin I, fast skeletal muscle",
+    "Troponin I, fast-twitch isoform"
+  ],
+  "gene": "TNNI2",
+  "genes": [
+    "TNNI2"
+  ],
+  "organism": "Homo sapiens",
+  "length": 182,
+  "mass_da": 21339,
+  "sequence": "MGDEEKRNRAITARRQHLKSVMLQIAATELEKEESRREAEKQNYLAEHCPPLHIPGSMSEVQELCKQLHAKIDAAEEEKYDMEVRVQKTSKELEDMNQKLFDLRGKFKRPPLRRVRMSADAMLKALLGSKHKVCMDLRANLKQVKKEDTEKERDLRDVGDWRKNIEEKSGMEGRKKMFESES",
+  "pdb_ids": [
+    "2MKP",
+    "7KAA"
+  ],
+  "source": "UniProt P48788"
+}

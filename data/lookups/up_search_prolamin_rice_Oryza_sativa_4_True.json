@@ -1,0 +1,38 @@
+[
+  {
+    "accession": "Q6ZLB0",
+    "name": "bZIP transcription factor RISBZ1",
+    "gene": "RISBZ1",
+    "organism": "Oryza sativa subsp. japonica",
+    "length": 436,
+    "mass_da": 46491,
+    "reviewed": true
+  },
+  {
+    "accession": "Q7X9A8",
+    "name": "bZIP transcription factor RISBZ2",
+    "gene": "RISBZ2",
+    "organism": "Oryza sativa subsp. japonica",
+    "length": 425,
+    "mass_da": 44253,
+    "reviewed": true
+  },
+  {
+    "accession": "Q53LQ0",
+    "name": "Protein disulfide isomerase-like 1-1",
+    "gene": "PDIL1-1",
+    "organism": "Oryza sativa subsp. japonica",
+    "length": 512,
+    "mass_da": 56855,
+    "reviewed": true
+  },
+  {
+    "accession": "Q9FTY0",
+    "name": "NAC domain-containing protein 20",
+    "gene": "NAC20",
+    "organism": "Oryza sativa subsp. japonica",
+    "length": 320,
+    "mass_da": 35727,
+    "reviewed": true
+  }
+]

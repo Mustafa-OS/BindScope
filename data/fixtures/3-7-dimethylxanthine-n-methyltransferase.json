@@ -1,0 +1,343 @@
+{
+  "slug": "3-7-dimethylxanthine-n-methyltransferase",
+  "uniprot": "A4GE70",
+  "source": "placeholder",
+  "warning": "SIMULATED NUMBERS. Not Boltz output. Generated because no Tamarind run exists for this target yet.",
+  "interferents": [
+    "3,7-dimethylxanthine N-methyltransferase TCS1 (tea, Camellia sinensis)",
+    "7-methylxanthine methyltransferase 1 (cocoa, Theobroma cacao)",
+    "Monomethylxanthine methyltransferase 1 (Coffea arabica)"
+  ],
+  "designs": [
+    {
+      "design_id": "D01",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASETPRGYWVRQAPGKGLEWVSNQLWDGKSSSWVRFTISRDNSKNTLYLQMNSLRAEDTAVYYCGIIFHLIDQAGHEWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.429,
+        "confidence": 0.379
+      },
+      "interferent_scores": [
+        {
+          "name": "3,7-dimethylxanthine N-methyltransferase TCS1 (tea, Camellia sinensis)",
+          "iptm": 0.197
+        },
+        {
+          "name": "7-methylxanthine methyltransferase 1 (cocoa, Theobroma cacao)",
+          "iptm": 0.148
+        },
+        {
+          "name": "Monomethylxanthine methyltransferase 1 (Coffea arabica)",
+          "iptm": 0.138
+        }
+      ]
+    },
+    {
+      "design_id": "D02",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASHRVELWVRQAPGKGLEWVSLIESCWFKRFTISRDNSKNTLYLQMNSLRAEDTAVYYCWGDQDSSYHEMAQHWEWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.181,
+        "confidence": 0.131
+      },
+      "interferent_scores": [
+        {
+          "name": "3,7-dimethylxanthine N-methyltransferase TCS1 (tea, Camellia sinensis)",
+          "iptm": 0.104
+        },
+        {
+          "name": "7-methylxanthine methyltransferase 1 (cocoa, Theobroma cacao)",
+          "iptm": 0.076
+        },
+        {
+          "name": "Monomethylxanthine methyltransferase 1 (Coffea arabica)",
+          "iptm": 0.099
+        }
+      ]
+    },
+    {
+      "design_id": "D03",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASWPNWECTFWVRQAPGKGLEWVSLNVRYLWHQRFTISRDNSKNTLYLQMNSLRAEDTAVYYCWRLLEDKIWNIRYCEYKWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.341,
+        "confidence": 0.291
+      },
+      "interferent_scores": [
+        {
+          "name": "3,7-dimethylxanthine N-methyltransferase TCS1 (tea, Camellia sinensis)",
+          "iptm": 0.388
+        },
+        {
+          "name": "7-methylxanthine methyltransferase 1 (cocoa, Theobroma cacao)",
+          "iptm": 0.434
+        },
+        {
+          "name": "Monomethylxanthine methyltransferase 1 (Coffea arabica)",
+          "iptm": 0.434
+        }
+      ]
+    },
+    {
+      "design_id": "D04",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASTFSQAMVLNWVRQAPGKGLEWVSPRPQMPNQNERFTISRDNSKNTLYLQMNSLRAEDTAVYYCEKKNQLSDKLKYSRWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.185,
+        "confidence": 0.135
+      },
+      "interferent_scores": [
+        {
+          "name": "3,7-dimethylxanthine N-methyltransferase TCS1 (tea, Camellia sinensis)",
+          "iptm": 0.061
+        },
+        {
+          "name": "7-methylxanthine methyltransferase 1 (cocoa, Theobroma cacao)",
+          "iptm": 0.05
+        },
+        {
+          "name": "Monomethylxanthine methyltransferase 1 (Coffea arabica)",
+          "iptm": 0.089
+        }
+      ]
+    },
+    {
+      "design_id": "D05",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASPQMHQPHWVRQAPGKGLEWVSYHLMNFLMRFTISRDNSKNTLYLQMNSLRAEDTAVYYCYMIYFAVRTDGWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.449,
+        "confidence": 0.399
+      },
+      "interferent_scores": [
+        {
+          "name": "3,7-dimethylxanthine N-methyltransferase TCS1 (tea, Camellia sinensis)",
+          "iptm": 0.25
+        },
+        {
+          "name": "7-methylxanthine methyltransferase 1 (cocoa, Theobroma cacao)",
+          "iptm": 0.295
+        },
+        {
+          "name": "Monomethylxanthine methyltransferase 1 (Coffea arabica)",
+          "iptm": 0.249
+        }
+      ]
+    },
+    {
+      "design_id": "D06",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASSMQSDVSLWVRQAPGKGLEWVSDDGMLPIESCRFTISRDNSKNTLYLQMNSLRAEDTAVYYCFSSWQCELIFYSQYVFDSWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.937,
+        "confidence": 0.887
+      },
+      "interferent_scores": [
+        {
+          "name": "3,7-dimethylxanthine N-methyltransferase TCS1 (tea, Camellia sinensis)",
+          "iptm": 0.645
+        },
+        {
+          "name": "7-methylxanthine methyltransferase 1 (cocoa, Theobroma cacao)",
+          "iptm": 0.252
+        },
+        {
+          "name": "Monomethylxanthine methyltransferase 1 (Coffea arabica)",
+          "iptm": 0.582
+        }
+      ]
+    },
+    {
+      "design_id": "D07",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASIYHFFWVRQAPGKGLEWVSYTYPELHVSFRFTISRDNSKNTLYLQMNSLRAEDTAVYYCMLVELSNYICLDHWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.935,
+        "confidence": 0.885
+      },
+      "interferent_scores": [
+        {
+          "name": "3,7-dimethylxanthine N-methyltransferase TCS1 (tea, Camellia sinensis)",
+          "iptm": 0.219
+        },
+        {
+          "name": "7-methylxanthine methyltransferase 1 (cocoa, Theobroma cacao)",
+          "iptm": 0.438
+        },
+        {
+          "name": "Monomethylxanthine methyltransferase 1 (Coffea arabica)",
+          "iptm": 0.267
+        }
+      ]
+    },
+    {
+      "design_id": "D08",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASCEFWVNYWVRQAPGKGLEWVSCEQPGKKQFRFTISRDNSKNTLYLQMNSLRAEDTAVYYCNRQTQWWIDTMIWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.56,
+        "confidence": 0.51
+      },
+      "interferent_scores": [
+        {
+          "name": "3,7-dimethylxanthine N-methyltransferase TCS1 (tea, Camellia sinensis)",
+          "iptm": 0.368
+        },
+        {
+          "name": "7-methylxanthine methyltransferase 1 (cocoa, Theobroma cacao)",
+          "iptm": 0.257
+        },
+        {
+          "name": "Monomethylxanthine methyltransferase 1 (Coffea arabica)",
+          "iptm": 0.225
+        }
+      ]
+    },
+    {
+      "design_id": "D09",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASYSLTAYIWVRQAPGKGLEWVSKGFQQDDGWHTHRFTISRDNSKNTLYLQMNSLRAEDTAVYYCVGPPKFGMTLLMPWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.569,
+        "confidence": 0.519
+      },
+      "interferent_scores": [
+        {
+          "name": "3,7-dimethylxanthine N-methyltransferase TCS1 (tea, Camellia sinensis)",
+          "iptm": 0.273
+        },
+        {
+          "name": "7-methylxanthine methyltransferase 1 (cocoa, Theobroma cacao)",
+          "iptm": 0.111
+        },
+        {
+          "name": "Monomethylxanthine methyltransferase 1 (Coffea arabica)",
+          "iptm": 0.108
+        }
+      ]
+    },
+    {
+      "design_id": "D10",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASKMFVNLKNFCWVRQAPGKGLEWVSALKTFLYCWRFTISRDNSKNTLYLQMNSLRAEDTAVYYCKRQCCKWEYYWWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.227,
+        "confidence": 0.177
+      },
+      "interferent_scores": [
+        {
+          "name": "3,7-dimethylxanthine N-methyltransferase TCS1 (tea, Camellia sinensis)",
+          "iptm": 0.05
+        },
+        {
+          "name": "7-methylxanthine methyltransferase 1 (cocoa, Theobroma cacao)",
+          "iptm": 0.081
+        },
+        {
+          "name": "Monomethylxanthine methyltransferase 1 (Coffea arabica)",
+          "iptm": 0.052
+        }
+      ]
+    },
+    {
+      "design_id": "D11",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASHNCRRHRTQWVRQAPGKGLEWVSEYRGKTDNLNRFTISRDNSKNTLYLQMNSLRAEDTAVYYCFQLDEHMMDIAWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.668,
+        "confidence": 0.618
+      },
+      "interferent_scores": [
+        {
+          "name": "3,7-dimethylxanthine N-methyltransferase TCS1 (tea, Camellia sinensis)",
+          "iptm": 0.35
+        },
+        {
+          "name": "7-methylxanthine methyltransferase 1 (cocoa, Theobroma cacao)",
+          "iptm": 0.129
+        },
+        {
+          "name": "Monomethylxanthine methyltransferase 1 (Coffea arabica)",
+          "iptm": 0.334
+        }
+      ]
+    },
+    {
+      "design_id": "D12",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASMKYLLWVRQAPGKGLEWVSLGPISVCWFADHRFTISRDNSKNTLYLQMNSLRAEDTAVYYCWWENASMITAWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.697,
+        "confidence": 0.647
+      },
+      "interferent_scores": [
+        {
+          "name": "3,7-dimethylxanthine N-methyltransferase TCS1 (tea, Camellia sinensis)",
+          "iptm": 0.23
+        },
+        {
+          "name": "7-methylxanthine methyltransferase 1 (cocoa, Theobroma cacao)",
+          "iptm": 0.311
+        },
+        {
+          "name": "Monomethylxanthine methyltransferase 1 (Coffea arabica)",
+          "iptm": 0.395
+        }
+      ]
+    },
+    {
+      "design_id": "D13",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASIRVMDQWVRQAPGKGLEWVSMHGVQWWSRCDRRFTISRDNSKNTLYLQMNSLRAEDTAVYYCRRMNLMKWMVMCDKAWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.433,
+        "confidence": 0.383
+      },
+      "interferent_scores": [
+        {
+          "name": "3,7-dimethylxanthine N-methyltransferase TCS1 (tea, Camellia sinensis)",
+          "iptm": 0.102
+        },
+        {
+          "name": "7-methylxanthine methyltransferase 1 (cocoa, Theobroma cacao)",
+          "iptm": 0.217
+        },
+        {
+          "name": "Monomethylxanthine methyltransferase 1 (Coffea arabica)",
+          "iptm": 0.089
+        }
+      ]
+    },
+    {
+      "design_id": "D14",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASFFEYDHSMWVRQAPGKGLEWVSMMNSDMYWERFTISRDNSKNTLYLQMNSLRAEDTAVYYCRTVCQCHTEVREYWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.301,
+        "confidence": 0.251
+      },
+      "interferent_scores": [
+        {
+          "name": "3,7-dimethylxanthine N-methyltransferase TCS1 (tea, Camellia sinensis)",
+          "iptm": 0.154
+        },
+        {
+          "name": "7-methylxanthine methyltransferase 1 (cocoa, Theobroma cacao)",
+          "iptm": 0.087
+        },
+        {
+          "name": "Monomethylxanthine methyltransferase 1 (Coffea arabica)",
+          "iptm": 0.173
+        }
+      ]
+    },
+    {
+      "design_id": "D15",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASGHCKYWVRQAPGKGLEWVSPMCGYTLYIDGRFTISRDNSKNTLYLQMNSLRAEDTAVYYCDQGPMIADRTWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.529,
+        "confidence": 0.479
+      },
+      "interferent_scores": [
+        {
+          "name": "3,7-dimethylxanthine N-methyltransferase TCS1 (tea, Camellia sinensis)",
+          "iptm": 0.251
+        },
+        {
+          "name": "7-methylxanthine methyltransferase 1 (cocoa, Theobroma cacao)",
+          "iptm": 0.256
+        },
+        {
+          "name": "Monomethylxanthine methyltransferase 1 (Coffea arabica)",
+          "iptm": 0.22
+        }
+      ]
+    }
+  ]
+}

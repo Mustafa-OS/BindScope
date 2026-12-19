@@ -1,0 +1,15 @@
+{
+  "accession": "P33432",
+  "name": "Puroindoline-A",
+  "all_names": [
+    "Puroindoline-A"
+  ],
+  "gene": "PINA",
+  "genes": [
+    "PINA"
+  ],
+  "length": 148,
+  "mass_da": 16387,
+  "sequence": "MKALFLIGLLALVASTAFAQYSEVVGSYDVAGGGGAQQCPVETKLNSCRNYLLDRCSTMKDFPVTWRWWKWWKGGCQELLGECCSRLGQMPPQCRCNIIQGSIQGDLGGIFGFQRDRASKVIQEAKNLPPRCNQGPPCNIPGTIGYYW",
+  "organism": "Triticum aestivum"
+}

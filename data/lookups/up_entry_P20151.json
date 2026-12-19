@@ -1,0 +1,23 @@
+{
+  "accession": "P20151",
+  "name": "Kallikrein-2",
+  "all_names": [
+    "Glandular kallikrein-1",
+    "Kallikrein-2",
+    "Tissue kallikrein-2",
+    "hGK-1"
+  ],
+  "gene": "KLK2",
+  "genes": [
+    "KLK2"
+  ],
+  "organism": "Homo sapiens",
+  "length": 261,
+  "mass_da": 28671,
+  "sequence": "MWDLVLSIALSVGCTGAVPLIQSRIVGGWECEKHSQPWQVAVYSHGWAHCGGVLVHPQWVLTAAHCLKKNSQVWLGRHNLFEPEDTGQRVPVSHSFPHPLYNMSLLKHQSLRPDEDSSHDLMLLRLSEPAKITDVVKVLGLPTQEPALGTTCYASGWGSIEPEEFLRPRSLQCVSLHLLSNDMCARAYSEKVTEFMLCAGLWTGGKDTCGGDSGGPLVCNGVLQGITSWGPEPCALPEKPAVYTKVVHYRKWIKDTIAANP",
+  "pdb_ids": [
+    "4NFE",
+    "4NFF"
+  ],
+  "source": "UniProt P20151"
+}

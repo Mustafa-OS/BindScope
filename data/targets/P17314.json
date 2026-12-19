@@ -1,0 +1,14 @@
+{
+  "accession": "P17314",
+  "name": "Alpha-amylase/trypsin inhibitor CM3",
+  "all_names": [
+    "Alpha-amylase/trypsin inhibitor CM3",
+    "Chloroform/methanol-soluble protein CM3"
+  ],
+  "gene": null,
+  "genes": [],
+  "length": 168,
+  "mass_da": 18221,
+  "sequence": "MACKSSCSLLLLAAVLLSVLAAASASGSCVPGVAFRTNLLPHCRDYVLQQTCGTFTPGSKLPEWMTSASIYSPGKPYLAKLYCCQELAEISQQCRCEALRYFIALPVPSQPVDPRSGNVGESGLIDLPGCPREMQWDFVRLLVAPGQCNLATIHNVRYCPAVEQPLWI",
+  "organism": "Triticum aestivum"
+}

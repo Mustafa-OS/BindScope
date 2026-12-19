@@ -1,0 +1,15 @@
+[
+  {
+    "cid": "4687",
+    "iupac_name": "1,7-dimethyl-3H-purine-2,6-dione",
+    "formula": "C7H8N4O2",
+    "mass_da": "180.16",
+    "smiles": "CN1C=NC2=C1C(=O)N(C(=O)N2)C",
+    "inchikey": "QUNWUDVFRNGTCO-UHFFFAOYSA-N",
+    "xlogp": -0.2,
+    "hbond_donors": 1,
+    "hbond_acceptors": 3,
+    "tpsa": 67.2,
+    "source": "PubChem CID 4687"
+  }
+]

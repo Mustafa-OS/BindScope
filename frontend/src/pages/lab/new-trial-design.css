@@ -1,0 +1,90 @@
+/* The next round is a small experiment studio: controls beside the molecule. */
+.round-designer { --round-accent: #72559a; --round-tint: #f3eff8; min-width: 0; }
+.round-design-heading { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-bottom: 24px; }
+.round-designer .round-kicker { display: inline-flex; align-items: center; gap: 7px; color: var(--round-accent); font: 500 10px/1.4 'Inter', sans-serif; letter-spacing: .12em; }
+.round-kicker > span { width: 5px; height: 5px; border-radius: 50%; background: currentColor; }
+.round-designer .round-design-heading h2 { margin: 9px 0 7px; font-size: clamp(24px, 2.3vw, 32px); font-weight: 550; letter-spacing: -1.1px; }
+.round-design-heading p:last-child { color: var(--muted); font-size: 13px; }
+.round-edition { display: flex; flex-direction: column; align-items: flex-end; color: #d6cce4; font-size: 58px; font-weight: 450; line-height: 1; letter-spacing: -4px; }
+.round-edition small { color: var(--round-accent); font-size: 9px; font-weight: 500; letter-spacing: .17em; margin-bottom: 5px; }
+.round-origin { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 72px; padding: 13px 0; border-block: 1px solid var(--line-soft); margin-bottom: 28px; }
+.round-origin-path { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; font-size: 12px; }
+.round-origin-path > svg:first-child { color: var(--round-accent); }
+.round-origin-path > span, .round-origin-path > svg:nth-last-child(2) { color: var(--muted); }
+.round-origin-path > strong { padding: 5px 10px; border-radius: 999px; background: var(--round-tint); color: #685181; font-weight: 500; }
+.round-parent-select { width: 186px; flex-shrink: 0; }
+.round-design-grid { display: grid; grid-template-columns: minmax(0, 1.13fr) minmax(280px, 1fr); align-items: start; gap: 32px; }
+.round-design-controls { display: flex; flex-direction: column; gap: 26px; min-width: 0; }
+.round-control-section { display: flex; flex-direction: column; gap: 15px; min-width: 0; }
+.round-control-section + .round-control-section { padding-top: 23px; border-top: 1px solid var(--line-soft); }
+.round-section-heading { display: flex; align-items: center; gap: 10px; }
+.round-section-icon { display: inline-grid; place-items: center; flex-shrink: 0; width: 32px; height: 32px; color: #7e6a94; border-radius: 10px; background: #f6f3f8; }
+.round-designer .round-section-heading h3 { font-size: 14px; font-weight: 550; letter-spacing: -.15px; }
+.round-section-heading p { margin-top: 2px; color: var(--muted); font-size: 11px; }
+.round-section-index { margin-left: auto; color: #a9a2b2; font: 10px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; }
+.round-control-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.round-text-field { display: flex; flex-direction: column; gap: 7px; min-width: 0; }
+.round-text-field label { color: var(--ink-2); font-size: 12px; font-weight: 500; }
+.round-text-field input, .round-text-field textarea { min-width: 0; width: 100%; min-height: 44px; padding: 11px 12px; border: 1px solid #e0dce5; border-radius: 11px; background: #fff; color: var(--ink); font: 13px/1.5 'Inter', sans-serif; transition: border-color .2s, box-shadow .2s; }
+.round-text-field textarea { resize: vertical; min-height: 94px; }
+.round-text-field input:hover, .round-text-field textarea:hover { border-color: #b4a7c7; }
+.round-text-field input:focus-visible, .round-text-field textarea:focus-visible { border-color: #9580af; outline: 2px solid #e7dff0; outline-offset: 2px; }
+.round-sample-design { display: grid; grid-template-columns: minmax(0, 1fr) minmax(100px, 1fr); align-items: end; gap: 20px; }
+.round-sample-map { display: grid; justify-content: end; gap: 3px; padding-block: 4px; }
+.round-sample-map > span { display: flex; gap: 4px; }
+.round-sample-map i { width: 7px; height: 7px; border-radius: 50%; background: var(--ch); opacity: .8; }
+.round-sample-map small { margin-top: 4px; color: var(--muted); font-size: 10px; }
+.round-protein-column { min-width: 0; }
+.round-run-preview { display: flex; flex-direction: column; gap: 10px; padding: 18px 5px 4px; }
+.round-run-preview > p { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; font-size: 12px; }
+.round-run-preview strong { font-size: 15px; font-weight: 550; }
+.round-run-preview > p > span { color: var(--muted); }
+.round-run-preview > div { display: flex; align-items: center; gap: 10px; color: var(--muted); font-size: 11px; }
+.round-run-preview i { width: 3px; height: 3px; border-radius: 50%; background: #b9b4c1; }
+.round-selection-note { color: var(--warn); font-size: 12px; line-height: 1.5; }
+.lab-history.has-trial-designer .lab-history-grid { grid-template-columns: 245px minmax(0, 1fr); gap: 30px; }
+.lab-history.has-trial-designer .lab-lineage { padding-right: 22px; }
+.lab-history.has-trial-designer .lab-lineage h1 { font-size: 25px; }
+.lab-history.has-trial-designer .lab-tree-row { gap: 9px; }
+.lab-history.has-trial-designer .lab-tree-row .chip { padding-inline: 7px; font-size: 10px; }
+.lab-history.has-trial-designer .lab-tree-child { margin-left: 24px; }
+.lab-history.has-trial-designer .lab-tree-child::before { left: -15px; width: 14px; }
+.lab-history.has-trial-designer .lab-next-round h3 { color: #72559a; }
+.lab-history.has-trial-designer .lab-next-round .chip { color: #72559a; background: #f3eff8; }
+.lab-history.has-trial-designer .lab-new-trial[aria-pressed='true'] { color: #72559a; border-color: #ddd3e8; background: #f8f5fb; }
+.round-footer-summary { display: inline-flex; align-items: center; gap: 10px; color: var(--muted); font-size: 12px; }
+.round-footer-summary strong { color: var(--ink); font-weight: 500; }
+.round-footer-summary > span { width: 3px; height: 3px; border-radius: 50%; background: #bbb6c2; }
+@media (max-width: 1220px) {
+  .round-design-grid { gap: 22px; grid-template-columns: minmax(0, 1fr) minmax(250px, .9fr); }
+  .round-control-pair { grid-template-columns: 1fr; gap: 14px; }
+  .lab-history.has-trial-designer .lab-history-grid { grid-template-columns: 210px minmax(0, 1fr); gap: 22px; }
+}
+@media (max-width: 1000px) {
+  .round-design-grid { grid-template-columns: minmax(0, 1fr); }
+  .round-design-controls { display: contents; }
+  .round-design-controls > .round-control-section:nth-child(1) { grid-row: 1; }
+  .round-design-controls > .round-control-section:nth-child(2) { grid-row: 3; }
+  .round-design-controls > .round-control-section:nth-child(3) { grid-row: 4; }
+  .round-protein-column { grid-row: 2; }
+  .round-control-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 920px) {
+  .lab-history.has-trial-designer .lab-history-grid { grid-template-columns: minmax(0, 1fr); }
+  .lab-history.has-trial-designer .lab-lineage { padding-right: 0; }
+  .round-control-pair { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .round-design-heading { gap: 12px; padding-bottom: 20px; }
+  .round-design-heading p:last-child { max-width: 230px; font-size: 12px; }
+  .round-edition { font-size: 46px; }
+  .round-origin { align-items: stretch; flex-direction: column; gap: 16px; }
+  .round-origin-path { gap: 10px; }
+  .round-parent-select { width: 100%; }
+  .round-design-grid { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+  .round-text-field input, .round-text-field textarea { font-size: 16px; }
+  .round-control-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .round-control-pair:has(.select-menu-field) { grid-template-columns: 1fr; }
+  .round-footer-summary { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .round-designer * { transition: none !important; animation: none !important; } }

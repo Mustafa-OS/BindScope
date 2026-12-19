@@ -1,0 +1,50 @@
+.project-icon {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: var(--project-icon-size, 88px);
+  height: var(--project-icon-size, 88px);
+  vertical-align: middle;
+  border-radius: 22%;
+}
+
+.project-icon > .project-icon-art {
+  width: calc(100% - 6px) !important;
+  height: calc(100% - 6px) !important;
+}
+
+/* Preserve the source sprite proportions when a molecular illustration is used. */
+.project-icon > .project-icon-art:not(.design-asset-animated) > img {
+  width: 300% !important;
+  height: 200% !important;
+  left: -100% !important;
+  top: -100% !important;
+}
+
+.project-icon-perimeter {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.project-icon-track { stroke: #000; opacity: .12; }
+
+.project-icon-stage {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  .project-row > .project-icon { width: 60px; height: 60px; }
+  .project-row > .project-icon .project-icon-fill { stroke-width: 3; }
+}

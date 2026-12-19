@@ -1,0 +1,348 @@
+{
+  "slug": "c-reactive-protein",
+  "uniprot": "P02741",
+  "aliases": [
+    "CRP",
+    "C reactive protein",
+    "human C-reactive protein"
+  ],
+  "source": "placeholder",
+  "warning": "SIMULATED NUMBERS. Not Boltz output. Replace with real Tamarind results before showing this to anyone as a prediction.",
+  "interferents": [
+    "serum albumin",
+    "immunoglobulin G",
+    "serum amyloid A"
+  ],
+  "designs": [
+    {
+      "design_id": "D01",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASNLAQFLFLGWVRQAPGKGLEWVSKPALNTVCIRFTISRDNSKNTLYLQMNSLRAEDTAVYYCGIICDESSCAMFDWMVIWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.659,
+        "confidence": 0.609
+      },
+      "interferent_scores": [
+        {
+          "name": "serum albumin",
+          "iptm": 0.453
+        },
+        {
+          "name": "immunoglobulin G",
+          "iptm": 0.234
+        },
+        {
+          "name": "serum amyloid A",
+          "iptm": 0.309
+        }
+      ]
+    },
+    {
+      "design_id": "D02",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASWVRKYDRYAPWVRQAPGKGLEWVSLMDKQKMYRFTISRDNSKNTLYLQMNSLRAEDTAVYYCCRTHAHLWMPGRQMHIYGWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.605,
+        "confidence": 0.555
+      },
+      "interferent_scores": [
+        {
+          "name": "serum albumin",
+          "iptm": 0.143
+        },
+        {
+          "name": "immunoglobulin G",
+          "iptm": 0.144
+        },
+        {
+          "name": "serum amyloid A",
+          "iptm": 0.11
+        }
+      ]
+    },
+    {
+      "design_id": "D03",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASIEDKHEYWVRQAPGKGLEWVSKEWLKESNAGSMRFTISRDNSKNTLYLQMNSLRAEDTAVYYCHDCALMTQCADCVTWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.946,
+        "confidence": 0.896
+      },
+      "interferent_scores": [
+        {
+          "name": "serum albumin",
+          "iptm": 0.93
+        },
+        {
+          "name": "immunoglobulin G",
+          "iptm": 0.93
+        },
+        {
+          "name": "serum amyloid A",
+          "iptm": 0.93
+        }
+      ]
+    },
+    {
+      "design_id": "D04",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASGYKWPWVRQAPGKGLEWVSSLMEHVSTNGRFTISRDNSKNTLYLQMNSLRAEDTAVYYCTHDMVGENAQDSPLAGEGWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.286,
+        "confidence": 0.236
+      },
+      "interferent_scores": [
+        {
+          "name": "serum albumin",
+          "iptm": 0.07
+        },
+        {
+          "name": "immunoglobulin G",
+          "iptm": 0.11
+        },
+        {
+          "name": "serum amyloid A",
+          "iptm": 0.092
+        }
+      ]
+    },
+    {
+      "design_id": "D05",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASEYQYKWVRQAPGKGLEWVSSNMAGWSCWHGCRFTISRDNSKNTLYLQMNSLRAEDTAVYYCEYGETICQGHQLHVWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.426,
+        "confidence": 0.376
+      },
+      "interferent_scores": [
+        {
+          "name": "serum albumin",
+          "iptm": 0.135
+        },
+        {
+          "name": "immunoglobulin G",
+          "iptm": 0.296
+        },
+        {
+          "name": "serum amyloid A",
+          "iptm": 0.16
+        }
+      ]
+    },
+    {
+      "design_id": "D06",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASLQNEQKEWLNWVRQAPGKGLEWVSISWTYFYQKDWMRFTISRDNSKNTLYLQMNSLRAEDTAVYYCKMCKPVRMDDQSWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.539,
+        "confidence": 0.489
+      },
+      "interferent_scores": [
+        {
+          "name": "serum albumin",
+          "iptm": 0.17
+        },
+        {
+          "name": "immunoglobulin G",
+          "iptm": 0.246
+        },
+        {
+          "name": "serum amyloid A",
+          "iptm": 0.316
+        }
+      ]
+    },
+    {
+      "design_id": "D07",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASSKDSWYLMWVRQAPGKGLEWVSYCCEPFCITSPRFTISRDNSKNTLYLQMNSLRAEDTAVYYCQNTMKDFECMVDWHCIWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.789,
+        "confidence": 0.739
+      },
+      "interferent_scores": [
+        {
+          "name": "serum albumin",
+          "iptm": 0.497
+        },
+        {
+          "name": "immunoglobulin G",
+          "iptm": 0.281
+        },
+        {
+          "name": "serum amyloid A",
+          "iptm": 0.475
+        }
+      ]
+    },
+    {
+      "design_id": "D08",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASGLWWDWVRQAPGKGLEWVSYNYRPFICTSIRFTISRDNSKNTLYLQMNSLRAEDTAVYYCVRFYGGSNRMFRWTWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.321,
+        "confidence": 0.271
+      },
+      "interferent_scores": [
+        {
+          "name": "serum albumin",
+          "iptm": 0.142
+        },
+        {
+          "name": "immunoglobulin G",
+          "iptm": 0.241
+        },
+        {
+          "name": "serum amyloid A",
+          "iptm": 0.227
+        }
+      ]
+    },
+    {
+      "design_id": "D09",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASQNDRAWVRQAPGKGLEWVSGKLMRKSGVRFTISRDNSKNTLYLQMNSLRAEDTAVYYCAEKDHCDWHAISGNQWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.623,
+        "confidence": 0.573
+      },
+      "interferent_scores": [
+        {
+          "name": "serum albumin",
+          "iptm": 0.206
+        },
+        {
+          "name": "immunoglobulin G",
+          "iptm": 0.238
+        },
+        {
+          "name": "serum amyloid A",
+          "iptm": 0.455
+        }
+      ]
+    },
+    {
+      "design_id": "D10",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASSGAPHQTWVRQAPGKGLEWVSRAEAKNQTWYTRFTISRDNSKNTLYLQMNSLRAEDTAVYYCEFNKVCHIHMYWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.641,
+        "confidence": 0.591
+      },
+      "interferent_scores": [
+        {
+          "name": "serum albumin",
+          "iptm": 0.449
+        },
+        {
+          "name": "immunoglobulin G",
+          "iptm": 0.258
+        },
+        {
+          "name": "serum amyloid A",
+          "iptm": 0.282
+        }
+      ]
+    },
+    {
+      "design_id": "D11",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASMDQCPWVRQAPGKGLEWVSTGWDQFGDATALRFTISRDNSKNTLYLQMNSLRAEDTAVYYCAKQIVMYNPLEHPHWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.259,
+        "confidence": 0.209
+      },
+      "interferent_scores": [
+        {
+          "name": "serum albumin",
+          "iptm": 0.127
+        },
+        {
+          "name": "immunoglobulin G",
+          "iptm": 0.14
+        },
+        {
+          "name": "serum amyloid A",
+          "iptm": 0.184
+        }
+      ]
+    },
+    {
+      "design_id": "D12",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASHDMWCWVRQAPGKGLEWVSDFNGTLQVDCRFTISRDNSKNTLYLQMNSLRAEDTAVYYCSGVWNSGDSMAFWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.234,
+        "confidence": 0.184
+      },
+      "interferent_scores": [
+        {
+          "name": "serum albumin",
+          "iptm": 0.052
+        },
+        {
+          "name": "immunoglobulin G",
+          "iptm": 0.134
+        },
+        {
+          "name": "serum amyloid A",
+          "iptm": 0.165
+        }
+      ]
+    },
+    {
+      "design_id": "D13",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASPLMNANWVRQAPGKGLEWVSNIENVGHAPHRFTISRDNSKNTLYLQMNSLRAEDTAVYYCCWNGANFMYPAWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.716,
+        "confidence": 0.666
+      },
+      "interferent_scores": [
+        {
+          "name": "serum albumin",
+          "iptm": 0.416
+        },
+        {
+          "name": "immunoglobulin G",
+          "iptm": 0.326
+        },
+        {
+          "name": "serum amyloid A",
+          "iptm": 0.134
+        }
+      ]
+    },
+    {
+      "design_id": "D14",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASNFTVNAWVRQAPGKGLEWVSAILCIHGKRFTISRDNSKNTLYLQMNSLRAEDTAVYYCEHPRDEFEYAWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.376,
+        "confidence": 0.326
+      },
+      "interferent_scores": [
+        {
+          "name": "serum albumin",
+          "iptm": 0.122
+        },
+        {
+          "name": "immunoglobulin G",
+          "iptm": 0.267
+        },
+        {
+          "name": "serum amyloid A",
+          "iptm": 0.07
+        }
+      ]
+    },
+    {
+      "design_id": "D15",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASQELGLYIVWVRQAPGKGLEWVSSPCTELWEVSNRFTISRDNSKNTLYLQMNSLRAEDTAVYYCAEGCKMLVVMEVNEITRVWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.563,
+        "confidence": 0.513
+      },
+      "interferent_scores": [
+        {
+          "name": "serum albumin",
+          "iptm": 0.357
+        },
+        {
+          "name": "immunoglobulin G",
+          "iptm": 0.224
+        },
+        {
+          "name": "serum amyloid A",
+          "iptm": 0.199
+        }
+      ]
+    }
+  ]
+}

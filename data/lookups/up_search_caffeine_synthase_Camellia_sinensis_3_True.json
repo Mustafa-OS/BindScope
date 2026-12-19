@@ -1,0 +1,29 @@
+[
+  {
+    "accession": "Q9FZN8",
+    "name": "3,7-dimethylxanthine N-methyltransferase TCS1",
+    "gene": "TCS1",
+    "organism": "Camellia sinensis",
+    "length": 369,
+    "mass_da": 41272,
+    "reviewed": true
+  },
+  {
+    "accession": "A0A0S2PM82",
+    "name": "Caffeine synthase 3",
+    "gene": "TCS1E",
+    "organism": "Camellia sinensis",
+    "length": 368,
+    "mass_da": 41183,
+    "reviewed": true
+  },
+  {
+    "accession": "A0A6C0WW38",
+    "name": "3,7-dimethylxanthine N-methyltransferase TCS1",
+    "gene": "CS",
+    "organism": "Camellia sinensis var. assamica",
+    "length": 369,
+    "mass_da": 41577,
+    "reviewed": true
+  }
+]

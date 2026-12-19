@@ -1,0 +1,348 @@
+{
+  "slug": "cardiac-troponin-i",
+  "uniprot": "P19429",
+  "aliases": [
+    "troponin I",
+    "cTnI",
+    "TNNI3"
+  ],
+  "source": "placeholder",
+  "warning": "SIMULATED NUMBERS. Not Boltz output. Replace with real Tamarind results before showing this to anyone as a prediction.",
+  "interferents": [
+    "skeletal troponin I",
+    "myoglobin",
+    "serum albumin"
+  ],
+  "designs": [
+    {
+      "design_id": "D01",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASSRHDEGMSWWVRQAPGKGLEWVSVMKFWTVGHRRFTISRDNSKNTLYLQMNSLRAEDTAVYYCYVCIQWWPAGPWQPWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.35,
+        "confidence": 0.3
+      },
+      "interferent_scores": [
+        {
+          "name": "skeletal troponin I",
+          "iptm": 0.128
+        },
+        {
+          "name": "myoglobin",
+          "iptm": 0.103
+        },
+        {
+          "name": "serum albumin",
+          "iptm": 0.253
+        }
+      ]
+    },
+    {
+      "design_id": "D02",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASKCDRGDVWNWVRQAPGKGLEWVSMCASEPFPEQPRFTISRDNSKNTLYLQMNSLRAEDTAVYYCYQCCSRSPCMHWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.378,
+        "confidence": 0.328
+      },
+      "interferent_scores": [
+        {
+          "name": "skeletal troponin I",
+          "iptm": 0.206
+        },
+        {
+          "name": "myoglobin",
+          "iptm": 0.195
+        },
+        {
+          "name": "serum albumin",
+          "iptm": 0.247
+        }
+      ]
+    },
+    {
+      "design_id": "D03",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASGNDGCCWVRQAPGKGLEWVSLALDSIKFRFTISRDNSKNTLYLQMNSLRAEDTAVYYCRMWEPEGEKYLKYDIDDWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.793,
+        "confidence": 0.743
+      },
+      "interferent_scores": [
+        {
+          "name": "skeletal troponin I",
+          "iptm": 0.882
+        },
+        {
+          "name": "myoglobin",
+          "iptm": 0.885
+        },
+        {
+          "name": "serum albumin",
+          "iptm": 0.839
+        }
+      ]
+    },
+    {
+      "design_id": "D04",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASTANACPDRWVRQAPGKGLEWVSNNLAMWAMHIRFTISRDNSKNTLYLQMNSLRAEDTAVYYCIAEPIKSHCWMGDIGWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.707,
+        "confidence": 0.657
+      },
+      "interferent_scores": [
+        {
+          "name": "skeletal troponin I",
+          "iptm": 0.22
+        },
+        {
+          "name": "myoglobin",
+          "iptm": 0.35
+        },
+        {
+          "name": "serum albumin",
+          "iptm": 0.506
+        }
+      ]
+    },
+    {
+      "design_id": "D05",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASFGDYKWMWMDWVRQAPGKGLEWVSTQFGGPILRFTISRDNSKNTLYLQMNSLRAEDTAVYYCVQSDADTILPNVWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.508,
+        "confidence": 0.458
+      },
+      "interferent_scores": [
+        {
+          "name": "skeletal troponin I",
+          "iptm": 0.332
+        },
+        {
+          "name": "myoglobin",
+          "iptm": 0.195
+        },
+        {
+          "name": "serum albumin",
+          "iptm": 0.367
+        }
+      ]
+    },
+    {
+      "design_id": "D06",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASWSSDETWVRQAPGKGLEWVSLYYTQSWNVLRFTISRDNSKNTLYLQMNSLRAEDTAVYYCFENIGRDYLVITWCWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.855,
+        "confidence": 0.805
+      },
+      "interferent_scores": [
+        {
+          "name": "skeletal troponin I",
+          "iptm": 0.378
+        },
+        {
+          "name": "myoglobin",
+          "iptm": 0.448
+        },
+        {
+          "name": "serum albumin",
+          "iptm": 0.311
+        }
+      ]
+    },
+    {
+      "design_id": "D07",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASFPGDCNMRTPWVRQAPGKGLEWVSSTRNIHPQVDHIRFTISRDNSKNTLYLQMNSLRAEDTAVYYCDCWWIYIKARRQEMENEWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.818,
+        "confidence": 0.768
+      },
+      "interferent_scores": [
+        {
+          "name": "skeletal troponin I",
+          "iptm": 0.156
+        },
+        {
+          "name": "myoglobin",
+          "iptm": 0.166
+        },
+        {
+          "name": "serum albumin",
+          "iptm": 0.287
+        }
+      ]
+    },
+    {
+      "design_id": "D08",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASYESPKQRWVRQAPGKGLEWVSTFCPCQDMYRKRFTISRDNSKNTLYLQMNSLRAEDTAVYYCEGRHFWRYIDHWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.274,
+        "confidence": 0.224
+      },
+      "interferent_scores": [
+        {
+          "name": "skeletal troponin I",
+          "iptm": 0.199
+        },
+        {
+          "name": "myoglobin",
+          "iptm": 0.196
+        },
+        {
+          "name": "serum albumin",
+          "iptm": 0.095
+        }
+      ]
+    },
+    {
+      "design_id": "D09",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASQCPPAMLKHWVRQAPGKGLEWVSFFGDVPAHYRRFTISRDNSKNTLYLQMNSLRAEDTAVYYCVRTTCVRSRQMMSFYGMWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.264,
+        "confidence": 0.214
+      },
+      "interferent_scores": [
+        {
+          "name": "skeletal troponin I",
+          "iptm": 0.058
+        },
+        {
+          "name": "myoglobin",
+          "iptm": 0.062
+        },
+        {
+          "name": "serum albumin",
+          "iptm": 0.122
+        }
+      ]
+    },
+    {
+      "design_id": "D10",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASIAILFGRWVRQAPGKGLEWVSCKNWLWWCGRFTISRDNSKNTLYLQMNSLRAEDTAVYYCQCVELHSFQTDWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.477,
+        "confidence": 0.427
+      },
+      "interferent_scores": [
+        {
+          "name": "skeletal troponin I",
+          "iptm": 0.232
+        },
+        {
+          "name": "myoglobin",
+          "iptm": 0.22
+        },
+        {
+          "name": "serum albumin",
+          "iptm": 0.256
+        }
+      ]
+    },
+    {
+      "design_id": "D11",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASFEMNRNGHWKWVRQAPGKGLEWVSAGLYVDYQWETKRFTISRDNSKNTLYLQMNSLRAEDTAVYYCSGQHDATCGDWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.648,
+        "confidence": 0.598
+      },
+      "interferent_scores": [
+        {
+          "name": "skeletal troponin I",
+          "iptm": 0.415
+        },
+        {
+          "name": "myoglobin",
+          "iptm": 0.18
+        },
+        {
+          "name": "serum albumin",
+          "iptm": 0.442
+        }
+      ]
+    },
+    {
+      "design_id": "D12",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASSWDHTRWVRQAPGKGLEWVSKTVAANTACTRFTISRDNSKNTLYLQMNSLRAEDTAVYYCVRYMGGDMKCEGGADAWAWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.567,
+        "confidence": 0.517
+      },
+      "interferent_scores": [
+        {
+          "name": "skeletal troponin I",
+          "iptm": 0.386
+        },
+        {
+          "name": "myoglobin",
+          "iptm": 0.319
+        },
+        {
+          "name": "serum albumin",
+          "iptm": 0.353
+        }
+      ]
+    },
+    {
+      "design_id": "D13",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASNKQENNRKCWVRQAPGKGLEWVSQKDNIMWFQDVRFTISRDNSKNTLYLQMNSLRAEDTAVYYCMEINKYGLWPHRWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.419,
+        "confidence": 0.369
+      },
+      "interferent_scores": [
+        {
+          "name": "skeletal troponin I",
+          "iptm": 0.177
+        },
+        {
+          "name": "myoglobin",
+          "iptm": 0.2
+        },
+        {
+          "name": "serum albumin",
+          "iptm": 0.13
+        }
+      ]
+    },
+    {
+      "design_id": "D14",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASCHEQQPSWGLWVRQAPGKGLEWVSHGWEVAFARFTISRDNSKNTLYLQMNSLRAEDTAVYYCFSWEVACFCHKSDWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.673,
+        "confidence": 0.623
+      },
+      "interferent_scores": [
+        {
+          "name": "skeletal troponin I",
+          "iptm": 0.484
+        },
+        {
+          "name": "myoglobin",
+          "iptm": 0.212
+        },
+        {
+          "name": "serum albumin",
+          "iptm": 0.314
+        }
+      ]
+    },
+    {
+      "design_id": "D15",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASFFYGHMEGWAWVRQAPGKGLEWVSLTCYLNMIRFTISRDNSKNTLYLQMNSLRAEDTAVYYCDQAYGVHSPQWGQGTLVTVSS",
+      "target_scores": {
+        "iptm": 0.841,
+        "confidence": 0.791
+      },
+      "interferent_scores": [
+        {
+          "name": "skeletal troponin I",
+          "iptm": 0.237
+        },
+        {
+          "name": "myoglobin",
+          "iptm": 0.519
+        },
+        {
+          "name": "serum albumin",
+          "iptm": 0.457
+        }
+      ]
+    }
+  ]
+}

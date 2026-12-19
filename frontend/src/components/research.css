@@ -1,0 +1,97 @@
+/* Initial research follows the open, monochrome timeline in the reference. */
+.research-live { --research-track: 32px; --research-gap: 16px; --research-inset: calc(var(--research-track) + var(--research-gap)); padding-top: 8px; overflow-anchor: none; }
+.research-page-title { font-size: var(--t-meta); font-weight: 400; letter-spacing: 0; color: var(--muted); margin: 0 0 18px var(--research-inset); }
+.research-live .research-start { gap: var(--research-gap); margin: 0 0 24px; font-size: 17px; line-height: 1.4; }
+.research-live .research-start > .design-asset { width: var(--research-track) !important; height: var(--research-track) !important; }
+.research-step { position: relative; margin-bottom: 24px; padding-left: var(--research-inset); overflow: clip; }
+.research-step:focus-within { overflow: visible; }
+.research-step-track { position: absolute; top: 0; bottom: 0; left: 0; width: var(--research-track); }
+.research-step-line { position: absolute; top: 11px; bottom: 1px; left: calc(50% - .5px); width: 1px; background: var(--ink); transform-origin: top center; }
+.research-step-dot { position: absolute; top: 7px; left: calc(50% - 4px); width: 8px; height: 8px; border-radius: 50%; background: var(--ink); }
+.research-live .research-body { padding-bottom: 2px; }
+.research-live .research-body h3 { margin: 0 0 5px; font-size: 18px; font-weight: 600; line-height: 1.3; letter-spacing: -.2px; overflow-wrap: anywhere; }
+.research-live .research-body p, .research-live .research-body ul { margin: 0; font-size: 16px; line-height: 1.4; color: var(--muted); }
+.research-live .research-copy { font-size: 16px; line-height: 1.4; overflow-wrap: anywhere; }
+.research-live .research-copy p { white-space: pre-wrap; }
+.research-live .research-copy > * + * { margin-top: 8px; }
+.research-copy.is-compact { max-height: 4.2em; overflow: hidden; }
+.research-table { max-width: 100%; overflow-x: auto; }
+.research-live .research-table .prose-table { margin: 0; }
+.research-word { animation: research-word-in .36s ease-out both; }
+@keyframes research-word-in { from { opacity: 0; } to { opacity: 1; } }
+.research-expand { display: block; margin-top: 7px; padding: 0; color: var(--muted); font-size: 12px; line-height: 1.5; text-decoration: underline; text-underline-offset: 3px; }
+.research-expand:hover { color: var(--ink); }
+.research-step[data-status='failed'] h3 { color: var(--error); }
+.research-live .research-elapsed { display: block; margin-top: 7px; font-size: 12px; line-height: 1.4; font-variant-numeric: tabular-nums; color: var(--muted); }
+.research-user { align-self: flex-end; max-width: min(78%, 520px); padding: 9px 14px; margin: 0 0 24px var(--research-inset); border-radius: 14px 14px 3px 14px; background: var(--ink); color: #fff; }
+.research-user p { margin: 0; font-size: 13px; line-height: 1.45; white-space: pre-wrap; }
+
+.research-footer { border-top: 1px solid var(--line-soft); padding-top: 18px; margin-top: 2px; }
+.research-status-row { display: grid; grid-template-columns: var(--research-track) minmax(0, 1fr) auto; column-gap: var(--research-gap); align-items: start; }
+.research-status-content { padding-top: 4px; min-width: 0; }
+.research-status-label { display: block; color: var(--ink-2); font-size: 15px; line-height: 1.4; }
+.research-metadata { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 16px; row-gap: 4px; margin-top: 5px; font-size: 12px; line-height: 1.5; color: var(--muted); }
+.research-live .research-metadata .research-elapsed { margin: 0; font-size: inherit; line-height: inherit; }
+.research-sources-toggle { display: inline-flex; align-items: center; gap: 7px; padding: 0; color: inherit; font-size: inherit; line-height: inherit; }
+.research-sources-toggle:hover, .research-sources-toggle[aria-expanded='true'] { color: var(--ink); }
+.research-sources-toggle svg { flex-shrink: 0; transition: transform .2s; }
+.research-sources-toggle[aria-expanded='true'] svg { transform: rotate(180deg); }
+.research-sample { max-width: 100%; overflow-wrap: anywhere; }
+.research-question-action { display: inline-flex; align-items: center; gap: 8px; }
+.research-sources { overflow: hidden; margin-left: var(--research-inset); }
+.research-sources ol { display: grid; gap: 12px; margin: 18px 0 2px; padding: 0; list-style: none; }
+.research-sources li { display: grid; gap: 2px; font-size: 12px; line-height: 1.45; color: var(--muted); }
+.research-sources li.failed .lookup-name { color: var(--error); }
+.research-error-row { display: flex; align-items: baseline; flex-wrap: wrap; gap: 12px; margin: 12px 0 0 var(--research-inset); }
+.research-error-row .research-error { margin: 0; }
+.research-error-row .text-action { font-size: 13px; }
+.research-live .research-next { position: static; margin: 20px 0 0 var(--research-inset); padding: 16px 0 0; gap: 18px; border-top: 1px solid var(--line-soft); background: transparent; align-items: center; }
+.research-live .research-conclusion { min-width: 200px; padding: 14px 18px; border-radius: 16px; background: var(--surface-2); }
+.research-live .research-conclusion p { margin: 0 0 3px; font-size: 15px; line-height: 1.4; font-weight: 500; overflow-wrap: anywhere; }
+.research-live .research-conclusion small { display: block; font-size: 12px; line-height: 1.45; }
+.research-end { height: 20px; flex-shrink: 0; }
+
+/* A native modal puts the blur over the entire workspace, including navigation. */
+.follow-up-dialog[open] { display: grid; align-items: center; padding: 90px 8vw; overflow-y: auto; }
+.follow-up-content { --question-icon: 72px; --question-gap: 20px; width: min(880px, 100%); margin: auto; }
+.follow-up-title-row { display: grid; grid-template-columns: var(--question-icon) minmax(0, 1fr); align-items: start; gap: var(--question-gap); margin-bottom: 20px; }
+.follow-up-title-row > .design-asset { width: var(--question-icon) !important; height: var(--question-icon) !important; margin-top: -12px; }
+.follow-up-content h2 { font-size: clamp(25px, 2.6vw, 36px); font-weight: 400; line-height: 1.25; letter-spacing: -.7px; margin: 0; overflow-wrap: anywhere; }
+.follow-up-body { margin-left: calc(var(--question-icon) + var(--question-gap)); }
+.follow-up-context { max-width: 670px; margin-bottom: 25px; font-size: 16px; line-height: 1.45; color: var(--muted); }
+.follow-up-content .follow-up-input { width: 100%; min-height: 75px; max-height: 220px; font-size: 24px; line-height: 1.4; resize: none; }
+.follow-up-content .follow-up-input::placeholder { color: #75767e; }
+.follow-up-content .follow-up-options { flex-wrap: wrap; gap: 9px; margin-top: 16px; }
+.follow-up-options button { min-height: 42px; padding: 10px 17px; max-width: 100%; text-align: left; overflow-wrap: anywhere; transition: border-color .18s, background .18s; }
+.follow-up-options button:hover:not(:disabled) { background: #fff; border-color: var(--ink-2); }
+.follow-up-content .follow-up-options button.selected { border-color: var(--ink); background: var(--ink); color: #fff; }
+.follow-up-content .prompt-actions { margin-top: 28px; }
+.follow-up-content .prompt-actions .text-action { font-size: 18px; min-height: 44px; }
+.follow-up-dialog .prompt-close { top: 32px; right: 36px; }
+
+@media (max-width: 600px) {
+  .research-live { --research-track: 28px; --research-gap: 12px; }
+  .research-live .research-start { font-size: 16px; }
+  .research-live .research-body h3 { font-size: 16px; }
+  .research-live .research-body p, .research-live .research-body ul { font-size: 14px; }
+  .research-live .research-copy { font-size: 14px; }
+  .research-step { margin-bottom: 20px; }
+  .research-user { max-width: 90%; }
+  .research-status-row { grid-template-columns: var(--research-track) minmax(0, 1fr); }
+  .research-question-action { grid-column: 2; justify-self: start; margin-top: 12px; }
+  .research-live .research-next { align-items: flex-start; gap: 12px; }
+  .research-metadata { column-gap: 12px; }
+  .follow-up-dialog[open] { padding: 76px 7vw 36px; }
+  .follow-up-dialog .prompt-close { top: 20px; right: 20px; }
+  .follow-up-content { --question-icon: 52px; --question-gap: 12px; }
+  .follow-up-title-row > .design-asset { margin-top: -8px; }
+  .follow-up-body { margin-left: 0; }
+  .follow-up-context { font-size: 15px; }
+  .follow-up-content .follow-up-input { font-size: 21px; }
+  .follow-up-content .prompt-actions .text-action { font-size: 16px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .research-word { animation: none; }
+  .research-sources-toggle svg { transition: none; }
+}

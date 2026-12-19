@@ -1,0 +1,714 @@
+[
+  {
+    "input": {
+      "job_spec": {
+        "target": {
+          "name": "C-reactive protein",
+          "uniprot": "P02741",
+          "type": "protein"
+        },
+        "sample_context": "human serum",
+        "modality": "nanobody",
+        "validation_assay": "sandwich ELISA",
+        "interferents": [
+          {
+            "name": "serum albumin"
+          },
+          {
+            "name": "immunoglobulin G"
+          },
+          {
+            "name": "serum amyloid A"
+          }
+        ]
+      },
+      "candidate": {
+        "design_id": "D07",
+        "modality": "nanobody",
+        "length": 124,
+        "target_iptm": 0.84,
+        "selectivity_margin": 0.42,
+        "flags": [
+          "high_confidence",
+          "selective"
+        ]
+      }
+    },
+    "protocol": {
+      "design_id": "D07",
+      "goal": "Express nanobody D07 and measure whether it binds C-reactive protein and not three serum interferents.",
+      "skill_level": "undergraduate",
+      "containment": "BSL-1",
+      "validation_assay": "sandwich ELISA",
+      "total_working_days": 12,
+      "stages": [
+        {
+          "n": 1,
+          "name": "Order synthetic gene",
+          "duration_hours": 1,
+          "wait_days": 7,
+          "equipment": [
+            "computer"
+          ],
+          "consumables": [
+            "synthetic gene for D07 in a bacterial expression vector"
+          ],
+          "checkpoint": "The vendor confirms the ordered sequence matches design D07."
+        },
+        {
+          "n": 2,
+          "name": "Transform competent cells",
+          "duration_hours": 2,
+          "wait_days": 1,
+          "equipment": [
+            "water bath",
+            "incubator",
+            "microcentrifuge",
+            "pipettes"
+          ],
+          "consumables": [
+            "competent E. coli",
+            "LB agar plates",
+            "kanamycin",
+            "SOC medium"
+          ],
+          "checkpoint": "Colonies grow on the selection plate and the no-DNA control plate is empty."
+        },
+        {
+          "n": 3,
+          "name": "Express the protein",
+          "duration_hours": 6,
+          "wait_days": 1,
+          "equipment": [
+            "shaking incubator",
+            "spectrophotometer",
+            "benchtop centrifuge"
+          ],
+          "consumables": [
+            "LB broth",
+            "kanamycin",
+            "IPTG"
+          ],
+          "checkpoint": "OD600 reaches 0.6 to 0.8 before induction and the cell pellet is visibly larger after growth."
+        },
+        {
+          "n": 4,
+          "name": "Purify the protein",
+          "duration_hours": 8,
+          "wait_days": 0,
+          "equipment": [
+            "sonicator",
+            "benchtop centrifuge",
+            "gravity column",
+            "SDS-PAGE rig"
+          ],
+          "consumables": [
+            "lysis buffer",
+            "Ni-NTA resin",
+            "wash buffer",
+            "elution buffer",
+            "dialysis cassette"
+          ],
+          "checkpoint": "A single band appears near 14 kDa on the gel at above 90 percent purity."
+        },
+        {
+          "n": 5,
+          "name": "Assay binding to the target",
+          "duration_hours": 6,
+          "wait_days": 0,
+          "equipment": [
+            "plate reader",
+            "plate washer",
+            "pipettes",
+            "vortex mixer"
+          ],
+          "consumables": [
+            "96-well ELISA plates",
+            "recombinant C-reactive protein",
+            "coating buffer",
+            "blocking buffer",
+            "HRP-conjugated detection antibody",
+            "TMB substrate"
+          ],
+          "checkpoint": "Signal increases with target concentration and the blank well stays at background."
+        },
+        {
+          "n": 6,
+          "name": "Assay binding to each interferent",
+          "duration_hours": 6,
+          "wait_days": 0,
+          "equipment": [
+            "plate reader",
+            "plate washer",
+            "pipettes"
+          ],
+          "consumables": [
+            "96-well ELISA plates",
+            "human serum albumin",
+            "human immunoglobulin G",
+            "recombinant serum amyloid A",
+            "coating buffer",
+            "blocking buffer",
+            "HRP-conjugated detection antibody",
+            "TMB substrate"
+          ],
+          "checkpoint": "All three interferents give signal below 10 percent of the target signal at equal concentration."
+        },
+        {
+          "n": 7,
+          "name": "Analyse the data",
+          "duration_hours": 3,
+          "wait_days": 0,
+          "equipment": [
+            "computer"
+          ],
+          "consumables": [],
+          "checkpoint": "A dose-response curve fits the target data and a selectivity ratio is reported for each interferent."
+        }
+      ],
+      "controls": [
+        "blank well with no binder",
+        "commercial anti-CRP antibody as positive control",
+        "each interferent at physiological concentration",
+        "coating buffer only"
+      ],
+      "safety_notes": [
+        "Treat human serum and serum-derived proteins as potentially infectious.",
+        "Wear gloves, a lab coat and eye protection.",
+        "TMB substrate is an irritant. Handle in a fume hood.",
+        "Dispose of E. coli cultures by autoclaving."
+      ]
+    }
+  },
+  {
+    "input": {
+      "job_spec": {
+        "target": {
+          "name": "cardiac troponin I",
+          "uniprot": "P19429",
+          "type": "protein"
+        },
+        "sample_context": "human serum",
+        "modality": "nanobody",
+        "validation_assay": "bio-layer interferometry",
+        "interferents": [
+          {
+            "name": "skeletal troponin I"
+          },
+          {
+            "name": "myoglobin"
+          },
+          {
+            "name": "serum albumin"
+          }
+        ]
+      },
+      "candidate": {
+        "design_id": "D03",
+        "modality": "nanobody",
+        "length": 119,
+        "target_iptm": 0.78,
+        "selectivity_margin": 0.31,
+        "flags": [
+          "selective"
+        ]
+      }
+    },
+    "protocol": {
+      "design_id": "D03",
+      "goal": "Express nanobody D03 and measure its binding kinetics against cardiac troponin I and three interferents.",
+      "skill_level": "postgraduate",
+      "containment": "BSL-1",
+      "validation_assay": "bio-layer interferometry",
+      "total_working_days": 13,
+      "stages": [
+        {
+          "n": 1,
+          "name": "Order synthetic gene",
+          "duration_hours": 1,
+          "wait_days": 7,
+          "equipment": [
+            "computer"
+          ],
+          "consumables": [
+            "synthetic gene for D03 in a bacterial expression vector"
+          ],
+          "checkpoint": "The vendor confirms the ordered sequence matches design D03."
+        },
+        {
+          "n": 2,
+          "name": "Transform competent cells",
+          "duration_hours": 2,
+          "wait_days": 1,
+          "equipment": [
+            "water bath",
+            "incubator",
+            "microcentrifuge",
+            "pipettes"
+          ],
+          "consumables": [
+            "competent E. coli",
+            "LB agar plates",
+            "ampicillin",
+            "SOC medium"
+          ],
+          "checkpoint": "Colonies grow on the selection plate and the no-DNA control plate is empty."
+        },
+        {
+          "n": 3,
+          "name": "Express the protein",
+          "duration_hours": 6,
+          "wait_days": 1,
+          "equipment": [
+            "shaking incubator",
+            "spectrophotometer",
+            "benchtop centrifuge"
+          ],
+          "consumables": [
+            "terrific broth",
+            "ampicillin",
+            "IPTG"
+          ],
+          "checkpoint": "OD600 reaches 0.6 to 0.8 before induction."
+        },
+        {
+          "n": 4,
+          "name": "Purify the protein",
+          "duration_hours": 9,
+          "wait_days": 0,
+          "equipment": [
+            "sonicator",
+            "benchtop centrifuge",
+            "FPLC system",
+            "SDS-PAGE rig"
+          ],
+          "consumables": [
+            "lysis buffer",
+            "Ni-NTA column",
+            "size exclusion column",
+            "elution buffer"
+          ],
+          "checkpoint": "A single symmetric peak elutes from the size exclusion column and the gel shows one band."
+        },
+        {
+          "n": 5,
+          "name": "Assay binding to the target",
+          "duration_hours": 5,
+          "wait_days": 0,
+          "equipment": [
+            "BLI instrument",
+            "pipettes",
+            "vortex mixer"
+          ],
+          "consumables": [
+            "streptavidin biosensor tips",
+            "biotinylated cardiac troponin I",
+            "kinetics buffer"
+          ],
+          "checkpoint": "Association and dissociation curves fit a 1:1 model and give a KD."
+        },
+        {
+          "n": 6,
+          "name": "Assay binding to each interferent",
+          "duration_hours": 6,
+          "wait_days": 0,
+          "equipment": [
+            "BLI instrument",
+            "pipettes"
+          ],
+          "consumables": [
+            "streptavidin biosensor tips",
+            "biotinylated skeletal troponin I",
+            "biotinylated myoglobin",
+            "biotinylated human serum albumin",
+            "kinetics buffer"
+          ],
+          "checkpoint": "All three interferents give KD values at least 100-fold weaker than the target, or no measurable binding."
+        },
+        {
+          "n": 7,
+          "name": "Analyse the data",
+          "duration_hours": 3,
+          "wait_days": 0,
+          "equipment": [
+            "computer"
+          ],
+          "consumables": [],
+          "checkpoint": "A kinetics table reports KD for the target and for each interferent."
+        }
+      ],
+      "controls": [
+        "reference tip with no target loaded",
+        "commercial anti-troponin antibody as positive control",
+        "buffer-only injection",
+        "each interferent at equal molar concentration"
+      ],
+      "safety_notes": [
+        "Treat human serum-derived proteins as potentially infectious.",
+        "Wear gloves, a lab coat and eye protection.",
+        "Dispose of E. coli cultures by autoclaving."
+      ]
+    }
+  },
+  {
+    "input": {
+      "job_spec": {
+        "target": {
+          "name": "interleukin-6",
+          "uniprot": "P05231",
+          "type": "protein"
+        },
+        "sample_context": "human plasma",
+        "modality": "mini_protein",
+        "validation_assay": "sandwich ELISA",
+        "interferents": [
+          {
+            "name": "interleukin-8"
+          },
+          {
+            "name": "soluble interleukin-6 receptor"
+          },
+          {
+            "name": "serum albumin"
+          }
+        ]
+      },
+      "candidate": {
+        "design_id": "D11",
+        "modality": "mini_protein",
+        "length": 74,
+        "target_iptm": 0.81,
+        "selectivity_margin": 0.36,
+        "flags": [
+          "high_confidence",
+          "selective"
+        ]
+      }
+    },
+    "protocol": {
+      "design_id": "D11",
+      "goal": "Express mini-protein D11 and measure whether it binds interleukin-6 and not three plasma interferents.",
+      "skill_level": "undergraduate",
+      "containment": "BSL-1",
+      "validation_assay": "sandwich ELISA",
+      "total_working_days": 11,
+      "stages": [
+        {
+          "n": 1,
+          "name": "Order synthetic gene",
+          "duration_hours": 1,
+          "wait_days": 7,
+          "equipment": [
+            "computer"
+          ],
+          "consumables": [
+            "synthetic gene for D11 in a bacterial expression vector"
+          ],
+          "checkpoint": "The vendor confirms the ordered sequence matches design D11."
+        },
+        {
+          "n": 2,
+          "name": "Transform competent cells",
+          "duration_hours": 2,
+          "wait_days": 1,
+          "equipment": [
+            "water bath",
+            "incubator",
+            "microcentrifuge",
+            "pipettes"
+          ],
+          "consumables": [
+            "competent E. coli",
+            "LB agar plates",
+            "kanamycin",
+            "SOC medium"
+          ],
+          "checkpoint": "Colonies grow on the selection plate and the no-DNA control plate is empty."
+        },
+        {
+          "n": 3,
+          "name": "Express the protein",
+          "duration_hours": 5,
+          "wait_days": 1,
+          "equipment": [
+            "shaking incubator",
+            "spectrophotometer",
+            "benchtop centrifuge"
+          ],
+          "consumables": [
+            "LB broth",
+            "kanamycin",
+            "IPTG"
+          ],
+          "checkpoint": "OD600 reaches 0.6 to 0.8 before induction."
+        },
+        {
+          "n": 4,
+          "name": "Purify the protein",
+          "duration_hours": 7,
+          "wait_days": 0,
+          "equipment": [
+            "sonicator",
+            "benchtop centrifuge",
+            "gravity column",
+            "SDS-PAGE rig"
+          ],
+          "consumables": [
+            "lysis buffer",
+            "Ni-NTA resin",
+            "wash buffer",
+            "elution buffer"
+          ],
+          "checkpoint": "A single band appears near 9 kDa on the gel at above 90 percent purity."
+        },
+        {
+          "n": 5,
+          "name": "Assay binding to the target",
+          "duration_hours": 6,
+          "wait_days": 0,
+          "equipment": [
+            "plate reader",
+            "plate washer",
+            "pipettes"
+          ],
+          "consumables": [
+            "96-well ELISA plates",
+            "recombinant interleukin-6",
+            "coating buffer",
+            "blocking buffer",
+            "HRP-conjugated detection antibody",
+            "TMB substrate"
+          ],
+          "checkpoint": "Signal increases with target concentration and the blank stays at background."
+        },
+        {
+          "n": 6,
+          "name": "Assay binding to each interferent",
+          "duration_hours": 6,
+          "wait_days": 0,
+          "equipment": [
+            "plate reader",
+            "plate washer",
+            "pipettes"
+          ],
+          "consumables": [
+            "96-well ELISA plates",
+            "recombinant interleukin-8",
+            "soluble interleukin-6 receptor",
+            "human serum albumin",
+            "coating buffer",
+            "blocking buffer",
+            "HRP-conjugated detection antibody",
+            "TMB substrate"
+          ],
+          "checkpoint": "All three interferents give signal below 10 percent of the target signal at equal concentration."
+        },
+        {
+          "n": 7,
+          "name": "Analyse the data",
+          "duration_hours": 3,
+          "wait_days": 0,
+          "equipment": [
+            "computer"
+          ],
+          "consumables": [],
+          "checkpoint": "A dose-response curve fits the target data and a selectivity ratio is reported for each interferent."
+        }
+      ],
+      "controls": [
+        "blank well with no binder",
+        "commercial anti-IL-6 antibody as positive control",
+        "each interferent at physiological concentration"
+      ],
+      "safety_notes": [
+        "Treat human plasma-derived proteins as potentially infectious.",
+        "Wear gloves, a lab coat and eye protection.",
+        "TMB substrate is an irritant. Handle in a fume hood.",
+        "Dispose of E. coli cultures by autoclaving."
+      ]
+    }
+  },
+  {
+    "input": {
+      "job_spec": {
+        "target": {
+          "name": "calprotectin S100A8/S100A9",
+          "uniprot": "P05109",
+          "type": "protein"
+        },
+        "sample_context": "faecal extract",
+        "modality": "nanobody",
+        "validation_assay": "sandwich ELISA",
+        "interferents": [
+          {
+            "name": "S100A12"
+          },
+          {
+            "name": "serum albumin"
+          },
+          {
+            "name": "haemoglobin subunit beta"
+          }
+        ]
+      },
+      "candidate": {
+        "design_id": "D02",
+        "modality": "nanobody",
+        "length": 127,
+        "target_iptm": 0.73,
+        "selectivity_margin": 0.18,
+        "flags": [
+          "marginal_selectivity"
+        ]
+      }
+    },
+    "protocol": {
+      "design_id": "D02",
+      "goal": "Express nanobody D02 and measure whether it binds calprotectin and not three faecal interferents.",
+      "skill_level": "postgraduate",
+      "containment": "BSL-2",
+      "validation_assay": "sandwich ELISA",
+      "total_working_days": 13,
+      "stages": [
+        {
+          "n": 1,
+          "name": "Order synthetic gene",
+          "duration_hours": 1,
+          "wait_days": 7,
+          "equipment": [
+            "computer"
+          ],
+          "consumables": [
+            "synthetic gene for D02 in a bacterial expression vector"
+          ],
+          "checkpoint": "The vendor confirms the ordered sequence matches design D02."
+        },
+        {
+          "n": 2,
+          "name": "Transform competent cells",
+          "duration_hours": 2,
+          "wait_days": 1,
+          "equipment": [
+            "water bath",
+            "incubator",
+            "microcentrifuge",
+            "pipettes"
+          ],
+          "consumables": [
+            "competent E. coli",
+            "LB agar plates",
+            "kanamycin",
+            "SOC medium"
+          ],
+          "checkpoint": "Colonies grow on the selection plate and the no-DNA control plate is empty."
+        },
+        {
+          "n": 3,
+          "name": "Express the protein",
+          "duration_hours": 6,
+          "wait_days": 1,
+          "equipment": [
+            "shaking incubator",
+            "spectrophotometer",
+            "benchtop centrifuge"
+          ],
+          "consumables": [
+            "LB broth",
+            "kanamycin",
+            "IPTG"
+          ],
+          "checkpoint": "OD600 reaches 0.6 to 0.8 before induction."
+        },
+        {
+          "n": 4,
+          "name": "Purify the protein",
+          "duration_hours": 8,
+          "wait_days": 0,
+          "equipment": [
+            "sonicator",
+            "benchtop centrifuge",
+            "FPLC system",
+            "SDS-PAGE rig"
+          ],
+          "consumables": [
+            "lysis buffer",
+            "Ni-NTA column",
+            "size exclusion column",
+            "elution buffer"
+          ],
+          "checkpoint": "A single band appears near 14 kDa on the gel at above 90 percent purity."
+        },
+        {
+          "n": 5,
+          "name": "Assay binding to the target",
+          "duration_hours": 7,
+          "wait_days": 0,
+          "equipment": [
+            "plate reader",
+            "plate washer",
+            "pipettes",
+            "vortex mixer",
+            "fume hood"
+          ],
+          "consumables": [
+            "96-well ELISA plates",
+            "recombinant calprotectin",
+            "faecal extraction buffer",
+            "coating buffer",
+            "blocking buffer",
+            "HRP-conjugated detection antibody",
+            "TMB substrate"
+          ],
+          "checkpoint": "Signal increases with target concentration in faecal extraction buffer, not only in clean buffer."
+        },
+        {
+          "n": 6,
+          "name": "Assay binding to each interferent",
+          "duration_hours": 6,
+          "wait_days": 0,
+          "equipment": [
+            "plate reader",
+            "plate washer",
+            "pipettes",
+            "fume hood"
+          ],
+          "consumables": [
+            "96-well ELISA plates",
+            "recombinant S100A12",
+            "human serum albumin",
+            "human haemoglobin",
+            "faecal extraction buffer",
+            "blocking buffer",
+            "HRP-conjugated detection antibody",
+            "TMB substrate"
+          ],
+          "checkpoint": "All three interferents give signal below 10 percent of the target signal at equal concentration."
+        },
+        {
+          "n": 7,
+          "name": "Analyse the data",
+          "duration_hours": 3,
+          "wait_days": 0,
+          "equipment": [
+            "computer"
+          ],
+          "consumables": [],
+          "checkpoint": "A dose-response curve fits the target data and a selectivity ratio is reported for each interferent."
+        }
+      ],
+      "controls": [
+        "blank well with no binder",
+        "commercial anti-calprotectin antibody as positive control",
+        "faecal extraction buffer only",
+        "each interferent at physiological concentration"
+      ],
+      "safety_notes": [
+        "Handle faecal samples as BSL-2 material. Work in a fume hood or safety cabinet.",
+        "Treat human-derived proteins as potentially infectious.",
+        "Wear gloves, a lab coat and eye protection.",
+        "The predicted selectivity margin for D02 is marginal. Run the interferent plate before committing to a larger study.",
+        "Dispose of E. coli cultures and faecal material by autoclaving."
+      ]
+    }
+  }
+]

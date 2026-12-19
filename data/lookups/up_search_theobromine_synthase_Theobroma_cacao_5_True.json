@@ -1,0 +1,47 @@
+[
+  {
+    "accession": "A0A061FMF5",
+    "name": "7-methylxanthine methyltransferase 1",
+    "gene": "BTS1",
+    "organism": "Theobroma cacao",
+    "length": 363,
+    "mass_da": 40900,
+    "reviewed": true
+  },
+  {
+    "accession": "A0A061FTC2",
+    "name": "Probable 7-methylxanthine methyltransferase 3",
+    "gene": null,
+    "organism": "Theobroma cacao",
+    "length": 365,
+    "mass_da": 40665,
+    "reviewed": true
+  },
+  {
+    "accession": "A0A061FKM4",
+    "name": "Probable 7-methylxanthine methyltransferase 5",
+    "gene": null,
+    "organism": "Theobroma cacao",
+    "length": 364,
+    "mass_da": 40757,
+    "reviewed": true
+  },
+  {
+    "accession": "A0A061FLA2",
+    "name": "Probable 7-methylxanthine methyltransferase 4",
+    "gene": null,
+    "organism": "Theobroma cacao",
+    "length": 365,
+    "mass_da": 40842,
+    "reviewed": true
+  },
+  {
+    "accession": "A0A061FKL9",
+    "name": "Probable 7-methylxanthine methyltransferase 2",
+    "gene": null,
+    "organism": "Theobroma cacao",
+    "length": 367,
+    "mass_da": 40910,
+    "reviewed": true
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "accession": "A4GE70",
+    "name": "3,7-dimethylxanthine N-methyltransferase",
+    "gene": "DXMT",
+    "organism": "Coffea canephora",
+    "length": 384,
+    "mass_da": 43389,
+    "reviewed": true
+  },
+  {
+    "accession": "A4GE69",
+    "name": "7-methylxanthosine synthase 1",
+    "gene": "XMT1",
+    "organism": "Coffea canephora",
+    "length": 372,
+    "mass_da": 41816,
+    "reviewed": true
+  },
+  {
+    "accession": "Q8H0D3",
+    "name": "3,7-dimethylxanthine N-methyltransferase 2",
+    "gene": "DXMT2",
+    "organism": "Coffea arabica",
+    "length": 384,
+    "mass_da": 43276,
+    "reviewed": true
+  },
+  {
+    "accession": "Q8H0D2",
+    "name": "3,7-dimethylxanthine N-methyltransferase 1",
+    "gene": "DXMT1",
+    "organism": "Coffea arabica",
+    "length": 384,
+    "mass_da": 43248,
+    "reviewed": true
+  },
+  {
+    "accession": "Q9AVJ9",
+    "name": "Monomethylxanthine methyltransferase 1",
+    "gene": "MXMT1",
+    "organism": "Coffea arabica",
+    "length": 378,
+    "mass_da": 42747,
+    "reviewed": true
+  },
+  {
+    "accession": "Q84PP7",
+    "name": "Monomethylxanthine methyltransferase 2",
+    "gene": "MXMT2",
+    "organism": "Coffea arabica",
+    "length": 384,
+    "mass_da": 43472,
+    "reviewed": true
+  },
+  {
+    "accession": "Q8LL87",
+    "name": "Caffeic acid 3-O-methyltransferase",
+    "gene": "COMT",
+    "organism": "Coffea canephora",
+    "length": 350,
+    "mass_da": 38258,
+    "reviewed": true
+  },
+  {
+    "accession": "Q4U5S1",
+    "name": "7-methylxanthine methyltransferase 1",
+    "gene": "MXMT1",
+    "organism": "Coffea canephora",
+    "length": 378,
+    "mass_da": 42692,
+    "reviewed": true
+  },
+  {
+    "accession": "Q9AVK0",
+    "name": "7-methylxanthosine synthase 1",
+    "gene": "XMT1",
+    "organism": "Coffea arabica",
+    "length": 372,
+    "mass_da": 41842,
+    "reviewed": true
+  },
+  {
+    "accession": "A0A096VHX1",
+    "name": "Probable caffeine synthase MTL2",
+    "gene": "MTL2",
+    "organism": "Coffea canephora",
+    "length": 385,
+    "mass_da": 43416,
+    "reviewed": true
+  }
+]

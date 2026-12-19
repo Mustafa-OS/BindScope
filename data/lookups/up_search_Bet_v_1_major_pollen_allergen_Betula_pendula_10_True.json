@@ -1,0 +1,92 @@
+[
+  {
+    "accession": "P43185",
+    "name": "Major pollen allergen Bet v 1-L",
+    "gene": "BETV1L",
+    "organism": "Betula pendula",
+    "length": 160,
+    "mass_da": 17539,
+    "reviewed": true
+  },
+  {
+    "accession": "P15494",
+    "name": "Major pollen allergen Bet v 1-A",
+    "gene": "BETVIA",
+    "organism": "Betula pendula",
+    "length": 160,
+    "mass_da": 17571,
+    "reviewed": true
+  },
+  {
+    "accession": "P43176",
+    "name": "Major pollen allergen Bet v 1-C",
+    "gene": "BETV1C",
+    "organism": "Betula pendula",
+    "length": 160,
+    "mass_da": 17514,
+    "reviewed": true
+  },
+  {
+    "accession": "P43180",
+    "name": "Major pollen allergen Bet v 1-G",
+    "gene": "BETV1G",
+    "organism": "Betula pendula",
+    "length": 160,
+    "mass_da": 17551,
+    "reviewed": true
+  },
+  {
+    "accession": "P43184",
+    "name": "Major pollen allergen Bet v 1-K",
+    "gene": "BETV1K",
+    "organism": "Betula pendula",
+    "length": 160,
+    "mass_da": 17523,
+    "reviewed": true
+  },
+  {
+    "accession": "P45431",
+    "name": "Major pollen allergen Bet v 1-B",
+    "gene": "BETV1B",
+    "organism": "Betula pendula",
+    "length": 160,
+    "mass_da": 17537,
+    "reviewed": true
+  },
+  {
+    "accession": "P43178",
+    "name": "Major pollen allergen Bet v 1-E",
+    "gene": "BETV1E",
+    "organism": "Betula pendula",
+    "length": 160,
+    "mass_da": 17448,
+    "reviewed": true
+  },
+  {
+    "accession": "P43183",
+    "name": "Major pollen allergen Bet v 1-J",
+    "gene": "BETV1J",
+    "organism": "Betula pendula",
+    "length": 160,
+    "mass_da": 17540,
+    "reviewed": true
+  },
+  {
+    "accession": "P43177",
+    "name": "Major pollen allergen Bet v 1-D/H",
+    "gene": "BETV1D",
+    "organism": "Betula pendula",
+    "length": 160,
+    "mass_da": 17549,
+    "reviewed": true
+  },
+  {
+    "accession": "P43179",
+    "name": "Major pollen allergen Bet v 1-F/I",
+    "gene": "BETV1F",
+    "organism": "Betula pendula",
+    "length": 160,
+    "mass_da": 17552,
+    "reviewed": true
+  }
+]

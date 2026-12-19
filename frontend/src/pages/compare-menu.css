@@ -1,0 +1,16 @@
+.candidate-compare-trigger { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 36px; padding: 4px 3px; color: var(--ink-2); font-size: 12px; font-weight: 500; white-space: nowrap; }
+.candidate-compare-trigger:hover, .candidate-compare-trigger[aria-expanded='true'] { color: var(--accent-deep); }
+.candidate-compare-trigger svg { transition: transform .2s ease; }
+.candidate-compare-trigger[aria-expanded='true'] svg { transform: rotate(180deg); }
+.candidate-compare-trigger:disabled { color: var(--muted); opacity: .55; cursor: default; }
+.candidate-compare-popover { position: fixed; z-index: 100; display: flex; flex-direction: column; padding: 6px; border: 1px solid var(--line-soft); border-radius: 12px; background: #fff; box-shadow: 0 12px 36px #25233318, 0 2px 8px #2523330a; animation: candidate-menu-enter .18s cubic-bezier(.22, 1, .36, 1); }
+.candidate-compare-heading { flex-shrink: 0; margin: 0; padding: 8px 10px 9px; color: var(--muted); font-size: 11px; font-weight: 500; }
+.candidate-compare-options { min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: #cbccd0 transparent; }
+.candidate-compare-options [role='menuitem'] { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; min-height: 46px; padding: 9px 10px; border-radius: 6px; text-align: left; }
+.candidate-compare-options [role='menuitem']:hover, .candidate-compare-options [role='menuitem']:focus { background: var(--surface-2); outline: none; }
+.candidate-compare-options [role='menuitem']:focus-visible { box-shadow: inset 0 0 0 1px var(--focus); }
+.candidate-compare-options strong { min-width: 0; overflow-wrap: anywhere; font-size: 13px; font-weight: 600; }
+.candidate-compare-options [role='menuitem'] > span { display: inline-flex; align-items: baseline; gap: 5px; flex-shrink: 0; color: var(--ink-2); font-size: 12px; font-variant-numeric: tabular-nums; }
+.candidate-compare-options small { color: var(--muted); font-size: 10px; }
+@keyframes candidate-menu-enter { from { opacity: 0; transform: translateY(-5px); } to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .candidate-compare-popover { animation: none; } .candidate-compare-trigger svg { transition: none; } }

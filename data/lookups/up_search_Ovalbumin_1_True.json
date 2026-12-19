@@ -1,0 +1,11 @@
+[
+  {
+    "accession": "P19104",
+    "name": "Ovalbumin",
+    "gene": "SERPINB14",
+    "organism": "Coturnix japonica",
+    "length": 383,
+    "mass_da": 42239,
+    "reviewed": true
+  }
+]

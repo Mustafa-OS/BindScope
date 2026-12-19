@@ -1,0 +1,29 @@
+[
+  {
+    "accession": "H9N289",
+    "name": "Methylxanthine N1-demethylase NdmA",
+    "gene": "ndmA",
+    "organism": "Pseudomonas putida",
+    "length": 351,
+    "mass_da": 40203,
+    "reviewed": true
+  },
+  {
+    "accession": "H9N290",
+    "name": "Methylxanthine N3-demethylase NdmB",
+    "gene": "ndmB",
+    "organism": "Pseudomonas putida",
+    "length": 355,
+    "mass_da": 40888,
+    "reviewed": true
+  },
+  {
+    "accession": "H9N291",
+    "name": "Oxidoreductase NdmD",
+    "gene": "ndmD",
+    "organism": "Pseudomonas putida",
+    "length": 588,
+    "mass_da": 65089,
+    "reviewed": true
+  }
+]

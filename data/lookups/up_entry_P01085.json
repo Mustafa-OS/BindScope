@@ -1,0 +1,19 @@
+{
+  "accession": "P01085",
+  "name": "Alpha-amylase inhibitor 0.19",
+  "all_names": [
+    "0.19 AI",
+    "0.19 alpha-AI",
+    "Alpha-amylase inhibitor 0.19"
+  ],
+  "gene": null,
+  "genes": [],
+  "organism": "Triticum aestivum",
+  "length": 124,
+  "mass_da": 13337,
+  "sequence": "SGPWMCYPGQAFQVPALPACRPLLRLQCNGSQVPEAVLRDCCQQLAHISEWCRCGALYSMLDSMYKEHGAQEGQAGTGAFPRCRREVVKLTAASITAVCRLPIVVDASGDGAYVCKDVAAYPDA",
+  "pdb_ids": [
+    "1HSS"
+  ],
+  "source": "UniProt P01085"
+}

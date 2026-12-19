@@ -1,0 +1,47 @@
+[
+  {
+    "accession": "P01083",
+    "name": "Alpha-amylase inhibitor 0.28",
+    "gene": "IMA1",
+    "organism": "Triticum aestivum",
+    "length": 153,
+    "mass_da": 16800,
+    "reviewed": true
+  },
+  {
+    "accession": "P01085",
+    "name": "Alpha-amylase inhibitor 0.19",
+    "gene": null,
+    "organism": "Triticum aestivum",
+    "length": 124,
+    "mass_da": 13337,
+    "reviewed": true
+  },
+  {
+    "accession": "P16850",
+    "name": "Alpha-amylase/trypsin inhibitor CM1",
+    "gene": null,
+    "organism": "Triticum aestivum",
+    "length": 145,
+    "mass_da": 15517,
+    "reviewed": true
+  },
+  {
+    "accession": "P16159",
+    "name": "Alpha-amylase/trypsin inhibitor CM16",
+    "gene": null,
+    "organism": "Triticum aestivum",
+    "length": 143,
+    "mass_da": 15782,
+    "reviewed": true
+  },
+  {
+    "accession": "P17314",
+    "name": "Alpha-amylase/trypsin inhibitor CM3",
+    "gene": null,
+    "organism": "Triticum aestivum",
+    "length": 168,
+    "mass_da": 18221,
+    "reviewed": true
+  }
+]

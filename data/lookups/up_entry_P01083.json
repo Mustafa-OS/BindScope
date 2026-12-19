@@ -1,0 +1,19 @@
+{
+  "accession": "P01083",
+  "name": "Alpha-amylase inhibitor 0.28",
+  "all_names": [
+    "Alpha-amylase inhibitor 0.28",
+    "CIII",
+    "WMAI-1"
+  ],
+  "gene": "IMA1",
+  "genes": [
+    "IMA1"
+  ],
+  "organism": "Triticum aestivum",
+  "length": 153,
+  "mass_da": 16800,
+  "sequence": "MWMKTVFWGLLVFMLVATTMAVEYGARSHNSGPWSWCNPATGYKVSALTGCRAMVKLQCVGSQVPEAVLRDCCQQLADINNEWCRCGDLSSMLRSVYQELGVREGKEVLPGCRKEVMKLTAASVPEVCKVPIPNPSGDRAGVCYGDWAAYPDV",
+  "pdb_ids": [],
+  "source": "UniProt P01083"
+}

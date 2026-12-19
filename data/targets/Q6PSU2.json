@@ -1,0 +1,16 @@
+{
+  "accession": "Q6PSU2",
+  "name": "Conglutin-7",
+  "all_names": [
+    "2S protein 1",
+    "Conglutin-7",
+    "Seed storage protein SSP1",
+    "Seed storage protein SSP2"
+  ],
+  "gene": null,
+  "genes": [],
+  "length": 172,
+  "mass_da": 20114,
+  "sequence": "MAKLTILVALALFLLAAHASARQQWELQGDRRCQSQLERANLRPCEQHLMQKIQRDEDSYGRDPYSPSQDPYSPSQDPDRRDPYSPSPYDRRGAGSSQHQERCCNELNEFENNQRCMCEALQQIMENQSDRLQGRQQEQQFKRELRNLPQQCGLRAPQRCDLEVESGGRDRY",
+  "organism": "Arachis hypogaea"
+}

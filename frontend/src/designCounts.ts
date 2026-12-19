@@ -1,0 +1,2 @@
+export const DEFAULT_DESIGN_COUNT = 50
+export const DEFAULT_ANALYSIS_COUNT = 10

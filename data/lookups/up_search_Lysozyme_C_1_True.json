@@ -1,0 +1,11 @@
+[
+  {
+    "accession": "P61626",
+    "name": "Lysozyme C",
+    "gene": "LYZ",
+    "organism": "Homo sapiens",
+    "length": 148,
+    "mass_da": 16537,
+    "reviewed": true
+  }
+]

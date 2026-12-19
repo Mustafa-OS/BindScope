@@ -1,0 +1,20 @@
+{
+  "accession": "P04700",
+  "name": "22 kDa alpha-zein 16",
+  "all_names": [
+    "22 kDa alpha-zein 16",
+    "22 kDa alpha-zein protein 21",
+    "22 kDa zein PZ22.1/22A1",
+    "22kD alpha-zein 1",
+    "Protein FLOURY 2",
+    "Zein-alpha PZ22.1/22A1"
+  ],
+  "gene": "AZS22-16",
+  "genes": [
+    "AZS22-16"
+  ],
+  "length": 263,
+  "mass_da": 28452,
+  "sequence": "MATKILALLALLALLVSATNAFIIPQCSLAPSASIPQFLPPVTSMGFEHPAVQAYRLQLALAASALQQPIAQLQQQSLAHLTLQTIATQQQQQQFLPSLSHLAVVNPVTYLQQQLLASNPLALANVAAYQQQQQLQQFMPVLSQLAMVNPAVYLQLLSSSPLAVGNAPTYLQQQLLQQIVPALTQLAVANPAAYLQQLLPFNQLAVSNSAAYLQQRQQLLNPLAVANPLVATFLQQQQQLLPYNQFSLMNPALQQPIVGGAIF",
+  "organism": "Zea mays"
+}

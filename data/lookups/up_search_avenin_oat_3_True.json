@@ -1,0 +1,29 @@
+[
+  {
+    "accession": "P80356",
+    "name": "Avenin-3",
+    "gene": null,
+    "organism": "Avena sativa",
+    "length": 220,
+    "mass_da": 25275,
+    "reviewed": true
+  },
+  {
+    "accession": "P27919",
+    "name": "Avenin",
+    "gene": null,
+    "organism": "Avena sativa",
+    "length": 214,
+    "mass_da": 24230,
+    "reviewed": true
+  },
+  {
+    "accession": "Q09114",
+    "name": "Avenin-E",
+    "gene": null,
+    "organism": "Avena sativa",
+    "length": 182,
+    "mass_da": 21036,
+    "reviewed": true
+  }
+]

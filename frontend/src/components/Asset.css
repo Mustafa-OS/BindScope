@@ -1,0 +1,29 @@
+/* Project colours move gently, with less saturation than the original artwork. */
+.design-asset-animated picture {
+  filter: saturate(.78) hue-rotate(0deg);
+  animation: asset-colour-flow 16s linear infinite;
+}
+
+/* The sculpture still turns, but its stage tint stays fixed. */
+.design-asset-toned picture {
+  animation: none;
+}
+
+/* A quiet shadow separates the clear glass edges from the diffuse backdrop. */
+.design-asset-glossy {
+  filter: drop-shadow(0 3px 2px rgb(26 49 78 / 12%));
+}
+
+.asset-colour-filter {
+  position: absolute;
+  pointer-events: none;
+}
+
+@keyframes asset-colour-flow {
+  from { filter: saturate(.78) hue-rotate(0deg); }
+  to { filter: saturate(.78) hue-rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .design-asset-animated picture { animation: none; }
+}

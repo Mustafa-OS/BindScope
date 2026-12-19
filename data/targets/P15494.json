@@ -1,0 +1,16 @@
+{
+  "accession": "P15494",
+  "name": "Major pollen allergen Bet v 1-A",
+  "all_names": [
+    "Allergen Bet v I-A",
+    "Major pollen allergen Bet v 1-A"
+  ],
+  "gene": "BETVIA",
+  "genes": [
+    "BETVIA"
+  ],
+  "length": 160,
+  "mass_da": 17571,
+  "sequence": "MGVFNYETETTSVIPAARLFKAFILDGDNLFPKVAPQAISSVENIEGNGGPGTIKKISFPEGFPFKYVKDRVDEVDHTNFKYNYSVIEGGPIGDTLEKISNEIKIVATPDGGSILKISNKYHTKGDHEVKAEQVKASKEMGETLLRAVESYLLAHSDAYN",
+  "organism": "Betula pendula"
+}

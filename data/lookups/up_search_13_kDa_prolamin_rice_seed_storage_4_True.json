@@ -1,0 +1,29 @@
+[
+  {
+    "accession": "Q0DJ45",
+    "name": "Prolamin PPROL 14E",
+    "gene": "PROLM7",
+    "organism": "Oryza sativa subsp. japonica",
+    "length": 150,
+    "mass_da": 16869,
+    "reviewed": true
+  },
+  {
+    "accession": "P17048",
+    "name": "13 kDa prolamin C",
+    "gene": "PROLM25",
+    "organism": "Oryza sativa subsp. japonica",
+    "length": 156,
+    "mass_da": 17805,
+    "reviewed": true
+  },
+  {
+    "accession": "P20698",
+    "name": "Prolamin PPROL 17D",
+    "gene": null,
+    "organism": "Oryza sativa subsp. japonica",
+    "length": 156,
+    "mass_da": 17562,
+    "reviewed": true
+  }
+]

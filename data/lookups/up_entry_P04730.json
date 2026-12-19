@@ -1,0 +1,16 @@
+{
+  "accession": "P04730",
+  "name": "Gamma-gliadin",
+  "all_names": [
+    "Gamma-gliadin",
+    "Gliadin B-III"
+  ],
+  "gene": null,
+  "genes": [],
+  "organism": "Triticum aestivum",
+  "length": 244,
+  "mass_da": 27337,
+  "sequence": "PQQPFPLQPQQSFLWQSQQPFLQQPQQPSPQPQQVVQIISPATPTTIPSAGKPTSAPFPQQQQQHQQLAQQQIPVVQPSILQQLNPCKVFLQQQCSPVAMPQRLARSQMLQQSSCHVMQQQCCQQLPQIPQQSRYQAIRAIIYSIILQEQQQVQGSIQSQQQQPQQLGQCVSQPQQQSQQQLGQQPQQQQLAQGTFLQPHQIAQLEVMTSIALRILPTMCSVNVPLYRTTTSVPFGVGTGVGAY",
+  "pdb_ids": [],
+  "source": "UniProt P04730"
+}

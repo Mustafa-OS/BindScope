@@ -1,0 +1,29 @@
+[
+  {
+    "accession": "P06471",
+    "name": "B3-hordein",
+    "gene": null,
+    "organism": "Hordeum vulgare",
+    "length": 264,
+    "mass_da": 30195,
+    "reviewed": true
+  },
+  {
+    "accession": "P06470",
+    "name": "B1-hordein",
+    "gene": null,
+    "organism": "Hordeum vulgare",
+    "length": 293,
+    "mass_da": 33422,
+    "reviewed": true
+  },
+  {
+    "accession": "P02864",
+    "name": "C-hordein",
+    "gene": null,
+    "organism": "Hordeum vulgare subsp. spontaneum",
+    "length": 28,
+    "mass_da": 3333,
+    "reviewed": true
+  }
+]

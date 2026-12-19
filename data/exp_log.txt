@@ -1,0 +1,44 @@
+[     0s] crp-budget10: In Queue
+[     1s] crp-pentamer: In Queue
+[    31s] crp-budget10: Running
+[    31s] crp-pentamer: Running
+[  2985s] crp-budget10: Complete
+  crp-budget10 complete. Created 2026-11-14 16:54:25 Started 2026-11-14 16:54:45
+    downloaded /Users/mustafa/Documents/Projects/biosensor/data/runs/crp-budget10.zip
+    90 files
+      crp-budget10-pdbs.zip
+      final_ranked_designs/all_designs_metrics.csv
+      final_ranked_designs/all_designs_metrics.parquet
+      final_ranked_designs/all_designs_metrics_complete.csv
+      final_ranked_designs/all_designs_metrics_complete.parquet
+      final_ranked_designs/final_10_designs/before_refolding/rank01_design_spec_11.cif
+      final_ranked_designs/final_10_designs/before_refolding/rank01_design_spec_11.pdb
+      final_ranked_designs/final_10_designs/before_refolding/rank02_design_spec_12.cif
+      final_ranked_designs/final_10_designs/before_refolding/rank02_design_spec_12.pdb
+      final_ranked_designs/final_10_designs/before_refolding/rank03_design_spec_10.cif
+      final_ranked_designs/final_10_designs/before_refolding/rank03_design_spec_10.pdb
+      final_ranked_designs/final_10_designs/before_refolding/rank04_design_spec_00.cif
+      final_ranked_designs/final_10_designs/before_refolding/rank04_design_spec_00.pdb
+      final_ranked_designs/final_10_designs/before_refolding/rank05_design_spec_09.cif
+      final_ranked_designs/final_10_designs/before_refolding/rank05_design_spec_09.pdb
+[  3020s] crp-pentamer: Complete
+  crp-pentamer complete. Created 2026-11-14 16:54:34 Started 2026-11-14 16:54:52
+    downloaded /Users/mustafa/Documents/Projects/biosensor/data/runs/crp-pentamer.zip
+    58 files
+      crp-pentamer-pdbs.zip
+      final_ranked_designs/all_designs_metrics.csv
+      final_ranked_designs/all_designs_metrics.parquet
+      final_ranked_designs/all_designs_metrics_complete.csv
+      final_ranked_designs/all_designs_metrics_complete.parquet
+      final_ranked_designs/final_2_designs/before_refolding/rank01_design_spec_05.cif
+      final_ranked_designs/final_2_designs/before_refolding/rank01_design_spec_05.pdb
+      final_ranked_designs/final_2_designs/before_refolding/rank02_design_spec_04.cif
+      final_ranked_designs/final_2_designs/before_refolding/rank02_design_spec_04.pdb
+      final_ranked_designs/final_2_designs/rank01_design_spec_05.cif
+      final_ranked_designs/final_2_designs/rank01_design_spec_05.pdb
+      final_ranked_designs/final_2_designs/rank02_design_spec_04.cif
+      final_ranked_designs/final_2_designs/rank02_design_spec_04.pdb
+      final_ranked_designs/final_designs_metrics_2.csv
+      final_ranked_designs/final_designs_metrics_2.parquet
+
+All done after 3023s of watching.

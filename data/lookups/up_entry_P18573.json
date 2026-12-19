@@ -1,0 +1,27 @@
+{
+  "accession": "P18573",
+  "name": "Alpha/beta-gliadin MM1",
+  "all_names": [
+    "Alpha/beta-gliadin MM1",
+    "Prolamin"
+  ],
+  "gene": null,
+  "genes": [],
+  "organism": "Triticum aestivum",
+  "length": 307,
+  "mass_da": 35397,
+  "sequence": "MKTFLILALLAIVATTARIAVRVPVPQLQPQNPSQQQPQEQVPLVQQQQFPGQQQPFPPQQPYPQPQPFPSQQPYLQLQPFPQPQLPYPQPQLPYPQPQLPYPQPQPFRPQQPYPQSQPQYSQPQQPISQQQQQQQQQQQQKQQQQQQQQILQQILQQQLIPCRDVVLQQHSIAYGSSQVLQQSTYQLVQQLCCQQLWQIPEQSRCQAIHNVVHAIILHQQQQQQQQQQQQPLSQVSFQQPQQQYPSGQGSFQPSQQNPQAQGSVQPQQLPQFEEIRNLALETLPAMCNVYIPPYCTIAPVGIFGTN",
+  "pdb_ids": [
+    "2NNA",
+    "4GG6",
+    "4OZF",
+    "4OZG",
+    "4OZH",
+    "4OZI",
+    "4Z7U",
+    "4Z7V",
+    "4Z7W",
+    "5KS9"
+  ],
+  "source": "UniProt P18573"
+}

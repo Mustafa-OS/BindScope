@@ -1,0 +1,16 @@
+{
+  "accession": "Q95181",
+  "name": "Interleukin-6",
+  "all_names": [
+    "IL-6",
+    "Interleukin-6"
+  ],
+  "gene": "IL6",
+  "genes": [
+    "IL6"
+  ],
+  "length": 208,
+  "mass_da": 23325,
+  "sequence": "MNSLSTSTVTPVAFSLGLLLVMATAFPTPLPLGEDETTSNGPLLTTADKTKQHIKYILGKISALKNEMCNNFSKCENSKEVLAENNLNLPKMAEKDGCFQSGFNQETCLMKITTGLSEFQIYLEYLQNEFKGEKENIKTMQISTKVLVQILMQKMKNPEVTTPDPTAKSSLLAKLHSQNEWLKNTTTHLILRSLEDFLQFSLRAVRIM",
+  "organism": "Equus caballus"
+}

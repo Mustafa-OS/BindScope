@@ -1,0 +1,16 @@
+{
+  "accession": "P02754",
+  "name": "Beta-lactoglobulin",
+  "all_names": [
+    "Beta-LG",
+    "Beta-lactoglobulin"
+  ],
+  "gene": "LGB",
+  "genes": [
+    "LGB"
+  ],
+  "length": 178,
+  "mass_da": 19883,
+  "sequence": "MKCLLLALALTCGAQALIVTQTMKGLDIQKVAGTWYSLAMAASDISLLDAQSAPLRVYVEELKPTPEGDLEILLQKWENGECAQKKIIAEKTKIPAVFKIDALNENKVLVLDTDYKKYLLFCMENSAEPEQSLACQCLVRTPEVDDEALEKFDKALKALPMHIRLSFNPTQLEEQCHI",
+  "organism": "Bos taurus"
+}

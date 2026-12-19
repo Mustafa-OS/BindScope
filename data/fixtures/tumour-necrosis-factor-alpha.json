@@ -1,0 +1,101 @@
+{
+  "slug": "tumour-necrosis-factor-alpha",
+  "uniprot": "P01375",
+  "aliases": [
+    "TNF-alpha",
+    "TNF alpha",
+    "tumor necrosis factor alpha",
+    "TNFa",
+    "TNF"
+  ],
+  "source": "tamarind",
+  "provenance": {
+    "design_job": "ctrl-tnfa-n100",
+    "design_tool": "BoltzGen, de-novo-nanobody, numDesigns 100, budget 10",
+    "scoring_tool": "Boltz-2 two-chain complex, useMSA False",
+    "measured": "2026-11-14",
+    "note": "Real Tamarind output. Not simulated."
+  },
+  "interferents": [
+    "serum albumin",
+    "interleukin-6",
+    "interleukin-1 beta"
+  ],
+  "designs": [
+    {
+      "design_id": "D002",
+      "sequence": "EVQLVESGGGLVQPGGSLRLSCAASGFDLSGYDMGWFRQAPGKGRELVAAISGSTLTKSTYYPDSVEGRFTISRDNAKRMVYLQMNSLRAEDTAVYYCAAGSGAGGDPSDYEYWGQGTQVTVSS",
+      "design_iptm": 0.61672,
+      "pass_filters": true,
+      "liability_score": "130",
+      "target_scores": {
+        "iptm": 0.1452990472316742,
+        "confidence": 0.6950315833091736
+      },
+      "interferent_scores": [
+        {
+          "name": "serum albumin",
+          "iptm": 0.2046307772397995
+        },
+        {
+          "name": "interleukin-6",
+          "iptm": 0.15087023377418518
+        },
+        {
+          "name": "interleukin-1 beta",
+          "iptm": 0.2194688618183136
+        }
+      ]
+    },
+    {
+      "design_id": "D001",
+      "sequence": "EVQLVESGGGLVQPGGSLRLSCAASGGGASSYDMGWFRQAPGKGRELVAAISGGTINSSTYYPDSVEGRFTISRDNAKRMVYLQMNSLRAEDTAVYYCAASTALGGDESSADYWGQGTQVTVSS",
+      "design_iptm": 0.51958,
+      "pass_filters": true,
+      "liability_score": "145",
+      "target_scores": {
+        "iptm": 0.3003462255001068,
+        "confidence": 0.5952423810958862
+      },
+      "interferent_scores": [
+        {
+          "name": "serum albumin",
+          "iptm": 0.4491916596889496
+        },
+        {
+          "name": "interleukin-6",
+          "iptm": 0.17925836145877838
+        },
+        {
+          "name": "interleukin-1 beta",
+          "iptm": 0.13005027174949646
+        }
+      ]
+    },
+    {
+      "design_id": "D003",
+      "sequence": "EVQLVESGGGLVQPGGSLRLSCAASGGGFSGYDMGWFRQAPGKGRELVAAISGGTINSSTYYPDSVEGRFTISRDNAKRMVYLQMNSLRAEDTAVYYCAASLTLGGDESSAEYWGQGTQVTVSS",
+      "design_iptm": 0.48904,
+      "pass_filters": true,
+      "liability_score": "145",
+      "target_scores": {
+        "iptm": 0.19906441867351532,
+        "confidence": 0.6784266829490662
+      },
+      "interferent_scores": [
+        {
+          "name": "serum albumin",
+          "iptm": 0.2501583397388458
+        },
+        {
+          "name": "interleukin-6",
+          "iptm": 0.29228323698043823
+        },
+        {
+          "name": "interleukin-1 beta",
+          "iptm": 0.19607900083065033
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "accession": "P02144",
+  "name": "Myoglobin",
+  "all_names": [
+    "Myoglobin",
+    "Nitrite reductase MB",
+    "Pseudoperoxidase MB"
+  ],
+  "gene": "MB",
+  "genes": [
+    "MB"
+  ],
+  "length": 154,
+  "mass_da": 17184,
+  "sequence": "MGLSDGEWQLVLNVWGKVEADIPGHGQEVLIRLFKGHPETLEKFDKFKHLKSEDEMKASEDLKKHGATVLTALGGILKKKGHHEAEIKPLAQSHATKHKIPVKYLEFISECIIQVLQSKHPGDFGADAQGAMNKALELFRKDMASNYKELGFQG",
+  "organism": "Homo sapiens"
+}

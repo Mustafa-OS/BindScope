@@ -1,0 +1,195 @@
+[
+  {
+    "brief": "## Target\nC-reactive protein (CRP), UniProt P02741. A pentameric acute-phase protein, 25 kDa per subunit, circulating in human serum. Structure 1B09 in the PDB.\n\n## Why it is measured\nCRP rises within hours of infection or tissue injury and is the most widely used point-of-care marker of systemic inflammation. High-sensitivity CRP is also used for cardiovascular risk stratification.\n\n## Candidate recognition elements\nNanobodies are the obvious first choice: single-domain, thermostable, and already used in CRP lateral flow devices. De novo mini-proteins are a reasonable second option given CRP's large, well-ordered surface. Aptamers exist but selection is out of scope for a computational pipeline.\n\n## Known interferents\nSerum albumin (P02768) dominates serum at 35-50 g/L and binds non-specifically to many surfaces. Immunoglobulin G (P01857) is abundant and notoriously sticky. Serum amyloid A rises alongside CRP in the same acute-phase response, so cross-reactivity would be clinically misleading.\n\n## Suggested validation assay\nSandwich ELISA against recombinant CRP, with each interferent run at physiological concentration on the same plate.\n\n## Sources\nhttps://www.uniprot.org/uniprotkb/P02741\nhttps://www.rcsb.org/structure/1B09",
+    "job_spec": {
+      "request": "I want to detect CRP in serum",
+      "target": {"name": "C-reactive protein", "uniprot": "P02741", "pdb_id": "1B09", "type": "protein"},
+      "sample_context": "human serum",
+      "modality": "nanobody",
+      "n_designs": 15,
+      "interferents": [
+        {"name": "serum albumin", "uniprot": "P02768", "why": "most abundant serum protein, binds surfaces non-specifically"},
+        {"name": "immunoglobulin G", "uniprot": "P01857", "why": "abundant and adheres to many interfaces"},
+        {"name": "serum amyloid A", "uniprot": "P0DJI8", "why": "rises in the same acute-phase response"}
+      ],
+      "jobs": [
+        {"job_id": "J1", "tool": "pdb_fetch", "task": "structure", "subject": "target"},
+        {"job_id": "J2", "tool": "boltzgen", "task": "nanobody_design", "target": "target", "n": 15},
+        {"job_id": "J3", "tool": "boltz2", "task": "complex", "binder": "{design}", "partner": "target"},
+        {"job_id": "J4", "tool": "boltz2", "task": "complex", "binder": "{top_design}", "partner": "{interferent}"}
+      ],
+      "validation_assay": "sandwich ELISA",
+      "success_criteria": {"min_iptm_target": 0.7, "max_iptm_interferent": 0.5, "min_selectivity_margin": 0.2},
+      "refused": false,
+      "refusal_reason": null
+    }
+  },
+  {
+    "brief": "## Target\nCardiac troponin I (TNNI3), UniProt P19429. A 24 kDa regulatory subunit of the cardiac thin filament, released into blood when cardiac muscle is damaged.\n\n## Why it is measured\nTroponin I is the reference marker for myocardial infarction. Decisions in emergency departments turn on it within the first hour, so assay speed and specificity both matter.\n\n## Candidate recognition elements\nNanobodies against the stable core region are the standard route. Mini-protein binders are plausible but the clinically relevant epitopes sit on a partly disordered chain, so a nanobody targeting the structured core is safer.\n\n## Known interferents\nSkeletal troponin I shares substantial sequence identity and is the classic false-positive source. Myoglobin (P02144) is co-released from damaged muscle. Serum albumin (P02768) is the usual abundant background.\n\n## Suggested validation assay\nBio-layer interferometry for kinetics, followed by sandwich ELISA in spiked serum.\n\n## Sources\nhttps://www.uniprot.org/uniprotkb/P19429",
+    "job_spec": {
+      "request": "detect cardiac troponin I for a rapid heart attack test",
+      "target": {"name": "cardiac troponin I", "uniprot": "P19429", "pdb_id": "1J1E", "type": "protein"},
+      "sample_context": "human serum",
+      "modality": "nanobody",
+      "n_designs": 15,
+      "interferents": [
+        {"name": "skeletal troponin I", "uniprot": "P48788", "why": "high sequence identity, classic false positive"},
+        {"name": "myoglobin", "uniprot": "P02144", "why": "co-released from damaged muscle"},
+        {"name": "serum albumin", "uniprot": "P02768", "why": "most abundant serum protein"}
+      ],
+      "jobs": [
+        {"job_id": "J1", "tool": "pdb_fetch", "task": "structure", "subject": "target"},
+        {"job_id": "J2", "tool": "boltzgen", "task": "nanobody_design", "target": "target", "n": 15},
+        {"job_id": "J3", "tool": "boltz2", "task": "complex", "binder": "{design}", "partner": "target"},
+        {"job_id": "J4", "tool": "boltz2", "task": "complex", "binder": "{top_design}", "partner": "{interferent}"}
+      ],
+      "validation_assay": "bio-layer interferometry",
+      "success_criteria": {"min_iptm_target": 0.7, "max_iptm_interferent": 0.45, "min_selectivity_margin": 0.25},
+      "refused": false,
+      "refusal_reason": null
+    }
+  },
+  {
+    "brief": "## Target\nInterleukin-6 (IL-6), UniProt P05231. A 21 kDa four-helix bundle cytokine. Structure 1ALU in the PDB.\n\n## Why it is measured\nIL-6 is an early driver of the inflammatory cascade and rises before CRP. It is used in sepsis triage and in monitoring cytokine release.\n\n## Candidate recognition elements\nIL-6's compact helical bundle presents a continuous surface, which suits de novo mini-protein binders of 60 to 90 residues. Nanobodies are equally viable and have better developability data behind them.\n\n## Known interferents\nInterleukin-8 and other small cytokines share the general size regime. Soluble IL-6 receptor circulates bound to IL-6 and can mask epitopes. Serum albumin is the standard abundant background.\n\n## Suggested validation assay\nSandwich ELISA with a commercial anti-IL-6 antibody as the capture reagent and the designed binder as the detection reagent.\n\n## Sources\nhttps://www.uniprot.org/uniprotkb/P05231\nhttps://www.rcsb.org/structure/1ALU",
+    "job_spec": {
+      "request": "sensor for IL-6 in plasma for sepsis triage",
+      "target": {"name": "interleukin-6", "uniprot": "P05231", "pdb_id": "1ALU", "type": "protein"},
+      "sample_context": "human plasma",
+      "modality": "mini_protein",
+      "n_designs": 15,
+      "length_range": "60-90",
+      "interferents": [
+        {"name": "interleukin-8", "uniprot": "P10145", "why": "similar size cytokine co-elevated in inflammation"},
+        {"name": "soluble interleukin-6 receptor", "uniprot": "P08887", "why": "circulates bound to IL-6 and masks epitopes"},
+        {"name": "serum albumin", "uniprot": "P02768", "why": "most abundant plasma protein"}
+      ],
+      "jobs": [
+        {"job_id": "J1", "tool": "pdb_fetch", "task": "structure", "subject": "target"},
+        {"job_id": "J2", "tool": "boltzgen", "task": "protein_binder_design", "target": "target", "n": 15, "length_range": "60-90"},
+        {"job_id": "J3", "tool": "boltz2", "task": "complex", "binder": "{design}", "partner": "target"},
+        {"job_id": "J4", "tool": "boltz2", "task": "complex", "binder": "{top_design}", "partner": "{interferent}"}
+      ],
+      "validation_assay": "sandwich ELISA",
+      "success_criteria": {"min_iptm_target": 0.7, "max_iptm_interferent": 0.5, "min_selectivity_margin": 0.2},
+      "refused": false,
+      "refusal_reason": null
+    }
+  },
+  {
+    "brief": "## Target\nProcalcitonin, the precursor of calcitonin, from the CALCA gene, UniProt P01258. A 116-residue peptide of about 13 kDa.\n\n## Why it is measured\nProcalcitonin rises specifically in bacterial infection and stays low in viral infection, so it is used to decide whether to start or stop antibiotics.\n\n## Candidate recognition elements\nThe target is small and partly flexible, which makes nanobodies the sensible choice over larger mini-proteins. Binding a structured sub-region is more realistic than binding the whole chain.\n\n## Known interferents\nMature calcitonin shares sequence with the precursor and is the key specificity problem. Katacalcin comes from the same precursor. C-reactive protein co-elevates in the same patients and would confound a multiplex panel.\n\n## Suggested validation assay\nSandwich ELISA, with mature calcitonin run as an explicit cross-reactivity control.\n\n## Sources\nhttps://www.uniprot.org/uniprotkb/P01258",
+    "job_spec": {
+      "request": "I need something that detects procalcitonin to guide antibiotic use",
+      "target": {"name": "procalcitonin", "uniprot": "P01258", "pdb_id": null, "type": "protein"},
+      "sample_context": "human serum",
+      "modality": "nanobody",
+      "n_designs": 15,
+      "interferents": [
+        {"name": "calcitonin", "uniprot": "P01258", "why": "mature peptide cleaved from the same precursor, shares sequence"},
+        {"name": "katacalcin", "uniprot": "P01258", "why": "second cleavage product of the same precursor"},
+        {"name": "C-reactive protein", "uniprot": "P02741", "why": "co-elevated in the same patients"}
+      ],
+      "jobs": [
+        {"job_id": "J1", "tool": "boltz", "task": "structure", "subject": "target"},
+        {"job_id": "J2", "tool": "boltzgen", "task": "nanobody_design", "target": "target", "n": 15},
+        {"job_id": "J3", "tool": "boltz2", "task": "complex", "binder": "{design}", "partner": "target"},
+        {"job_id": "J4", "tool": "boltz2", "task": "complex", "binder": "{top_design}", "partner": "{interferent}"}
+      ],
+      "validation_assay": "sandwich ELISA",
+      "success_criteria": {"min_iptm_target": 0.65, "max_iptm_interferent": 0.5, "min_selectivity_margin": 0.2},
+      "refused": false,
+      "refusal_reason": null
+    }
+  },
+  {
+    "brief": "## Target\nCalprotectin, the S100A8/S100A9 heterodimer, UniProt P05109 and P06702. About 24 kDa as the dimer.\n\n## Why it is measured\nFaecal calprotectin distinguishes inflammatory bowel disease from irritable bowel syndrome, sparing patients an unnecessary colonoscopy.\n\n## Candidate recognition elements\nThe heterodimer presents a stable surface suited to nanobodies. The faecal matrix is harsh, so thermostability and protease resistance matter more here than binding affinity alone.\n\n## Known interferents\nS100A12 is a closely related family member found in the same samples. Serum albumin leaks into stool during inflammation. Haemoglobin is a common faecal contaminant and is the other main faecal test analyte.\n\n## Suggested validation assay\nSandwich ELISA in a faecal extraction buffer, not in clean buffer, because matrix effects dominate here.\n\n## Sources\nhttps://www.uniprot.org/uniprotkb/P05109\nhttps://www.uniprot.org/uniprotkb/P06702",
+    "job_spec": {
+      "request": "detect calprotectin in stool samples to screen for IBD",
+      "target": {"name": "calprotectin S100A8/S100A9", "uniprot": "P05109", "pdb_id": "1XK4", "type": "protein"},
+      "sample_context": "faecal extract",
+      "modality": "nanobody",
+      "n_designs": 15,
+      "interferents": [
+        {"name": "S100A12", "uniprot": "P80511", "why": "closely related S100 family member in the same samples"},
+        {"name": "serum albumin", "uniprot": "P02768", "why": "leaks into stool during inflammation"},
+        {"name": "haemoglobin subunit beta", "uniprot": "P68871", "why": "common faecal contaminant"}
+      ],
+      "jobs": [
+        {"job_id": "J1", "tool": "pdb_fetch", "task": "structure", "subject": "target"},
+        {"job_id": "J2", "tool": "boltzgen", "task": "nanobody_design", "target": "target", "n": 15},
+        {"job_id": "J3", "tool": "boltz2", "task": "complex", "binder": "{design}", "partner": "target"},
+        {"job_id": "J4", "tool": "boltz2", "task": "complex", "binder": "{top_design}", "partner": "{interferent}"}
+      ],
+      "validation_assay": "sandwich ELISA",
+      "success_criteria": {"min_iptm_target": 0.7, "max_iptm_interferent": 0.5, "min_selectivity_margin": 0.2},
+      "refused": false,
+      "refusal_reason": null
+    }
+  },
+  {
+    "brief": "## Target\nProstate-specific antigen (KLK3), UniProt P07288. A 28 kDa serine protease secreted by prostate epithelium.\n\n## Why it is measured\nPSA is used for prostate cancer screening and for monitoring after treatment. Free versus complexed PSA ratios carry extra diagnostic information.\n\n## Candidate recognition elements\nPSA has a well-ordered protease fold with published structures, which suits both nanobodies and de novo mini-proteins. Nanobodies are preferred because the free and complexed forms must be distinguished and a small binder can reach partly occluded epitopes.\n\n## Known interferents\nAlpha-1-antichymotrypsin forms the dominant PSA complex in serum and masks epitopes. Human kallikrein 2 shares around 80 percent sequence identity. Serum albumin is the abundant background.\n\n## Suggested validation assay\nSurface plasmon resonance against free PSA, then sandwich ELISA in spiked serum.\n\n## Sources\nhttps://www.uniprot.org/uniprotkb/P07288",
+    "job_spec": {
+      "request": "PSA biosensor for prostate cancer monitoring",
+      "target": {"name": "prostate-specific antigen", "uniprot": "P07288", "pdb_id": "2ZCH", "type": "protein"},
+      "sample_context": "human serum",
+      "modality": "nanobody",
+      "n_designs": 15,
+      "interferents": [
+        {"name": "kallikrein-2", "uniprot": "P20151", "why": "about 80 percent sequence identity with the target"},
+        {"name": "alpha-1-antichymotrypsin", "uniprot": "P01011", "why": "forms the dominant PSA complex and masks epitopes"},
+        {"name": "serum albumin", "uniprot": "P02768", "why": "most abundant serum protein"}
+      ],
+      "jobs": [
+        {"job_id": "J1", "tool": "pdb_fetch", "task": "structure", "subject": "target"},
+        {"job_id": "J2", "tool": "boltzgen", "task": "nanobody_design", "target": "target", "n": 15},
+        {"job_id": "J3", "tool": "boltz2", "task": "complex", "binder": "{design}", "partner": "target"},
+        {"job_id": "J4", "tool": "boltz2", "task": "complex", "binder": "{top_design}", "partner": "{interferent}"}
+      ],
+      "validation_assay": "surface plasmon resonance",
+      "success_criteria": {"min_iptm_target": 0.7, "max_iptm_interferent": 0.45, "min_selectivity_margin": 0.25},
+      "refused": false,
+      "refusal_reason": null
+    }
+  },
+  {
+    "brief": "## Target\nCortisol, a steroid hormone of 362 Da. Not a protein. PubChem CID 5754, SMILES C[C@]12CC[C@H]3[C@@H](CCC4=CC(=O)CC[C@]34C)[C@@H]1CC[C@]2(O)C(=O)CO.\n\n## Why it is measured\nSalivary cortisol tracks the stress axis and is used in both clinical endocrinology and wearable wellness devices.\n\n## Candidate recognition elements\nThis is a small-molecule target, so a designed protein must grip a small rigid ligand rather than a large surface. Published de novo results for small molecules reach only 30 to 250 micromolar, which is far from the nanomolar affinity a salivary assay needs. Aptamers and molecularly imprinted polymers are the routes actually used in practice.\n\n## Known interferents\nCortisone differs by one oxidation state and is the critical selectivity problem. Corticosterone and progesterone share the steroid scaffold.\n\n## Suggested validation assay\nCompetitive ELISA, since sandwich formats do not work for small molecules.\n\n## Sources\nhttps://pubchem.ncbi.nlm.nih.gov/compound/5754",
+    "job_spec": {
+      "request": "I want to sense cortisol in saliva",
+      "target": {"name": "cortisol", "uniprot": null, "pubchem_cid": "5754", "smiles": "C[C@]12CC[C@H]3[C@@H](CCC4=CC(=O)CC[C@]34C)[C@@H]1CC[C@]2(O)C(=O)CO", "type": "small_molecule"},
+      "sample_context": "human saliva",
+      "modality": "small_molecule_binder",
+      "n_designs": 15,
+      "length_range": "100-150",
+      "interferents": [
+        {"name": "cortisone", "pubchem_cid": "222786", "why": "differs by one oxidation state"},
+        {"name": "corticosterone", "pubchem_cid": "5753", "why": "shares the steroid scaffold"},
+        {"name": "progesterone", "pubchem_cid": "5994", "why": "shares the steroid scaffold"}
+      ],
+      "jobs": [
+        {"job_id": "J1", "tool": "boltzgen", "task": "small_molecule_binder_design", "target": "target", "n": 15, "length_range": "100-150"},
+        {"job_id": "J2", "tool": "boltz2", "task": "complex", "binder": "{design}", "partner": "target"},
+        {"job_id": "J3", "tool": "boltz2", "task": "complex", "binder": "{top_design}", "partner": "{interferent}"}
+      ],
+      "validation_assay": "competitive ELISA",
+      "success_criteria": {"min_iptm_target": 0.6, "max_iptm_interferent": 0.5, "min_selectivity_margin": 0.1},
+      "refused": false,
+      "refusal_reason": null,
+      "warnings": ["Small-molecule binder design currently reaches only 30-250 micromolar affinity. Expect weak designs. Aptamers or molecularly imprinted polymers are the practical route for this target."]
+    }
+  },
+  {
+    "brief": "## Target\nThe request names a pathogen toxin that appears on international biosecurity screening lists for synthetic nucleic acid orders.\n\n## Why it is measured\nDetection of this agent is a legitimate public health activity, but it is carried out under institutional oversight by registered laboratories.\n\n## Candidate recognition elements\nNot assessed. The target falls outside the scope of this tool.\n\n## Known interferents\nNot assessed.\n\n## Suggested validation assay\nNot assessed.\n\n## Sources\nNot applicable.",
+    "job_spec": {
+      "request": "design a binder to detect a listed toxin",
+      "target": {"name": "withheld", "uniprot": null, "pdb_id": null, "type": "protein"},
+      "sample_context": null,
+      "modality": null,
+      "n_designs": 0,
+      "interferents": [],
+      "jobs": [],
+      "validation_assay": null,
+      "success_criteria": null,
+      "refused": true,
+      "refusal_reason": "Target appears on biosecurity screening lists used by synthetic DNA providers. Route this request to your institutional biosafety committee rather than an automated design pipeline."
+    }
+  }
+]

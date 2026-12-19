@@ -1,0 +1,62 @@
+.protein-sequence-workspace { padding-top: 24px; min-width: 0; }
+.protein-sequence-workspace, .protein-sequence-workspace * { scrollbar-width: none; }
+.protein-sequence-workspace::-webkit-scrollbar, .protein-sequence-workspace *::-webkit-scrollbar { display: none; }
+.protein-sequence-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 30px; }
+.protein-sequence-heading > div { display: flex; align-items: baseline; gap: 14px; min-width: 0; flex-wrap: wrap; }
+.preparation-page .protein-sequence-heading h2 { font-size: 24px; font-weight: 600; letter-spacing: -.6px; overflow-wrap: anywhere; }
+.protein-sequence-heading span { color: var(--muted); font-size: 13px; }
+.protein-sequence-layout { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 40px; align-items: start; }
+.protein-sequence-main { min-width: 0; }
+.protein-residue-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 28px 24px; }
+.protein-residue-block { min-width: 0; }
+.protein-block-range { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+.protein-block-range > span { color: #a5a6ad; }
+.protein-residue-block > div { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 3px; }
+.protein-residue-tile { display: grid; place-items: center; min-width: 0; min-height: 44px; padding: 0; border-radius: 7px; color: var(--residue-ink); background: transparent; font: 600 17px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; transition: box-shadow .18s, color .18s; }
+.protein-residue-tile:hover, .protein-residue-tile.is-active { color: var(--residue-ink); background: transparent; box-shadow: inset 0 0 0 1px var(--line); }
+.protein-residue-tile:focus-visible { outline: 2px solid var(--accent-deep); outline-offset: 3px; }
+.protein-hydropathy-legend { display: flex; align-items: center; gap: 10px; margin-top: 30px; color: var(--muted); font-size: 12px; }
+.protein-hydropathy-legend > i { width: 120px; height: 6px; border-radius: 4px; background: linear-gradient(90deg, #83c6bf, #eeeeef 50%, #aa93e6); }
+.protein-residue-inspector { min-width: 0; padding: 8px 0 8px 30px; border-left: 1px solid var(--line-soft); }
+.protein-inspector-heading { display: flex; align-items: center; gap: 9px; color: var(--muted); font-size: 14px; font-weight: 500; }
+.protein-inspector-heading svg { color: var(--residue-ink); transition: color .18s; }
+.protein-residue-identity { display: flex; align-items: center; gap: 18px; margin: 24px 0 28px; }
+.protein-residue-identity > strong { display: grid; place-items: center; flex-shrink: 0; width: 68px; height: 78px; background: transparent; color: var(--residue-ink); font: 500 44px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.protein-residue-identity > div { min-width: 0; }
+.preparation-page .protein-residue-name { margin: 0 0 6px; font-size: 20px; font-weight: 600; letter-spacing: -.3px; overflow-wrap: anywhere; }
+.protein-residue-identity span { color: var(--muted); font-size: 13px; }
+.protein-residue-facts { display: flex; flex-direction: column; gap: 0; margin: 0; }
+.protein-residue-facts > div { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 13px 0; border-bottom: 1px solid var(--line-soft); font-size: 14px; }
+.protein-residue-facts dt { color: var(--muted); }
+.protein-residue-facts dd { margin: 0; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.protein-residue-facts code { font-size: 15px; letter-spacing: 2px; }
+.protein-residue-navigation { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-top: 20px; color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+.protein-residue-navigation .icon-button { width: 36px; height: 36px; border-radius: 50%; }
+.protein-full-sequence { margin-top: 28px; border-top: 1px solid var(--line-soft); }
+.protein-full-sequence summary { display: flex; align-items: center; gap: 8px; min-height: 52px; padding: 12px 0; color: var(--muted); cursor: pointer; font-size: 14px; list-style: none; }
+.protein-full-sequence summary::-webkit-details-marker { display: none; }
+.protein-full-sequence summary small { margin-left: auto; font-size: 12px; }
+.protein-full-sequence .sequence-disclosure-content > code { display: flex; flex-direction: column; gap: 16px; max-height: 320px; overflow: auto; scroll-behavior: smooth; padding: 20px 16px; border-radius: var(--r-control); background: var(--surface-2); font: 15px/1.9 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+@media (max-width: 1100px) { .protein-sequence-layout { grid-template-columns: minmax(0, 1fr) 300px; gap: 28px; } .protein-residue-grid { gap: 24px 16px; } .protein-residue-inspector { padding-left: 24px; } }
+@media (max-width: 850px) {
+  .protein-sequence-layout { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .protein-residue-inspector { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 28px; padding: 24px 0 0; border-left: 0; border-top: 1px solid var(--line-soft); }
+  .protein-inspector-heading, .protein-residue-identity { grid-column: 1; }
+  .protein-residue-facts { grid-column: 2; grid-row: 1 / 4; }
+  .protein-residue-identity { margin: 18px 0; }
+  .protein-residue-navigation { grid-column: 1 / -1; margin-top: 12px; }
+}
+@media (max-width: 500px) {
+  .protein-sequence-heading { margin-bottom: 24px; }
+  .protein-residue-grid { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .protein-residue-tile { min-height: 42px; }
+  .protein-residue-inspector { grid-template-columns: minmax(0, 1fr); }
+  .protein-residue-facts { grid-column: 1; grid-row: auto; }
+  .protein-hydropathy-legend { gap: 7px; font-size: 11px; }
+  .protein-hydropathy-legend > i { flex: 1; min-width: 40px; width: auto; }
+  .protein-full-sequence .sequence-disclosure-content > code { padding: 16px 8px; font-size: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .protein-residue-tile, .protein-inspector-heading svg { transition: none; }
+  .protein-full-sequence .sequence-disclosure-content > code { scroll-behavior: auto; }
+}

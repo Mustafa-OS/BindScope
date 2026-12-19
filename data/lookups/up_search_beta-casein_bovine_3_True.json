@@ -1,0 +1,29 @@
+[
+  {
+    "accession": "P02666",
+    "name": "Beta-casein",
+    "gene": "CSN2",
+    "organism": "Bos taurus",
+    "length": 224,
+    "mass_da": 25107,
+    "reviewed": true
+  },
+  {
+    "accession": "P35507",
+    "name": "Casein kinase I isoform beta",
+    "gene": "CSNK1B",
+    "organism": "Bos taurus",
+    "length": 336,
+    "mass_da": 38754,
+    "reviewed": true
+  },
+  {
+    "accession": "P67868",
+    "name": "Casein kinase II subunit beta",
+    "gene": "CSNK2B",
+    "organism": "Bos taurus",
+    "length": 215,
+    "mass_da": 24942,
+    "reviewed": true
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "accession": "Q9FZN8",
+    "name": "3,7-dimethylxanthine N-methyltransferase TCS1",
+    "gene": "TCS1",
+    "organism": "Camellia sinensis",
+    "length": 369,
+    "mass_da": 41272,
+    "reviewed": true
+  },
+  {
+    "accession": "Q01663",
+    "name": "AP-1-like transcription factor",
+    "gene": "pap1",
+    "organism": "Schizosaccharomyces pombe (strain 972 / ATCC 24843)",
+    "length": 552,
+    "mass_da": 61532,
+    "reviewed": true
+  },
+  {
+    "accession": "P21817",
+    "name": "Ryanodine receptor 1",
+    "gene": "RYR1",
+    "organism": "Homo sapiens",
+    "length": 5038,
+    "mass_da": 565176,
+    "reviewed": true
+  },
+  {
+    "accession": "P05177",
+    "name": "Cytochrome P450 1A2",
+    "gene": "CYP1A2",
+    "organism": "Homo sapiens",
+    "length": 516,
+    "mass_da": 58407,
+    "reviewed": true
+  },
+  {
+    "accession": "P38273",
+    "name": "Vacuolar fusion protein CCZ1",
+    "gene": "CCZ1",
+    "organism": "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)",
+    "length": 704,
+    "mass_da": 80732,
+    "reviewed": true
+  }
+]

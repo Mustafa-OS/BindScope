@@ -1,0 +1,16 @@
+{
+  "accession": "P04728",
+  "name": "Alpha/beta-gliadin PTO-A10",
+  "all_names": [
+    "Alpha/beta-gliadin PTO-A10",
+    "Prolamin"
+  ],
+  "gene": null,
+  "genes": [],
+  "organism": "Triticum aestivum",
+  "length": 186,
+  "mass_da": 21518,
+  "sequence": "PQPQPQYSQPQQPISQQQQQQQQQQQQQQQEQQILQQILQQQLIPCMDVVLQQHNIAHGRSQVLQQSTYQLLQELCCQHLWQIPEQSQCQAIHNVVHAIILHQQQQKQQQQPSSQFSFQQPLQQYPLGQGSFRPSQQNPQAQGSVQPQQLPQFEIRNLALQTLPAMCNVYIPPYCTIAPFGIFGTN",
+  "pdb_ids": [],
+  "source": "UniProt P04728"
+}

@@ -1,0 +1,16 @@
+{
+  "accession": "P19429",
+  "name": "Troponin I, cardiac muscle",
+  "all_names": [
+    "Cardiac troponin I",
+    "Troponin I, cardiac muscle"
+  ],
+  "gene": "TNNI3",
+  "genes": [
+    "TNNI3"
+  ],
+  "length": 210,
+  "mass_da": 24008,
+  "sequence": "MADGSSDAAREPRPAPAPIRRRSSNYRAYATEPHAKKKSKISASRKLQLKTLLLQIAKQELEREAEERRGEKGRALSTRCQPLELAGLGFAELQDLCRQLHARVDKVDEERYDIEAKVTKNITEIADLTQKIFDLRGKFKRPTLRRVRISADAMMQALLGARAKESLDLRAHLKQVKKEDTEKENREVGDWRKNIDALSGMEGRKKKFES",
+  "organism": "Homo sapiens"
+}

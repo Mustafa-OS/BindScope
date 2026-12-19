@@ -1,0 +1,18 @@
+{
+  "accession": "P02743",
+  "name": "Serum amyloid P-component",
+  "all_names": [
+    "9.5S alpha-1-glycoprotein",
+    "SAP",
+    "Serum amyloid P-component",
+    "Serum amyloid P-component(1-203)"
+  ],
+  "gene": "APCS",
+  "genes": [
+    "APCS"
+  ],
+  "length": 223,
+  "mass_da": 25387,
+  "sequence": "MNKPLLWISVLTSLLEAFAHTDLSGKVFVFPRESVTDHVNLITPLEKPLQNFTLCFRAYSDLSRAYSLFSYNTQGRDNELLVYKERVGEYSLYIGRHKVTSKVIEKFPAPVHICVSWESSSGIAEFWINGTPLVKKGLRQGYFVEAQPKIVLGQEQDSYGGKFDRSQSFVGEIGDLYMWDSVLPPENILSAYQGTPLPANILDWQALNYEIRGYVIIKPLVWV",
+  "organism": "Homo sapiens"
+}

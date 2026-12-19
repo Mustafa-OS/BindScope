@@ -1,0 +1,44 @@
+[     0s] crp-boltz-structure-1: In Queue
+[     1s] crp-nanobody-design-1: Running
+[    31s] crp-nanobody-design-1: Complete
+  crp-nanobody-design-1 complete. Created 2026-11-14 16:13:53 Started 2026-11-14 16:14:12
+    downloaded /Users/mustafa/Documents/Projects/biosensor/data/runs/crp-nanobody-design-1.zip
+    79 files
+      config/analysis.yaml
+      config/design.yaml
+      config/filtering.yaml
+      config/folding.yaml
+      config/inverse_folding.yaml
+      design_spec.cif
+      design_spec.pdb
+      design_spec.yaml
+      final_ranked_designs/all_designs_metrics.csv
+      final_ranked_designs/all_designs_metrics.parquet
+      final_ranked_designs/all_designs_metrics_complete.csv
+      final_ranked_designs/all_designs_metrics_complete.parquet
+      final_ranked_designs/final_2_designs/before_refolding/rank1_design_spec_1.cif
+      final_ranked_designs/final_2_designs/before_refolding/rank1_design_spec_1.pdb
+      final_ranked_designs/final_2_designs/before_refolding/rank2_design_spec_0.cif
+[  1341s] crp-boltz-structure-1: Running
+[  1525s] crp-boltz-structure-1: Complete
+  crp-boltz-structure-1 complete. Created 2026-11-14 16:13:57 Started 2026-11-14 16:42:34
+    downloaded /Users/mustafa/Documents/Projects/biosensor/data/runs/crp-boltz-structure-1.zip
+    13 files
+      best.pdb
+      crp-boltz-structure-1_1.a3m
+      metrics.csv
+      output.log
+      pae_heatmap_0.png
+      per_residue_confidence.csv
+      predictions/result/confidence_result_model_0.json
+      predictions/result/pae_result_model_0.npz
+      predictions/result/pde_result_model_0.npz
+      predictions/result/plddt_result_model_0.npz
+      predictions/result/result.yaml
+      predictions/result/result_model_0.pdb
+      settings.json
+    --- metrics.csv ---
+      confidence_score,ptm,iptm,ligand_iptm,protein_iptm,complex_plddt,complex_pde,complex_ipde,filename,pdb_filepath,sequence,model
+      0.9630556106567383,0.9672760367393494,0.0,0.0,0.0,0.9620004892349243,0.3208008110523224,0.0,confidence_result_model_0.json,predictions/result/result_model_0.pdb,QTDMSRKAFVFPKESDTSYVSLKAPLTKPLKAFTVCLHF
+
+All done after 1527s of watching.

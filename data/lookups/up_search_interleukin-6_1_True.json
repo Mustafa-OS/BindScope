@@ -1,0 +1,11 @@
+[
+  {
+    "accession": "Q95181",
+    "name": "Interleukin-6",
+    "gene": "IL6",
+    "organism": "Equus caballus",
+    "length": 208,
+    "mass_da": 23325,
+    "reviewed": true
+  }
+]

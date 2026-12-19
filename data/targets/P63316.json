@@ -1,0 +1,16 @@
+{
+  "accession": "P63316",
+  "name": "Troponin C, slow skeletal and cardiac muscles",
+  "all_names": [
+    "TN-C",
+    "Troponin C, slow skeletal and cardiac muscles"
+  ],
+  "gene": "TNNC1",
+  "genes": [
+    "TNNC1"
+  ],
+  "length": 161,
+  "mass_da": 18403,
+  "sequence": "MDDIYKAAVEQLTEEQKNEFKAAFDIFVLGAEDGCISTKELGKVMRMLGQNPTPEELQEMIDEVDEDGSGTVDFDEFLVMMVRCMKDDSKGKSEEELSDLFRMFDKNADGYIDLDELKIMLQATGETITEDDIEELMKDGDKNNDGRIDYDEFLEFMKGVE",
+  "organism": "Homo sapiens"
+}

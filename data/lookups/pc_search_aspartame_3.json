@@ -1,0 +1,15 @@
+[
+  {
+    "cid": "134601",
+    "iupac_name": "(3S)-3-amino-4-[[(2S)-1-methoxy-1-oxo-3-phenylpropan-2-yl]amino]-4-oxobutanoic acid",
+    "formula": "C14H18N2O5",
+    "mass_da": "294.30",
+    "smiles": "COC(=O)[C@H](CC1=CC=CC=C1)NC(=O)[C@H](CC(=O)O)N",
+    "inchikey": "IAOZJIPTCAWIRG-QWRGUYRKSA-N",
+    "xlogp": -2.7,
+    "hbond_donors": 3,
+    "hbond_acceptors": 6,
+    "tpsa": 119,
+    "source": "PubChem CID 134601"
+  }
+]

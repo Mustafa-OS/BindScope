@@ -1,0 +1,47 @@
+[
+  {
+    "accession": "P18573",
+    "name": "Alpha/beta-gliadin MM1",
+    "gene": null,
+    "organism": "Triticum aestivum",
+    "length": 307,
+    "mass_da": 35397,
+    "reviewed": true
+  },
+  {
+    "accession": "P04727",
+    "name": "Alpha/beta-gliadin PW8142",
+    "gene": null,
+    "organism": "Triticum aestivum",
+    "length": 313,
+    "mass_da": 36118,
+    "reviewed": true
+  },
+  {
+    "accession": "P04726",
+    "name": "Alpha/beta-gliadin PW1215",
+    "gene": null,
+    "organism": "Triticum aestivum",
+    "length": 296,
+    "mass_da": 33941,
+    "reviewed": true
+  },
+  {
+    "accession": "P02863",
+    "name": "Alpha/beta-gliadin",
+    "gene": null,
+    "organism": "Triticum aestivum",
+    "length": 286,
+    "mass_da": 32963,
+    "reviewed": true
+  },
+  {
+    "accession": "P04721",
+    "name": "Alpha/beta-gliadin A-I",
+    "gene": null,
+    "organism": "Triticum aestivum",
+    "length": 262,
+    "mass_da": 30403,
+    "reviewed": true
+  }
+]

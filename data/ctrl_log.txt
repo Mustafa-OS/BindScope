@@ -1,0 +1,43 @@
+[     0s] crp-il6: In Queue
+[     1s] ctrl-tnfa: Running
+[    31s] crp-il6: Running
+[   555s] ctrl-tnfa: Complete
+  ctrl-tnfa complete. Created 2026-11-14 17:45:38 Started 2026-11-14 17:45:51
+    downloaded /Users/mustafa/Documents/Projects/biosensor/data/runs/ctrl-tnfa.zip
+    58 files
+      ctrl-tnfa-pdbs.zip
+      final_ranked_designs/all_designs_metrics.csv
+      final_ranked_designs/all_designs_metrics.parquet
+      final_ranked_designs/all_designs_metrics_complete.csv
+      final_ranked_designs/all_designs_metrics_complete.parquet
+      final_ranked_designs/final_2_designs/before_refolding/rank01_design_spec_10.cif
+      final_ranked_designs/final_2_designs/before_refolding/rank01_design_spec_10.pdb
+      final_ranked_designs/final_2_designs/before_refolding/rank02_design_spec_12.cif
+      final_ranked_designs/final_2_designs/before_refolding/rank02_design_spec_12.pdb
+      final_ranked_designs/final_2_designs/rank01_design_spec_10.cif
+      final_ranked_designs/final_2_designs/rank01_design_spec_10.pdb
+      final_ranked_designs/final_2_designs/rank02_design_spec_12.cif
+      final_ranked_designs/final_2_designs/rank02_design_spec_12.pdb
+      final_ranked_designs/final_designs_metrics_2.csv
+      final_ranked_designs/final_designs_metrics_2.parquet
+[   680s] crp-il6: Complete
+  crp-il6 complete. Created 2026-11-14 17:45:45 Started 2026-11-14 17:46:02
+    downloaded /Users/mustafa/Documents/Projects/biosensor/data/runs/crp-il6.zip
+    58 files
+      crp-il6-pdbs.zip
+      final_ranked_designs/all_designs_metrics.csv
+      final_ranked_designs/all_designs_metrics.parquet
+      final_ranked_designs/all_designs_metrics_complete.csv
+      final_ranked_designs/all_designs_metrics_complete.parquet
+      final_ranked_designs/final_2_designs/before_refolding/rank01_design_spec_03.cif
+      final_ranked_designs/final_2_designs/before_refolding/rank01_design_spec_03.pdb
+      final_ranked_designs/final_2_designs/before_refolding/rank02_design_spec_07.cif
+      final_ranked_designs/final_2_designs/before_refolding/rank02_design_spec_07.pdb
+      final_ranked_designs/final_2_designs/rank01_design_spec_03.cif
+      final_ranked_designs/final_2_designs/rank01_design_spec_03.pdb
+      final_ranked_designs/final_2_designs/rank02_design_spec_07.cif
+      final_ranked_designs/final_2_designs/rank02_design_spec_07.pdb
+      final_ranked_designs/final_designs_metrics_2.csv
+      final_ranked_designs/final_designs_metrics_2.parquet
+
+All done after 683s of watching.

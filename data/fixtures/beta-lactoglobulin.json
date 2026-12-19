@@ -1,0 +1,147 @@
+{
+  "slug": "beta-lactoglobulin",
+  "uniprot": "P02754",
+  "aliases": [
+    "Beta-lactoglobulin"
+  ],
+  "source": "tamarind",
+  "provenance": {
+    "design_job": "blg",
+    "design_tool": "BoltzGen, nanobody, numDesigns 100, budget 10",
+    "scoring_tool": "Boltz-2 two-chain complex, useMSA False",
+    "measured": "2026-11-15",
+    "note": "Real Tamarind output. Not simulated."
+  },
+  "interferents": [
+    "Ovalbumin",
+    "Lysozyme C",
+    "Albumin"
+  ],
+  "designs": [
+    {
+      "design_id": "D001",
+      "sequence": "EVQLVESGGGLVQPGGSLRLSCAASGFTPNAMGWLRQAPGKEREFVAAIKGSTTYYADSVKGRFTISRDNSKNTLYLQMNSLRPEDTAVYYCATLYIPGLPISEAGLKDVDSWDYWGQGTLVTVSS",
+      "design_iptm": 0.38139,
+      "pass_filters": true,
+      "liability_score": "151",
+      "target_scores": {
+        "iptm": 0.7768990993499756,
+        "confidence": 0.8224647641181946
+      },
+      "interferent_scores": [
+        {
+          "name": "Ovalbumin",
+          "iptm": 0.16641876101493835
+        },
+        {
+          "name": "Lysozyme C",
+          "iptm": 0.5164972543716431
+        },
+        {
+          "name": "Albumin",
+          "iptm": 0.2070208489894867
+        }
+      ]
+    },
+    {
+      "design_id": "D002",
+      "sequence": "EVQLVESGGGLVQPGGSLRLSCAASGISSSYAMGWLRQAPGKEREFVAAISGSGGKTYYADSVKGRFTISRDNSKNTLYLQMNSLRPEDTAVYYCATSGVGGGIYSKEGVADVSFYSYWGQGTLVTVSS",
+      "design_iptm": 0.36081,
+      "pass_filters": true,
+      "liability_score": "141",
+      "target_scores": {
+        "iptm": 0.16257448494434357,
+        "confidence": 0.7582827806472778
+      },
+      "interferent_scores": [
+        {
+          "name": "Ovalbumin",
+          "iptm": 0.16104422509670258
+        },
+        {
+          "name": "Lysozyme C",
+          "iptm": 0.4864477515220642
+        },
+        {
+          "name": "Albumin",
+          "iptm": 0.2423122227191925
+        }
+      ]
+    },
+    {
+      "design_id": "D003",
+      "sequence": "EVQLVESGGGLVQPGGSLRLSCAASGFTPNAMGWLRQAPGKEREFVAAIHKSRTYYADSVKGRFTISRDNSKNTLYLQMNSLRPEDTAVYYCATLGSSNLFPSDSALKNVDFYDYWGQGTLVTVSS",
+      "design_iptm": 0.18746,
+      "pass_filters": true,
+      "liability_score": "143",
+      "target_scores": {
+        "iptm": 0.32865503430366516,
+        "confidence": 0.8265519142150879
+      },
+      "interferent_scores": [
+        {
+          "name": "Ovalbumin",
+          "iptm": 0.21336811780929565
+        },
+        {
+          "name": "Lysozyme C",
+          "iptm": 0.5811744332313538
+        },
+        {
+          "name": "Albumin",
+          "iptm": 0.18922583758831024
+        }
+      ]
+    },
+    {
+      "design_id": "D004",
+      "sequence": "EVQLVESGGGLVQPGGSLRLSCAASGISSSSAMGWLRQAPGKEREFVAAISGSGGKTYYADSVKGRFTISRDNSKNTLYLQMNSLRPEDTAVYYCATTGLLGELLDEEALANVDLWEYWGQGTLVTVSS",
+      "design_iptm": 0.38854,
+      "pass_filters": false,
+      "liability_score": "136",
+      "target_scores": {
+        "iptm": 0.29545581340789795,
+        "confidence": 0.8189548254013062
+      },
+      "interferent_scores": [
+        {
+          "name": "Ovalbumin",
+          "iptm": 0.15339043736457825
+        },
+        {
+          "name": "Lysozyme C",
+          "iptm": 0.7552692294120789
+        },
+        {
+          "name": "Albumin",
+          "iptm": 0.1381767988204956
+        }
+      ]
+    },
+    {
+      "design_id": "D005",
+      "sequence": "EVQLVESGGGLVQPGGSLRLSCAASGFTPNAMGWLRQAPGKEREFVAAIKGGTTYYADSVKGRFTISRDNSKNTLYLQMNSLRPEDTAVYYCATLPSYGLPISERGLKDVSSYDYWGQGTLVTVSS",
+      "design_iptm": 0.3635,
+      "pass_filters": false,
+      "liability_score": "131",
+      "target_scores": {
+        "iptm": 0.48170268535614014,
+        "confidence": 0.7707881331443787
+      },
+      "interferent_scores": [
+        {
+          "name": "Ovalbumin",
+          "iptm": 0.15700282156467438
+        },
+        {
+          "name": "Lysozyme C",
+          "iptm": 0.836209774017334
+        },
+        {
+          "name": "Albumin",
+          "iptm": 0.2231089025735855
+        }
+      ]
+    }
+  ]
+}

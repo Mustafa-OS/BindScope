@@ -1,0 +1,20 @@
+[
+  {
+    "accession": "A4K9Z8",
+    "name": "Profilin-2",
+    "gene": null,
+    "organism": "Betula pendula",
+    "length": 133,
+    "mass_da": 14278,
+    "reviewed": true
+  },
+  {
+    "accession": "P25816",
+    "name": "Profilin-1",
+    "gene": "BETVII",
+    "organism": "Betula pendula",
+    "length": 133,
+    "mass_da": 14253,
+    "reviewed": true
+  }
+]

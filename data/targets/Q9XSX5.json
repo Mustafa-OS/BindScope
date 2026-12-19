@@ -1,0 +1,18 @@
+{
+  "accession": "Q9XSX5",
+  "name": "Interleukin-8",
+  "all_names": [
+    "C-X-C motif chemokine 8",
+    "Chemokine (C-X-C motif) ligand 8",
+    "IL-8",
+    "Interleukin-8"
+  ],
+  "gene": "CXCL8",
+  "genes": [
+    "CXCL8"
+  ],
+  "length": 101,
+  "mass_da": 11165,
+  "sequence": "MTSKLVVALLAAFMLSAALCEAAVLSRISSELRCQCIKTHSTPFNPKLIKELTVIDSGPHCENSEIIVKLVNGKEVCLDPKQKWVQKVVEIFLKKAEKQNA",
+  "organism": "Felis catus"
+}

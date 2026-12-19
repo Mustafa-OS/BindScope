@@ -1,0 +1,14 @@
+{
+  "accession": "P16850",
+  "name": "Alpha-amylase/trypsin inhibitor CM1",
+  "all_names": [
+    "Alpha-amylase/trypsin inhibitor CM1",
+    "Chloroform/methanol-soluble protein CM1"
+  ],
+  "gene": null,
+  "genes": [],
+  "length": 145,
+  "mass_da": 15517,
+  "sequence": "MASKSSISPLLLATVLVSVFAAATATGPYCYAGMGLPINPLEGCREYVAQQTCGISISGSAVSTEPGNTPRDRCCKELYDASQHCRCEAVRYFIGRRSDPNSSVLKDLPGCPREPQRDFAKVLVTSGHCNVMTVHNAPYCLGLDI",
+  "organism": "Triticum aestivum"
+}

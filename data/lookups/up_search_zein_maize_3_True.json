@@ -1,0 +1,29 @@
+[
+  {
+    "accession": "Q9FYS5",
+    "name": "HMG-Y-related protein A",
+    "gene": "HMGIY2",
+    "organism": "Zea mays",
+    "length": 193,
+    "mass_da": 19825,
+    "reviewed": true
+  },
+  {
+    "accession": "P04706",
+    "name": "Glutelin-2",
+    "gene": null,
+    "organism": "Zea mays",
+    "length": 223,
+    "mass_da": 23689,
+    "reviewed": true
+  },
+  {
+    "accession": "P04700",
+    "name": "22 kDa alpha-zein 16",
+    "gene": "AZS22-16",
+    "organism": "Zea mays",
+    "length": 263,
+    "mass_da": 28452,
+    "reviewed": true
+  }
+]
